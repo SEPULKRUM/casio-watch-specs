@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "schedule": {
     "automation_id": "Automation_8fe6d4b5b3d88191a549323ce0b1caa4",
     "time": "02:00",
@@ -34,6 +34,14 @@
       ],
       "field_count": 6,
       "scope": "One exact Australian identifier plus five exact-model article fields and one evidence wrapper. All remain pending review because the archived article did not provide an archived exact-product technical page. Family history is retained separately and dynamic lineup content is excluded."
+    },
+    {
+      "evidence": "research/gmw-b5000ss-2-casio-archive-2026-11-30.json",
+      "models": [
+        "GMW-B5000SS-2"
+      ],
+      "field_count": 9,
+      "scope": "Archived exact-model Casio international page: eight selected exact fields plus one provenance wrapper. The Australian GMWB5000SS-2D identifier remains separate and receives no inferred specifications."
     }
   ],
   "next_work": [
@@ -41,7 +49,7 @@
     "Check exact-model support links before approving module associations",
     "Resolve exact-day release claims against dated primary records; product pages may establish only a release month",
     "Confirm the four new magazine identifiers against Casio pages before accepting specifications",
-    "Locate an archived exact-product specification page for GMWB5000SS-2D before promoting its materials, finish or adding dimensions, weight, glass, water resistance or module"
+    "Locate an archived exact-product specification page displaying GMWB5000SS-2D, or a formal Casio cross-reference, before copying GMW-B5000SS-2 dimensions, weight, glass, water resistance or module to the Australian identifier"
   ],
   "publication_discoveries": "research/publication-discoveries-2026-11-16.json",
   "writer_workflow": "Create or update tested PRs in casio-watch-specs; do not auto-merge. Publish completed private-beta source updates via Sites without changing audience.",

@@ -1,0 +1,28 @@
+{
+  "scope": "Exact-model facts from an archived Casio international product page. The Australian regional identifier GMWB5000SS-2D remains a separate record and does not inherit these fields automatically.",
+  "accessed": "2026-11-30",
+  "source": {
+    "displayed_model": "GMW-B5000SS-2",
+    "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/",
+    "archive_url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/",
+    "archive_timestamp": "20241128205659",
+    "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8",
+    "wayback_cdx_digest_base32_sha1": "AJF2HUEKUXLLBPQM73UKR7R3PETGGHIR"
+  },
+  "verified_fields": {
+    "dimensions_mm": {"length": 49.3, "width": 43.2, "thickness": 13},
+    "weight_g": 167,
+    "case_material": "Stainless steel",
+    "band_material": "Stainless steel",
+    "glass": "Mineral glass",
+    "water_resistance_m": 200,
+    "case_finish": "Blue ion-plated bezel",
+    "module_id": "3539"
+  },
+  "module_scope": "The archived exact-model page links its Operation Guide with MODULE=3539 and data-sku GMW-B5000SS-2DR. Module functions remain in the separate module record.",
+  "regional_scope": "The archived page displays GMW-B5000SS-2. It does not establish that the unhyphenated Australian retail identifier GMWB5000SS-2D is byte-for-byte equivalent, so no physical fields are copied to that record.",
+  "unresolved": [
+    "Archived exact-product specification page displaying GMWB5000SS-2D",
+    "Formal Casio cross-reference between GMW-B5000SS-2 and GMWB5000SS-2D"
+  ]
+}

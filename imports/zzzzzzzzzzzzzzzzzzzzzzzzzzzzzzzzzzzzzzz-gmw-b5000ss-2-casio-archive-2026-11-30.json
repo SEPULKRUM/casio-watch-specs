@@ -1,0 +1,87 @@
+[
+  {
+    "kind": "model",
+    "id": "GMW-B5000SS-2",
+    "specs": {
+      "dimensions_mm": {
+        "value": {"length": 49.3, "width": 43.2, "thickness": 13},
+        "uncertainty": "Archived exact-model Casio specification; pending human review. Dimensions are Casio reference values and are not copied to regional identifiers.",
+        "sources": [{
+          "kind": "web",
+          "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/",
+          "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/",
+          "archive_timestamp": "20241128205659",
+          "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8",
+          "permission": "official_public_reference",
+          "accessed": "2026-11-30",
+          "displayed_model": "GMW-B5000SS-2",
+          "scope_note": "Exact displayed international model only; no automatic application to GMWB5000SS-2D.",
+          "locator": "Specifications / Basic Information / Case size (L × W × H)",
+          "evidence": "GMW-B5000SS-2: dimensions_mm = 49.3 × 43.2 × 13 mm"
+        }]
+      },
+      "weight_g": {
+        "value": 167,
+        "uncertainty": "Archived exact-model Casio specification; pending human review. Weight is a Casio standard value.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact displayed international model only; no automatic application to GMWB5000SS-2D.", "locator": "Specifications / Basic Information / Weight", "evidence": "GMW-B5000SS-2: weight_g = 167"
+        }]
+      },
+      "case_material": {
+        "value": "Stainless steel",
+        "uncertainty": "Archived exact-model Casio specification; pending human review.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Casio labels this as case and bezel material; normalized to the database case-material field without inferring other components.", "locator": "Specifications / Basic Information / Case and bezel material", "evidence": "GMW-B5000SS-2: case and bezel material = Stainless steel"
+        }]
+      },
+      "band_material": {
+        "value": "Stainless steel",
+        "uncertainty": "Archived exact-model Casio specification; pending human review.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact displayed international model only.", "locator": "Specifications / Basic Information / Band", "evidence": "GMW-B5000SS-2: Stainless Steel Band"
+        }]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Archived exact-model Casio specification; pending human review.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact displayed international model only.", "locator": "Specifications / Exterior / Glass", "evidence": "GMW-B5000SS-2: Mineral Glass"
+        }]
+      },
+      "water_resistance_m": {
+        "value": 200,
+        "uncertainty": "Archived exact-model Casio pressure-resistance rating; pending human review. This is a rating, not a guaranteed diving depth.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact displayed international model only; rating normalized to metres without adding a second water-resistance row.", "locator": "Specifications / Basic Information / Water resistance", "evidence": "GMW-B5000SS-2: 200-metre water resistance"
+        }]
+      },
+      "case_finish": {
+        "value": "Blue ion-plated bezel",
+        "uncertainty": "Archived exact-model Casio specification; scoped to the bezel rather than the whole case or band.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Bezel-only surface treatment; no finish is inferred for the complete case or band.", "locator": "Specifications / Exterior / Surface treatment", "evidence": "GMW-B5000SS-2: Blue ion plated bezel"
+        }]
+      },
+      "module_id": {
+        "value": "3539",
+        "uncertainty": "Archived exact-model page links the Operation Guide using MODULE=3539; pending human review. Module functions remain separate.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact product page operation-guide link only; no module functions are duplicated into model facts.", "locator": "Operation Guide link (MODULE=3539; data-sku=GMW-B5000SS-2DR)", "evidence": "GMW-B5000SS-2: linked operation guide module = 3539"
+        }]
+      },
+      "catalog_source_references": {
+        "value": {
+          "source_type": "Archived official Casio exact-product page",
+          "displayed_model": "GMW-B5000SS-2",
+          "archive_timestamp": "20241128205659",
+          "verification_scope": "Dimensions, weight, case/bezel material, band material, glass, water-resistance rating, bezel finish and linked module only",
+          "regional_exclusion": "GMWB5000SS-2D remains separate pending an archived page that displays that identifier or a formal Casio cross-reference"
+        },
+        "uncertainty": "Evidence wrapper for the archived exact-product review; not a whole-model approval.",
+        "sources": [{
+          "kind": "web", "url": "https://web.archive.org/web/20241128205659/https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "original_url": "https://www.casio.com/intl/watches/gshock/product.GMW-B5000SS-2/", "archive_timestamp": "20241128205659", "snapshot_sha256": "442ead34f946b376e089e412a2078576f77c060cf313cc77d33fc4558a74dca8", "permission": "official_public_reference", "accessed": "2026-11-30", "displayed_model": "GMW-B5000SS-2", "scope_note": "Exact source scope and regional exclusion retained.", "locator": "Title; Specifications; Operation Guide", "evidence": "Archived exact-model provenance for GMW-B5000SS-2 selected physical fields and linked module."
+        }]
+      }
+    }
+  }
+]
