@@ -9,7 +9,6 @@ permissions:
 
 jobs:
   rebuild:
-    if: ${{ hashFiles('.rebuild-request') != '' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
