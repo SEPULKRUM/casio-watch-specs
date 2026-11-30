@@ -2,7 +2,7 @@
   "models": 2702,
   "modules": 287,
   "facts_by_status": {
-    "pending_review": 12109,
+    "pending_review": 12117,
     "verified": 33
   },
   "models_by_series": {
@@ -9058,11 +9058,6 @@
       "water_resistance_rating"
     ],
     "GMW-B5000SS-2": [
-      "dimensions_mm",
-      "weight_g",
-      "case_material",
-      "band_material",
-      "glass",
       "water_resistance_rating"
     ],
     "GMW-B5000TB-1": [
@@ -21228,7 +21223,6 @@
     "GMW-B5000PG-9": "3539",
     "GMW-B5000PS-1": "3539",
     "GMW-B5000PS-1ERFP": "3539",
-    "GMW-B5000SS-2": "3539",
     "GMW-B5000TB-1": "3459",
     "GMW-B5000TCC-1": "3459",
     "GMW-B5000TCF-2": "3459",
