@@ -1,8 +1,8 @@
 {
-  "models": 2702,
+  "models": 2706,
   "modules": 287,
   "facts_by_status": {
-    "pending_review": 12117,
+    "pending_review": 12149,
     "verified": 33
   },
   "models_by_series": {
@@ -28,7 +28,7 @@
     "Pro Trek": 87,
     "Sea-Pathfinder": 4,
     "Sheen": 15,
-    "Unclassified": 1103,
+    "Unclassified": 1107,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -3389,7 +3389,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW-5600MTM-8": [
+    "DW-5600MTM-8JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -3580,7 +3580,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW-5900MTM-8JF": [
+    "DW-5900MTM-8": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -3708,7 +3708,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW-6900MTM-8JF": [
+    "DW-6900MTM-8": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -4572,7 +4572,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DWE-5600MTM-8": [
+    "DWE-5600MTM-8JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19480,6 +19480,7 @@
     "DW-5600MNC-7A8JF",
     "DW-5600MNC-8A2JF",
     "DW-5600MTM-8",
+    "DW-5600MTM-8JF",
     "DW-5600PK-1JR",
     "DW-5600RB-2JF",
     "DW-5600RB-3JF",
@@ -19502,6 +19503,7 @@
     "DW-5900-1JF",
     "DW-5900DN-1",
     "DW-5900DN-3",
+    "DW-5900MTM-8",
     "DW-5900MTM-8JF",
     "DW-6300-1A",
     "DW-6630B-6",
@@ -19518,6 +19520,7 @@
     "DW-6900JV-1JR",
     "DW-6900LS-1",
     "DW-6900LS-2",
+    "DW-6900MTM-8",
     "DW-6900MTM-8JF",
     "DW-6900RH",
     "DW-6900RL-1JF",
@@ -19609,6 +19612,7 @@
     "DWE-5600JB-1A9JR",
     "DWE-5600KS",
     "DWE-5600MTM-8",
+    "DWE-5600MTM-8JF",
     "DWE-5600R-9JR",
     "DWE-5640RX",
     "DWE-5640RX-7JR",
@@ -22136,6 +22140,7 @@
     "DW-5600MNC-7A8JF",
     "DW-5600MNC-8A2JF",
     "DW-5600MTM-8",
+    "DW-5600MTM-8JF",
     "DW-5600PK-1JR",
     "DW-5600RB-2JF",
     "DW-5600RB-3JF",
@@ -22158,6 +22163,7 @@
     "DW-5900-1JF",
     "DW-5900DN-1",
     "DW-5900DN-3",
+    "DW-5900MTM-8",
     "DW-5900MTM-8JF",
     "DW-6300-1A",
     "DW-6630B-6",
@@ -22174,6 +22180,7 @@
     "DW-6900JV-1JR",
     "DW-6900LS-1",
     "DW-6900LS-2",
+    "DW-6900MTM-8",
     "DW-6900MTM-8JF",
     "DW-6900RH",
     "DW-6900RL-1JF",
@@ -22265,6 +22272,7 @@
     "DWE-5600JB-1A9JR",
     "DWE-5600KS",
     "DWE-5600MTM-8",
+    "DWE-5600MTM-8JF",
     "DWE-5600R-9JR",
     "DWE-5640RX",
     "DWE-5640RX-7JR",

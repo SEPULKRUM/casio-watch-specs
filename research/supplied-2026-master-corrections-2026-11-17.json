@@ -1,7 +1,7 @@
 {
   "type": "supplied_2026_master_corrections",
   "provided_by": "SEPULKRUM",
-  "received": "2026-11-17",
+  "received": "2026-12-01",
   "source_document": {
     "filename": "Casio_2026_Worldwide_Master_2026-11-17.json",
     "sha256": "88ab2f917ac181d0bda0c0bd88eae400381a3b9d5464fb4797b00cb202b83216"
@@ -4742,87 +4742,159 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "JP",
-      "release_status_as_of_2026_11_17": "released",
-      "description": "Monotone editions",
-      "source_url": "https://www.casio.com/jp/watches/gshock/products/gshock/",
+      "description": "MONOTONE MIX — World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
       "model_code_breakdown": [
         {
           "component": "DW",
-          "kind": "family prefix",
-          "interpretation": "digital G-SHOCK family",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "confidence": "Manufacturer family usage; supplied exact-model reference"
         },
         {
           "component": "5900",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+          "confidence": "Manufacturer model usage"
         },
         {
           "component": "MTM",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "confidence": "Collection association; literal expansion unverified"
         },
         {
           "component": "8",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
+          "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "confidence": "Model-specific appearance; no universal color claim"
         },
         {
           "component": "JF",
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "pattern established"
+          "interpretation": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+          "confidence": "Manufacturer Japanese retail-reference usage"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
+      "model_specific_measurements": {
+        "length_mm": 51.4,
+        "width_mm": 46.8,
+        "thickness_mm": 15.5,
+        "weight_g": 67
+      },
       "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "DW",
-          "meaning": "Casio series family (expansion not formally corroborated)"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "evidence": "Manufacturer family usage; supplied exact-model reference"
         },
         "series_number": {
           "code": "5900",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
         },
         "post_series_modifier": {
           "code": "MTM",
-          "meaning": "Monotone design series; exact code expansion not published"
+          "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "evidence": "Collection association; literal expansion unverified"
         },
         "color_design_code": {
           "code": "8",
-          "meaning": "gray/silver; preserve exact code 8"
+          "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "evidence": "Model-specific appearance; no universal color claim"
         },
         "regional_reference": {
           "code": "JF",
-          "meaning": "Japan market designation"
+          "meaning": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+          "evidence": "Manufacturer Japanese retail-reference usage"
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
         "module_number",
-        "Japan MSRP"
-      ]
+        "Japan release day",
+        "literal MTM abbreviation expansion",
+        "launch dates outside Japan"
+      ],
+      "collection": "MONOTONE MIX",
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "japan_reference": "DW-5900MTM-8JF",
+      "regional_aliases": [
+        "DW-5900MTM-8"
+      ],
+      "japan_msrp_jpy_tax_included": 15950,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+      "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "DW-5900MTM-8",
+          "region": "Short form of the documented Japanese reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Resin",
+        "band_material": "Resin strap",
+        "crystal": "Mineral glass",
+        "water_resistance": "20 bar",
+        "accuracy": "±15 seconds/month",
+        "battery_estimate_years": 10,
+        "manufacturer_listed_features_summary": "World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar.",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+        "checked_on": "2026-12-01",
+        "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+        "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+      },
+      "model_specific_function_claims": {
+        "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+        "battery_estimate_years": 10,
+        "accuracy_seconds_per_month": 15,
+        "alarms": {
+          "count": 5,
+          "snooze": true
+        },
+        "world_time_cities": 48,
+        "illumination": "LED Super Illuminator",
+        "stopwatch": "1/100-second",
+        "timer": true,
+        "full_auto_calendar": true,
+        "description": "World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar."
+      },
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/jp/watches/gshock/products/gshock/"
+        },
+        {
+          "type": "owner-supplied correction",
+          "filename": "mtm.pdf",
+          "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+          "received": "2026-12-01",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "current exact Casio page identity/link check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "title": "DW-5900MTM-8JF | CASIO",
+          "sha256": "cbdf46ea67497e69144067aba7b6f2312595fdba81b847768db17e25f53433d6"
+        },
+        {
+          "type": "collection lineup source",
+          "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "status": 200
+        }
+      ],
+      "release_status": "Japan release month November 2026; exact day unverified"
     },
     {
       "model": "DW-6900MTM-8JF",
@@ -4830,87 +4902,161 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "JP",
-      "release_status_as_of_2026_11_17": "released",
-      "description": "Monotone editions",
-      "source_url": "https://www.casio.com/jp/watches/gshock/products/gshock/",
+      "description": "MONOTONE MIX — Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
       "model_code_breakdown": [
         {
           "component": "DW",
-          "kind": "family prefix",
-          "interpretation": "digital G-SHOCK family",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "confidence": "Manufacturer family usage; supplied exact-model reference"
         },
         {
           "component": "6900",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+          "confidence": "Manufacturer model usage"
         },
         {
           "component": "MTM",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "confidence": "Collection association; literal expansion unverified"
         },
         {
           "component": "8",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
+          "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "confidence": "Model-specific appearance; no universal color claim"
         },
         {
           "component": "JF",
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "pattern established"
+          "interpretation": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+          "confidence": "Manufacturer Japanese retail-reference usage"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
+      "model_specific_measurements": {
+        "length_mm": 53.2,
+        "width_mm": 50,
+        "thickness_mm": 18.7,
+        "weight_g": 73
+      },
       "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "DW",
-          "meaning": "Casio series family (expansion not formally corroborated)"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "evidence": "Manufacturer family usage; supplied exact-model reference"
         },
         "series_number": {
           "code": "6900",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
         },
         "post_series_modifier": {
           "code": "MTM",
-          "meaning": "Monotone design series; exact code expansion not published"
+          "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "evidence": "Collection association; literal expansion unverified"
         },
         "color_design_code": {
           "code": "8",
-          "meaning": "gray/silver; preserve exact code 8"
+          "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "evidence": "Model-specific appearance; no universal color claim"
         },
         "regional_reference": {
           "code": "JF",
-          "meaning": "Japan market designation"
+          "meaning": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+          "evidence": "Manufacturer Japanese retail-reference usage"
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
         "module_number",
-        "Japan MSRP"
-      ]
+        "Japan release day",
+        "literal MTM abbreviation expansion",
+        "launch dates outside Japan"
+      ],
+      "collection": "MONOTONE MIX",
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "japan_reference": "DW-6900MTM-8JF",
+      "regional_aliases": [
+        "DW-6900MTM-8"
+      ],
+      "japan_msrp_jpy_tax_included": 17050,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+      "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "DW-6900MTM-8",
+          "region": "Short form of the documented Japanese reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Resin",
+        "band_material": "Resin strap",
+        "crystal": "Mineral glass",
+        "water_resistance": "20 bar",
+        "accuracy": "±15 seconds/month",
+        "battery_estimate_years": 5,
+        "manufacturer_listed_features_summary": "Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+        "checked_on": "2026-12-01",
+        "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+        "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+      },
+      "model_specific_function_claims": {
+        "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+        "battery_estimate_years": 5,
+        "accuracy_seconds_per_month": 15,
+        "alarms": {
+          "count": 1,
+          "type": "Multi-alarm"
+        },
+        "world_time_cities": null,
+        "illumination": "LED Super Illuminator",
+        "stopwatch": "Stopwatch",
+        "timer": true,
+        "hourly_signal": true,
+        "flash_alert": true,
+        "full_auto_calendar": true,
+        "description": "Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar."
+      },
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/jp/watches/gshock/products/gshock/"
+        },
+        {
+          "type": "owner-supplied correction",
+          "filename": "mtm.pdf",
+          "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+          "received": "2026-12-01",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "current exact Casio page identity/link check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "title": "DW-6900MTM-8JF | CASIO",
+          "sha256": "ac0c6a105f09f7f92a32fdb74bd4d8c7b1dc48c6470adbc4e576813d60276a14"
+        },
+        {
+          "type": "collection lineup source",
+          "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "status": 200
+        }
+      ],
+      "release_status": "Japan release month November 2026; exact day unverified"
     },
     {
       "model": "DW-6900SSH-1JR",
@@ -14878,9 +15024,8 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "JP/INTL",
-      "release_status_as_of_2026_11_17": "November release listed; exact on-sale date to verify",
-      "description": "MONOTONE MIX BASIC original square",
-      "source_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/",
+      "description": "MONOTONE MIX — Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
       "regional_evidence": [
         {
           "market": "JP/INTL",
@@ -14892,66 +15037,147 @@
       "model_code_breakdown": [
         {
           "component": "DW",
-          "interpretation": "Digital G-SHOCK family",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "confidence": "Manufacturer family usage; supplied exact-model reference"
         },
         {
           "component": "5600",
-          "interpretation": "Model-family identifier (not production year)",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+          "confidence": "Manufacturer model usage"
         },
         {
           "component": "MTM",
-          "interpretation": "MONOTONE MIX BASIC original square; literal abbreviation expansion not assumed",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "confidence": "Collection association; literal expansion unverified"
         },
         {
           "component": "8",
-          "interpretation": "Complete Casio color/configuration code; design described in model notes",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "confidence": "Model-specific appearance; no universal color claim"
         }
       ],
       "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
       "model_specific_measurements": {
-        "length_mm": null,
-        "width_mm": null,
-        "thickness_mm": null,
-        "weight_g": null
+        "length_mm": 48.9,
+        "width_mm": 42.8,
+        "thickness_mm": 13.4,
+        "weight_g": 58
       },
       "module_number": null,
       "decoded_model_code": {
-        "full_reference": "DW-5600MTM-8",
-        "prefix": {
+        "family_prefix": {
           "code": "DW",
-          "meaning": "Digital G-SHOCK family",
-          "evidence": "model-family association"
+          "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+          "evidence": "Manufacturer family usage; supplied exact-model reference"
         },
-        "pre_series_modifier": null,
-        "series": {
+        "series_number": {
           "code": "5600",
-          "meaning": "Model-family identifier (not production year)"
+          "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
         },
         "post_series_modifier": {
           "code": "MTM",
-          "meaning": "MONOTONE MIX BASIC original square; literal abbreviation expansion not assumed"
+          "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "evidence": "Collection association; literal expansion unverified"
         },
-        "colorway": {
+        "color_design_code": {
           "code": "8",
-          "meaning": "Complete Casio color/configuration code; design described in model notes"
-        },
-        "regional_suffix": null,
-        "caveat": "Code segments are syntactically parsed. Meaning beyond evidenced model construction is provisional."
+          "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "evidence": "Model-specific appearance; no universal color claim"
+        }
       },
       "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
       "first_confirmed_2026_market": "JP/INTL",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "module_number",
+        "Japan release day",
+        "literal MTM abbreviation expansion",
+        "launch dates outside Japan"
+      ],
+      "collection": "MONOTONE MIX",
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "japan_reference": "DW-5600MTM-8JF",
+      "regional_aliases": [
+        "DW-5600MTM-8JF"
+      ],
+      "japan_msrp_jpy_tax_included": 15950,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+      "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "DW-5600MTM-8JF",
+          "region": "Japan",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin",
+        "band_material": "Bio-based resin strap",
+        "crystal": "Mineral glass",
+        "water_resistance": "20 bar",
+        "accuracy": "±15 seconds/month",
+        "battery_estimate_years": 5,
+        "manufacturer_listed_features_summary": "Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+        "checked_on": "2026-12-01",
+        "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+        "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+      },
+      "model_specific_function_claims": {
+        "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+        "battery_estimate_years": 5,
+        "accuracy_seconds_per_month": 15,
+        "alarms": {
+          "count": 1,
+          "type": "Multi-alarm"
+        },
+        "world_time_cities": null,
+        "illumination": "LED Super Illuminator",
+        "stopwatch": "Stopwatch",
+        "timer": true,
+        "hourly_signal": true,
+        "flash_alert": true,
+        "full_auto_calendar": true,
+        "description": "Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar."
+      },
+      "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/"
+        },
+        {
+          "type": "owner-supplied correction",
+          "filename": "mtm.pdf",
+          "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+          "received": "2026-12-01",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "current exact Casio page identity/link check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "title": "DW-5600MTM-8JF | CASIO",
+          "sha256": "4ef114b1c5b1ae6e4aeadfe7ff14a4e677879174dacfd965ed19b49085ed2f19"
+        },
+        {
+          "type": "collection lineup source",
+          "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "status": 200
+        }
+      ],
+      "release_status": "Japan release month November 2026; exact day unverified"
     },
     {
       "model": "DWE-5600MTM-8",
@@ -14959,8 +15185,7 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "JP/INTL",
-      "release_status_as_of_2026_11_17": "November release listed; exact on-sale date to verify",
-      "description": "MONOTONE MIX BASIC interchangeable parts 5600",
+      "description": "MONOTONE MIX — Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert.",
       "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
       "regional_evidence": [
         {
@@ -14973,66 +15198,146 @@
       "model_code_breakdown": [
         {
           "component": "DWE",
-          "interpretation": "G-SHOCK square interchanging-component series",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "DWE-series square; this exact variant has a multi-material construction. Keep DWE intact; no invented D-W-E letter meanings.",
+          "confidence": "Manufacturer family usage; supplied exact-model reference"
         },
         {
           "component": "5600",
-          "interpretation": "Model-family identifier (not production year)",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+          "confidence": "Manufacturer model usage"
         },
         {
           "component": "MTM",
-          "interpretation": "MONOTONE MIX BASIC interchangeable parts 5600; literal abbreviation expansion not assumed",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "confidence": "Collection association; literal expansion unverified"
         },
         {
           "component": "8",
-          "interpretation": "Complete Casio color/configuration code; design described in model notes",
-          "confidence": "documented family or provisional specific interpretation"
+          "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "confidence": "Model-specific appearance; no universal color claim"
         }
       ],
       "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
       "model_specific_measurements": {
-        "length_mm": null,
-        "width_mm": null,
-        "thickness_mm": null,
-        "weight_g": null
+        "length_mm": 48.9,
+        "width_mm": 43.8,
+        "thickness_mm": 13.7,
+        "weight_g": 94
       },
       "module_number": null,
       "decoded_model_code": {
-        "full_reference": "DWE-5600MTM-8",
-        "prefix": {
+        "family_prefix": {
           "code": "DWE",
-          "meaning": "G-SHOCK square interchanging-component series",
-          "evidence": "model-family association"
+          "meaning": "DWE-series square; this exact variant has a multi-material construction. Keep DWE intact; no invented D-W-E letter meanings.",
+          "evidence": "Manufacturer family usage; supplied exact-model reference"
         },
-        "pre_series_modifier": null,
-        "series": {
+        "series_number": {
           "code": "5600",
-          "meaning": "Model-family identifier (not production year)"
+          "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
         },
         "post_series_modifier": {
           "code": "MTM",
-          "meaning": "MONOTONE MIX BASIC interchangeable parts 5600; literal abbreviation expansion not assumed"
+          "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+          "evidence": "Collection association; literal expansion unverified"
         },
-        "colorway": {
+        "color_design_code": {
           "code": "8",
-          "meaning": "Complete Casio color/configuration code; design described in model notes"
-        },
-        "regional_suffix": null,
-        "caveat": "Code segments are syntactically parsed. Meaning beyond evidenced model construction is provisional."
+          "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+          "evidence": "Model-specific appearance; no universal color claim"
+        }
       },
       "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
       "first_confirmed_2026_market": "JP/INTL",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "module_number",
+        "Japan release day",
+        "literal MTM abbreviation expansion",
+        "launch dates outside Japan"
+      ],
+      "collection": "MONOTONE MIX",
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "japan_reference": "DWE-5600MTM-8JF",
+      "regional_aliases": [
+        "DWE-5600MTM-8JF"
+      ],
+      "japan_msrp_jpy_tax_included": 28050,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+      "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "DWE-5600MTM-8JF",
+          "region": "Japan",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Carbon-fiber-reinforced resin center / bio-based resin bezel",
+        "band_material": "Metal / resin composite bracelet; one-push three-fold clasp",
+        "crystal": "Mineral glass",
+        "water_resistance": "20 bar",
+        "accuracy": "±15 seconds/month",
+        "battery_estimate_years": 5,
+        "manufacturer_listed_features_summary": "Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert.",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "checked_on": "2026-12-01",
+        "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+        "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+      },
+      "model_specific_function_claims": {
+        "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+        "battery_estimate_years": 5,
+        "accuracy_seconds_per_month": 15,
+        "alarms": {
+          "count": 1,
+          "type": "Multi-alarm"
+        },
+        "world_time_cities": null,
+        "illumination": "LED Super Illuminator",
+        "stopwatch": "Stopwatch",
+        "timer": true,
+        "hourly_signal": true,
+        "flash_alert": true,
+        "description": "Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert."
+      },
+      "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/"
+        },
+        {
+          "type": "owner-supplied correction",
+          "filename": "mtm.pdf",
+          "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+          "received": "2026-12-01",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "current exact Casio page identity/link check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "title": "DWE-5600MTM-8JF | CASIO",
+          "sha256": "a9a98b38c8f564a43f863e72c97f69bfe7b1c371b81c69f3fd26fb114deb55d5"
+        },
+        {
+          "type": "collection lineup source",
+          "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "status": 200
+        }
+      ],
+      "release_status": "Japan release month November 2026; exact day unverified"
     },
     {
       "model": "DW6900JT26-3",
@@ -19633,6 +19938,1015 @@
       "reason": "Original URL referred to a different OCEANUS model",
       "source_url": "https://www.casio.com/jp/watches/oceanus/product.OCW-S40PW-7A/",
       "date": "2026-11-17"
+    },
+    {
+      "model": "DW-5600MTM-8",
+      "field": "monotone_mix_record",
+      "previous_value": {
+        "model": "DW-5600MTM-8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP/INTL",
+        "release_status_as_of_2026_11_17": "November release listed; exact on-sale date to verify",
+        "description": "MONOTONE MIX BASIC original square",
+        "source_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/",
+        "regional_evidence": [
+          {
+            "market": "JP/INTL",
+            "casio_source_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/",
+            "release_or_announcement_month": "November",
+            "status": "November release listed; exact on-sale date to verify"
+          }
+        ],
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "interpretation": "Digital G-SHOCK family",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "5600",
+            "interpretation": "Model-family identifier (not production year)",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "MONOTONE MIX BASIC original square; literal abbreviation expansion not assumed",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "8",
+            "interpretation": "Complete Casio color/configuration code; design described in model notes",
+            "confidence": "documented family or provisional specific interpretation"
+          }
+        ],
+        "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
+        "model_specific_measurements": {
+          "length_mm": null,
+          "width_mm": null,
+          "thickness_mm": null,
+          "weight_g": null
+        },
+        "module_number": null,
+        "decoded_model_code": {
+          "full_reference": "DW-5600MTM-8",
+          "prefix": {
+            "code": "DW",
+            "meaning": "Digital G-SHOCK family",
+            "evidence": "model-family association"
+          },
+          "pre_series_modifier": null,
+          "series": {
+            "code": "5600",
+            "meaning": "Model-family identifier (not production year)"
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "MONOTONE MIX BASIC original square; literal abbreviation expansion not assumed"
+          },
+          "colorway": {
+            "code": "8",
+            "meaning": "Complete Casio color/configuration code; design described in model notes"
+          },
+          "regional_suffix": null,
+          "caveat": "Code segments are syntactically parsed. Meaning beyond evidenced model construction is provisional."
+        },
+        "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
+        "first_confirmed_2026_market": "JP/INTL",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "DW-5600MTM-8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP/INTL",
+        "description": "MONOTONE MIX — Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+        "regional_evidence": [
+          {
+            "market": "JP/INTL",
+            "casio_source_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/",
+            "release_or_announcement_month": "November",
+            "status": "November release listed; exact on-sale date to verify"
+          }
+        ],
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "confidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          {
+            "component": "5600",
+            "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+            "confidence": "Manufacturer model usage"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "confidence": "Collection association; literal expansion unverified"
+          },
+          {
+            "component": "8",
+            "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "confidence": "Model-specific appearance; no universal color claim"
+          }
+        ],
+        "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
+        "model_specific_measurements": {
+          "length_mm": 48.9,
+          "width_mm": 42.8,
+          "thickness_mm": 13.4,
+          "weight_g": 58
+        },
+        "module_number": null,
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DW",
+            "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "evidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          "series_number": {
+            "code": "5600",
+            "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "evidence": "Collection association; literal expansion unverified"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "evidence": "Model-specific appearance; no universal color claim"
+          }
+        },
+        "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
+        "first_confirmed_2026_market": "JP/INTL",
+        "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
+        "outstanding_model_specific_verification_fields": [
+          "module_number",
+          "Japan release day",
+          "literal MTM abbreviation expansion",
+          "launch dates outside Japan"
+        ],
+        "collection": "MONOTONE MIX",
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "japan_reference": "DW-5600MTM-8JF",
+        "regional_aliases": [
+          "DW-5600MTM-8JF"
+        ],
+        "japan_msrp_jpy_tax_included": 15950,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+        "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "DW-5600MTM-8JF",
+            "region": "Japan",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin",
+          "band_material": "Bio-based resin strap",
+          "crystal": "Mineral glass",
+          "water_resistance": "20 bar",
+          "accuracy": "±15 seconds/month",
+          "battery_estimate_years": 5,
+          "manufacturer_listed_features_summary": "Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "checked_on": "2026-12-01",
+          "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+          "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+        },
+        "model_specific_function_claims": {
+          "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+          "battery_estimate_years": 5,
+          "accuracy_seconds_per_month": 15,
+          "alarms": {
+            "count": 1,
+            "type": "Multi-alarm"
+          },
+          "world_time_cities": null,
+          "illumination": "LED Super Illuminator",
+          "stopwatch": "Stopwatch",
+          "timer": true,
+          "hourly_signal": true,
+          "flash_alert": true,
+          "full_auto_calendar": true,
+          "description": "Basic square; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar."
+        },
+        "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MTM-8/"
+          },
+          {
+            "type": "owner-supplied correction",
+            "filename": "mtm.pdf",
+            "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+            "received": "2026-12-01",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "current exact Casio page identity/link check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+            "status": 200,
+            "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+            "title": "DW-5600MTM-8JF | CASIO",
+            "sha256": "4ef114b1c5b1ae6e4aeadfe7ff14a4e677879174dacfd965ed19b49085ed2f19"
+          },
+          {
+            "type": "collection lineup source",
+            "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+            "status": 200
+          }
+        ],
+        "release_status": "Japan release month November 2026; exact day unverified"
+      },
+      "reason": "Implement the supplied Dec 1 MONOTONE MIX exact-model correction without changing canonical identity",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "DW-6900MTM-8JF",
+      "field": "monotone_mix_record",
+      "previous_value": {
+        "model": "DW-6900MTM-8JF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "Monotone editions",
+        "source_url": "https://www.casio.com/jp/watches/gshock/products/gshock/",
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "kind": "family prefix",
+            "interpretation": "digital G-SHOCK family",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "6900",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "MTM",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "8",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": "JF",
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "pattern established"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DW",
+            "meaning": "Casio series family (expansion not formally corroborated)"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "6900",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "Monotone design series; exact code expansion not published"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "gray/silver; preserve exact code 8"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Japan market designation"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number",
+          "Japan MSRP"
+        ]
+      },
+      "new_value": {
+        "model": "DW-6900MTM-8JF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP",
+        "description": "MONOTONE MIX — Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "confidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          {
+            "component": "6900",
+            "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+            "confidence": "Manufacturer model usage"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "confidence": "Collection association; literal expansion unverified"
+          },
+          {
+            "component": "8",
+            "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "confidence": "Model-specific appearance; no universal color claim"
+          },
+          {
+            "component": "JF",
+            "interpretation": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+            "confidence": "Manufacturer Japanese retail-reference usage"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 53.2,
+          "width_mm": 50,
+          "thickness_mm": 18.7,
+          "weight_g": 73
+        },
+        "module_number": null,
+        "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DW",
+            "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "evidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          "series_number": {
+            "code": "6900",
+            "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "evidence": "Collection association; literal expansion unverified"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "evidence": "Model-specific appearance; no universal color claim"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+            "evidence": "Manufacturer Japanese retail-reference usage"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
+        "outstanding_model_specific_verification_fields": [
+          "module_number",
+          "Japan release day",
+          "literal MTM abbreviation expansion",
+          "launch dates outside Japan"
+        ],
+        "collection": "MONOTONE MIX",
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "japan_reference": "DW-6900MTM-8JF",
+        "regional_aliases": [
+          "DW-6900MTM-8"
+        ],
+        "japan_msrp_jpy_tax_included": 17050,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+        "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "DW-6900MTM-8",
+            "region": "Short form of the documented Japanese reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Resin",
+          "band_material": "Resin strap",
+          "crystal": "Mineral glass",
+          "water_resistance": "20 bar",
+          "accuracy": "±15 seconds/month",
+          "battery_estimate_years": 5,
+          "manufacturer_listed_features_summary": "Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar.",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "checked_on": "2026-12-01",
+          "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+          "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+        },
+        "model_specific_function_claims": {
+          "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+          "battery_estimate_years": 5,
+          "accuracy_seconds_per_month": 15,
+          "alarms": {
+            "count": 1,
+            "type": "Multi-alarm"
+          },
+          "world_time_cities": null,
+          "illumination": "LED Super Illuminator",
+          "stopwatch": "Stopwatch",
+          "timer": true,
+          "hourly_signal": true,
+          "flash_alert": true,
+          "full_auto_calendar": true,
+          "description": "Classic triple-graph form; honed front button; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert; full auto calendar."
+        },
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/jp/watches/gshock/products/gshock/"
+          },
+          {
+            "type": "owner-supplied correction",
+            "filename": "mtm.pdf",
+            "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+            "received": "2026-12-01",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "current exact Casio page identity/link check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+            "status": 200,
+            "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+            "title": "DW-6900MTM-8JF | CASIO",
+            "sha256": "ac0c6a105f09f7f92a32fdb74bd4d8c7b1dc48c6470adbc4e576813d60276a14"
+          },
+          {
+            "type": "collection lineup source",
+            "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+            "status": 200
+          }
+        ],
+        "release_status": "Japan release month November 2026; exact day unverified"
+      },
+      "reason": "Implement the supplied Dec 1 MONOTONE MIX exact-model correction without changing canonical identity",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "DW-5900MTM-8JF",
+      "field": "monotone_mix_record",
+      "previous_value": {
+        "model": "DW-5900MTM-8JF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "Monotone editions",
+        "source_url": "https://www.casio.com/jp/watches/gshock/products/gshock/",
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "kind": "family prefix",
+            "interpretation": "digital G-SHOCK family",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "5900",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "MTM",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "8",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": "JF",
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "pattern established"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DW",
+            "meaning": "Casio series family (expansion not formally corroborated)"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "5900",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "Monotone design series; exact code expansion not published"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "gray/silver; preserve exact code 8"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Japan market designation"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number",
+          "Japan MSRP"
+        ]
+      },
+      "new_value": {
+        "model": "DW-5900MTM-8JF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP",
+        "description": "MONOTONE MIX — World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+        "model_code_breakdown": [
+          {
+            "component": "DW",
+            "interpretation": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "confidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          {
+            "component": "5900",
+            "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+            "confidence": "Manufacturer model usage"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "confidence": "Collection association; literal expansion unverified"
+          },
+          {
+            "component": "8",
+            "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "confidence": "Model-specific appearance; no universal color claim"
+          },
+          {
+            "component": "JF",
+            "interpretation": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+            "confidence": "Manufacturer Japanese retail-reference usage"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 51.4,
+          "width_mm": 46.8,
+          "thickness_mm": 15.5,
+          "weight_g": 67
+        },
+        "module_number": null,
+        "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DW",
+            "meaning": "Digital G-SHOCK model-family usage; not a universal expansion of DW.",
+            "evidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          "series_number": {
+            "code": "5900",
+            "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "evidence": "Collection association; literal expansion unverified"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "evidence": "Model-specific appearance; no universal color claim"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Documented Japanese-market reference ending; not manufacturing-country or packaging proof.",
+            "evidence": "Manufacturer Japanese retail-reference usage"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
+        "outstanding_model_specific_verification_fields": [
+          "module_number",
+          "Japan release day",
+          "literal MTM abbreviation expansion",
+          "launch dates outside Japan"
+        ],
+        "collection": "MONOTONE MIX",
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "japan_reference": "DW-5900MTM-8JF",
+        "regional_aliases": [
+          "DW-5900MTM-8"
+        ],
+        "japan_msrp_jpy_tax_included": 15950,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+        "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "DW-5900MTM-8",
+            "region": "Short form of the documented Japanese reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Resin",
+          "band_material": "Resin strap",
+          "crystal": "Mineral glass",
+          "water_resistance": "20 bar",
+          "accuracy": "±15 seconds/month",
+          "battery_estimate_years": 10,
+          "manufacturer_listed_features_summary": "World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar.",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "checked_on": "2026-12-01",
+          "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+          "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+        },
+        "model_specific_function_claims": {
+          "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+          "battery_estimate_years": 10,
+          "accuracy_seconds_per_month": 15,
+          "alarms": {
+            "count": 5,
+            "snooze": true
+          },
+          "world_time_cities": 48,
+          "illumination": "LED Super Illuminator",
+          "stopwatch": "1/100-second",
+          "timer": true,
+          "full_auto_calendar": true,
+          "description": "World time (48 cities); five alarms including one snooze; 1/100-second stopwatch; timer; LED Super Illuminator; full auto calendar."
+        },
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/jp/watches/gshock/products/gshock/"
+          },
+          {
+            "type": "owner-supplied correction",
+            "filename": "mtm.pdf",
+            "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+            "received": "2026-12-01",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "current exact Casio page identity/link check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+            "status": 200,
+            "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+            "title": "DW-5900MTM-8JF | CASIO",
+            "sha256": "cbdf46ea67497e69144067aba7b6f2312595fdba81b847768db17e25f53433d6"
+          },
+          {
+            "type": "collection lineup source",
+            "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+            "status": 200
+          }
+        ],
+        "release_status": "Japan release month November 2026; exact day unverified"
+      },
+      "reason": "Implement the supplied Dec 1 MONOTONE MIX exact-model correction without changing canonical identity",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "DWE-5600MTM-8",
+      "field": "monotone_mix_record",
+      "previous_value": {
+        "model": "DWE-5600MTM-8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP/INTL",
+        "release_status_as_of_2026_11_17": "November release listed; exact on-sale date to verify",
+        "description": "MONOTONE MIX BASIC interchangeable parts 5600",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "regional_evidence": [
+          {
+            "market": "JP/INTL",
+            "casio_source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+            "release_or_announcement_month": "November",
+            "status": "November release listed; exact on-sale date to verify"
+          }
+        ],
+        "model_code_breakdown": [
+          {
+            "component": "DWE",
+            "interpretation": "G-SHOCK square interchanging-component series",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "5600",
+            "interpretation": "Model-family identifier (not production year)",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "MONOTONE MIX BASIC interchangeable parts 5600; literal abbreviation expansion not assumed",
+            "confidence": "documented family or provisional specific interpretation"
+          },
+          {
+            "component": "8",
+            "interpretation": "Complete Casio color/configuration code; design described in model notes",
+            "confidence": "documented family or provisional specific interpretation"
+          }
+        ],
+        "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
+        "model_specific_measurements": {
+          "length_mm": null,
+          "width_mm": null,
+          "thickness_mm": null,
+          "weight_g": null
+        },
+        "module_number": null,
+        "decoded_model_code": {
+          "full_reference": "DWE-5600MTM-8",
+          "prefix": {
+            "code": "DWE",
+            "meaning": "G-SHOCK square interchanging-component series",
+            "evidence": "model-family association"
+          },
+          "pre_series_modifier": null,
+          "series": {
+            "code": "5600",
+            "meaning": "Model-family identifier (not production year)"
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "MONOTONE MIX BASIC interchangeable parts 5600; literal abbreviation expansion not assumed"
+          },
+          "colorway": {
+            "code": "8",
+            "meaning": "Complete Casio color/configuration code; design described in model notes"
+          },
+          "regional_suffix": null,
+          "caveat": "Code segments are syntactically parsed. Meaning beyond evidenced model construction is provisional."
+        },
+        "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
+        "first_confirmed_2026_market": "JP/INTL",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "DWE-5600MTM-8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "JP/INTL",
+        "description": "MONOTONE MIX — Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "regional_evidence": [
+          {
+            "market": "JP/INTL",
+            "casio_source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+            "release_or_announcement_month": "November",
+            "status": "November release listed; exact on-sale date to verify"
+          }
+        ],
+        "model_code_breakdown": [
+          {
+            "component": "DWE",
+            "interpretation": "DWE-series square; this exact variant has a multi-material construction. Keep DWE intact; no invented D-W-E letter meanings.",
+            "confidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          {
+            "component": "5600",
+            "interpretation": "Distinct G-SHOCK series identifier, not a production year or module number.",
+            "confidence": "Manufacturer model usage"
+          },
+          {
+            "component": "MTM",
+            "interpretation": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "confidence": "Collection association; literal expansion unverified"
+          },
+          {
+            "component": "8",
+            "interpretation": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "confidence": "Model-specific appearance; no universal color claim"
+          }
+        ],
+        "source_confidence": "official Casio regional announcement/collection/product listing; launch status scoped to source market",
+        "model_specific_measurements": {
+          "length_mm": 48.9,
+          "width_mm": 43.8,
+          "thickness_mm": 13.7,
+          "weight_g": 94
+        },
+        "module_number": null,
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "DWE",
+            "meaning": "DWE-series square; this exact variant has a multi-material construction. Keep DWE intact; no invented D-W-E letter meanings.",
+            "evidence": "Manufacturer family usage; supplied exact-model reference"
+          },
+          "series_number": {
+            "code": "5600",
+            "meaning": "Distinct G-SHOCK series identifier, not a production year or module number."
+          },
+          "post_series_modifier": {
+            "code": "MTM",
+            "meaning": "This exact model belongs to the MONOTONE MIX collection. Collection association is documented; literal letter-by-letter expansion remains unverified.",
+            "evidence": "Collection association; literal expansion unverified"
+          },
+          "color_design_code": {
+            "code": "8",
+            "meaning": "Exact MONOTONE MIX black-and-gray appearance. Casio configuration code 8 is preserved; no universal color claim.",
+            "evidence": "Model-specific appearance; no universal color claim"
+          }
+        },
+        "decoder_caveat": "Do not translate post-series letters into universal Casio code meanings; verify family-specific construction.",
+        "first_confirmed_2026_market": "JP/INTL",
+        "verification_audit_status": "Manufacturer-sourced specification update supplied in mtm.pdf; exact current product title/link checked 2026-12-01. Independent archive-content verification pending.",
+        "outstanding_model_specific_verification_fields": [
+          "module_number",
+          "Japan release day",
+          "literal MTM abbreviation expansion",
+          "launch dates outside Japan"
+        ],
+        "collection": "MONOTONE MIX",
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "japan_reference": "DWE-5600MTM-8JF",
+        "regional_aliases": [
+          "DWE-5600MTM-8JF"
+        ],
+        "japan_msrp_jpy_tax_included": 28050,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "collection_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "DWE-5600MTM-8JF",
+            "region": "Japan",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Carbon-fiber-reinforced resin center / bio-based resin bezel",
+          "band_material": "Metal / resin composite bracelet; one-push three-fold clasp",
+          "crystal": "Mineral glass",
+          "water_resistance": "20 bar",
+          "accuracy": "±15 seconds/month",
+          "battery_estimate_years": 5,
+          "manufacturer_listed_features_summary": "Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert.",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "checked_on": "2026-12-01",
+          "confidence": "Supplied manufacturer-sourced PDF; exact Casio page identity and link independently checked",
+          "caveat": "Module number, exact on-sale day, and literal MTM expansion are unverified. Archive content review is separate."
+        },
+        "model_specific_function_claims": {
+          "scope": "Published exact-watch capabilities; module has not been identified and no shared-module profile is inferred",
+          "battery_estimate_years": 5,
+          "accuracy_seconds_per_month": 15,
+          "alarms": {
+            "count": 1,
+            "type": "Multi-alarm"
+          },
+          "world_time_cities": null,
+          "illumination": "LED Super Illuminator",
+          "stopwatch": "Stopwatch",
+          "timer": true,
+          "hourly_signal": true,
+          "flash_alert": true,
+          "description": "Carbon Core Guard; mixed stainless-steel, urethane and fine-resin links with translucent accent; LED Super Illuminator; stopwatch; timer; one multi-alarm and hourly signal; flash alert."
+        },
+        "family_specific_suffix_note": "MTM associates this exact watch with the MONOTONE MIX collection; a literal letter expansion is unverified. DWE remains one prefix and does not establish a universal meaning for E.",
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/"
+          },
+          {
+            "type": "owner-supplied correction",
+            "filename": "mtm.pdf",
+            "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+            "received": "2026-12-01",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "current exact Casio page identity/link check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+            "status": 200,
+            "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+            "title": "DWE-5600MTM-8JF | CASIO",
+            "sha256": "a9a98b38c8f564a43f863e72c97f69bfe7b1c371b81c69f3fd26fb114deb55d5"
+          },
+          {
+            "type": "collection lineup source",
+            "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+            "status": 200
+          }
+        ],
+        "release_status": "Japan release month November 2026; exact day unverified"
+      },
+      "reason": "Implement the supplied Dec 1 MONOTONE MIX exact-model correction without changing canonical identity",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+      "date": "2026-12-01"
     }
   ],
   "audit_methodology": {
@@ -19703,6 +21017,23 @@
       "not_exhaustive": true,
       "original_source_records_preserved": 205,
       "source_policy": "Official Casio product/support/news; no ShockBase"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "MONOTONE MIX four-record correction",
+      "starting_records": 203,
+      "resulting_records": 203,
+      "newly_discovered_models": 0,
+      "models_updated": [
+        "DW-5600MTM-8",
+        "DW-6900MTM-8JF",
+        "DW-5900MTM-8JF",
+        "DWE-5600MTM-8"
+      ],
+      "canonical_keys_changed": false,
+      "regional_aliases": "Reference records and detail lookups only; no new canonical master entries or physical-watch groups",
+      "module_policy": "All four module numbers remain null",
+      "source_pdf_sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b"
     }
   ],
   "original_baseline": {
@@ -19838,5 +21169,52 @@
       "LOV-26A-1 is sold as pair; two component model codes retained in description and not independently counted as separately sold new references.",
       "Latest count is a working register, not an exhaustive worldwide factory census."
     ]
-  }
+  },
+  "supplemental_sources": [
+    {
+      "filename": "mtm.pdf",
+      "sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b",
+      "received": "2026-12-01",
+      "pages": 6,
+      "physical_watches_updated": 4,
+      "current_page_checks": [
+        {
+          "url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "status": 200,
+          "final_url": "https://gshock.casio.com/intl/products/digital/monotone-mix/",
+          "title": "Digital - MONOTONE MIX | CASIO",
+          "sha256": "de1efa170911e531dc31d6d73c439a5978d521a182a60c05554f328960497a1d"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+          "title": "DW-5600MTM-8JF | CASIO",
+          "sha256": "4ef114b1c5b1ae6e4aeadfe7ff14a4e677879174dacfd965ed19b49085ed2f19"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-6900MTM-8/",
+          "title": "DW-6900MTM-8JF | CASIO",
+          "sha256": "ac0c6a105f09f7f92a32fdb74bd4d8c7b1dc48c6470adbc4e576813d60276a14"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5900MTM-8/",
+          "title": "DW-5900MTM-8JF | CASIO",
+          "sha256": "cbdf46ea67497e69144067aba7b6f2312595fdba81b847768db17e25f53433d6"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "status": 200,
+          "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+          "title": "DWE-5600MTM-8JF | CASIO",
+          "sha256": "a9a98b38c8f564a43f863e72c97f69bfe7b1c371b81c69f3fd26fb114deb55d5"
+        }
+      ],
+      "archive_status": "No archived snapshot supplied or independently retrieved for this correction; no archive verification is claimed."
+    }
+  ]
 }

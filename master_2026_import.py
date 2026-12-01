@@ -9,11 +9,11 @@ UNCERTAINTY='Latest supplied 2026 manufacturer-page research. Retains exact mode
 def fact(n,id,field,value):
  return {'value':value,'uncertainty':UNCERTAINTY,'sources':[{'kind':'user_provided','provided_by':n['provided_by'],'permission':'user_provided','reference':REFERENCE,'source_sha256':n['_checksum'],'accessed':n['received'],'locator':id+' / corrected 2026 master record','evidence':id+': '+field+' = '+json.dumps(value,ensure_ascii=False)}]}
 def payload(root):
- n=specs.load(root/REFERENCE);n['_checksum']=specs.digest(n);records=[];updates=[]
+ n=specs.load(root/REFERENCE);n['_checksum']=specs.digest(n);records=[];updates=[];reference_aliases={}
  for row in n['models']:
   id=row['model'];evidence={'current_record':row,'dated_changes':[x for x in n['dated_field_changes'] if x['model']==id],'status':n['status']}
   records.append({'kind':'model','id':id,'specs':{'master_2026_evidence':fact(n,id,'master_2026_evidence',evidence)}})
-  # Only the 36 model-specific audit rows authorize scalar updates. The other rows are retained research.
+  # Only explicit model-specific specification rows authorize scalar updates.
   official=row.get('official_model_specifications')
   if not official:continue
   values={};m=row.get('model_specific_measurements') or {}
@@ -21,6 +21,9 @@ def payload(root):
   if isinstance(m.get('weight_g'),(int,float)):values['weight_g']=m['weight_g']
   for field,key in [('case_material','case_bezel_material'),('band_material','band_material'),('glass','crystal'),('water_resistance_rating','water_resistance')]:
    if official.get(key) is not None:values[field]=official[key]
+  if row.get('regional_aliases'):
+   values['supplied_aliases']=row.get('regional_aliases',[])
+   reference_aliases.update({alias:id for alias in row.get('regional_aliases',[])})
   module=row.get('module_number') or row.get('module')
   if module is not None:values['module_id']=str(module)
   for field,value in values.items():updates.append({'id':id,'field':field,'fact':fact(n,id,field,value)})
@@ -40,7 +43,7 @@ def payload(root):
  for module,ids in module_models.items():
   evidence={'associated_watch_identifiers':ids,'status':'Explicit model-specific module association; functional specifications not transcribed in this update.'}
   records.append({'kind':'module','id':module,'specs':{'master_2026_evidence':fact(n,module,'master_2026_evidence',evidence)}})
- data={'schema_version':1,'source_reference':REFERENCE,'source_sha256':n['_checksum'],'source_file_sha256':hashlib.sha256((root/REFERENCE).read_bytes()).hexdigest(),'received':n['received'],'current_identifiers':[r['model'] for r in n['models']],'watch_identifiers':[r['model'] for r in n['models'] if not r['model'].startswith(('LOV-','GSET-'))]+regional,'regional_identifiers':regional,'clock_identifiers':[],'package_identifiers':[r['model'] for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))],'category_resolutions':{r['model']:'package' for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))},'identifier_occurrences':[r['model'] for r in n['models']]+regional,'records':[{'kind':r['kind'],'id':r['id'],'specs':{k:f['value'] for k,f in r['specs'].items()}} for r in records],'updates':updates,'aliases':{'GMA-S110XG-4':'GMA-S110XG-4A'},'merged_record_archive':n['merged_record_archive'],'dated_field_changes':n['dated_field_changes'],'audit_methodology':n['audit_methodology']}
+ data={'schema_version':1,'source_reference':REFERENCE,'source_sha256':n['_checksum'],'source_file_sha256':hashlib.sha256((root/REFERENCE).read_bytes()).hexdigest(),'received':n['received'],'current_identifiers':[r['model'] for r in n['models']],'watch_identifiers':[r['model'] for r in n['models'] if not r['model'].startswith(('LOV-','GSET-'))]+regional,'regional_identifiers':regional,'clock_identifiers':[],'package_identifiers':[r['model'] for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))],'category_resolutions':{r['model']:'package' for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))},'identifier_occurrences':[r['model'] for r in n['models']]+regional,'records':[{'kind':r['kind'],'id':r['id'],'specs':{k:f['value'] for k,f in r['specs'].items()}} for r in records],'updates':updates,'reference_aliases':reference_aliases,'aliases':{'GMA-S110XG-4':'GMA-S110XG-4A'},'merged_record_archive':n['merged_record_archive'],'dated_field_changes':n['dated_field_changes'],'audit_methodology':n['audit_methodology']}
  return records,data
 
 def apply_to_catalog(catalog,root):
@@ -54,7 +57,7 @@ def apply_to_catalog(catalog,root):
   if current:history.append({'id':model['id'],'field':field,'superseded_fact':copy.deepcopy(current)})
   model['specs'][field]={**copy.deepcopy(incoming),'status':'pending_review'}
   if field=='module_id':model['specs'].pop('module_candidates',None)
- catalog['report']['master_2026_corrections']={'audit_records':36,'dated_field_events':78,'field_updates':len(data['updates']),'superseded_or_retained':history}
+ catalog['report']['master_2026_corrections']={'audit_records':sum(bool(r['specs'].get('master_2026_evidence',{}).get('current_record',{}).get('official_model_specifications')) for r in data['records']),'dated_field_events':len(data['dated_field_changes']),'field_updates':len(data['updates']),'superseded_or_retained':history}
  return catalog
 
 def artifacts(root):
