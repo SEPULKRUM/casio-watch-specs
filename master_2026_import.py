@@ -43,13 +43,20 @@ def payload(root):
  for module,ids in module_models.items():
   evidence={'associated_watch_identifiers':ids,'status':'Explicit model-specific module association; functional specifications not transcribed in this update.'}
   records.append({'kind':'module','id':module,'specs':{'master_2026_evidence':fact(n,module,'master_2026_evidence',evidence)}})
+ # Explicit module supplements contain movement functions only, never watch exteriors.
+ for supplement in n.get('module_updates',[]):
+  module=supplement['module'];fields=supplement['specifications']
+  if not set(fields)<=specs.MODULE_FIELDS:raise ValueError('Unsupported module supplement field')
+  evidence={'current_record':supplement,'dated_changes':[],'status':'Current official movement documentation checked; source scope retained'}
+  records.append({'kind':'module','id':module,'specs':{'master_2026_evidence':fact(n,module,'master_2026_evidence',evidence)}})
+  updates.extend({'kind':'module','id':module,'field':field,'fact':fact(n,module,field,value)} for field,value in fields.items())
  data={'schema_version':1,'source_reference':REFERENCE,'source_sha256':n['_checksum'],'source_file_sha256':hashlib.sha256((root/REFERENCE).read_bytes()).hexdigest(),'received':n['received'],'current_identifiers':[r['model'] for r in n['models']],'watch_identifiers':[r['model'] for r in n['models'] if not r['model'].startswith(('LOV-','GSET-'))]+regional,'regional_identifiers':regional,'clock_identifiers':[],'package_identifiers':[r['model'] for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))],'category_resolutions':{r['model']:'package' for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))},'identifier_occurrences':[r['model'] for r in n['models']]+regional,'records':[{'kind':r['kind'],'id':r['id'],'specs':{k:f['value'] for k,f in r['specs'].items()}} for r in records],'updates':updates,'reference_aliases':reference_aliases,'aliases':{'GMA-S110XG-4':'GMA-S110XG-4A'},'merged_record_archive':n['merged_record_archive'],'dated_field_changes':n['dated_field_changes'],'audit_methodology':n['audit_methodology']}
  return records,data
 
 def apply_to_catalog(catalog,root):
  _,data=payload(root);history=[]
  for update in data['updates']:
-  model=catalog['models'][update['id']];field=update['field'];current=model['specs'].get(field);incoming=update['fact']
+  model=catalog['modules' if update.get('kind')=='module' else 'models'][update['id']];field=update['field'];current=model['specs'].get(field);incoming=update['fact']
   if current and current.get('status')=='verified':
    if current['value']!=incoming['value']:history.append({'id':model['id'],'field':field,'retained_source_checked':True,'current_value':current['value'],'new_supplied_value':incoming['value']})
    continue

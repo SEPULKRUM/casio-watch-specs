@@ -12972,52 +12972,52 @@
       "accepted": true
     },
     "GWRB3000A2A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000A-2A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "status": 200,
+      "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+      "title": "GWR-B3000A-2AJF | CASIO",
       "kind": "product",
       "page_model": "GWR-B3000A-2A",
+      "checked_at": "2026-12-01",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-2026-master-corrections-2026-11-17.json"
       ],
-      "checked_at": "2026-11-18T00:04:22.148546+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000A-2A/",
-      "sha256": "19535badd062dfb4e8a97c4391357b67085fd14f212d554721c6d5d8fe8e0ea6",
-      "title": "GWR-B3000A-2A | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/"
     },
     "GWRB3000B8A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000B-8A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "status": 200,
+      "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+      "title": "GWR-B3000B-8AJF | CASIO",
       "kind": "product",
       "page_model": "GWR-B3000B-8A",
+      "checked_at": "2026-12-01",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-2026-master-corrections-2026-11-17.json"
       ],
-      "checked_at": "2026-11-18T00:04:22.399939+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000B-8A/",
-      "sha256": "b0f16c42edf8dd4a40ac68a99c8015c3c6f93edc0150d73ee22c093e2e58a765",
-      "title": "GWR-B3000B-8A | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/"
     },
     "GWRB30001A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000-1A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "status": 200,
+      "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+      "title": "GWR-B3000-1AJF | CASIO",
       "kind": "product",
       "page_model": "GWR-B3000-1A",
+      "checked_at": "2026-12-01",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-2026-master-corrections-2026-11-17.json"
       ],
-      "checked_at": "2026-11-18T00:04:22.497401+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000-1A/",
-      "sha256": "853695b245adccf6fcaee53eedf9ed5c7eb6e07be22430155d263f6591b310b0",
-      "title": "GWR-B3000-1A | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/"
     },
     "MRGBF1000EB1A": {
       "url": "https://www.casio.com/intl/watches/gshock/product.MRG-BF1000EB-1A/",
@@ -82520,6 +82520,22 @@
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
+    },
+    "GWRB3000SC1A": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "status": 200,
+      "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+      "title": "GWR-B3000SC-1AJR | CASIO",
+      "kind": "product",
+      "page_model": "GWR-B3000SC-1A",
+      "checked_at": "2026-12-01",
+      "source_references": [
+        "research/supplied-2026-master-corrections-2026-11-17.json"
+      ],
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
     }
   },
   "checks": [
@@ -176526,6 +176542,70 @@
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "status": 200,
+      "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+      "title": "GWR-B3000-1AJF | CASIO",
+      "kind": "product",
+      "page_model": "GWR-B3000-1A",
+      "checked_at": "2026-12-01",
+      "source_references": [
+        "research/supplied-2026-master-corrections-2026-11-17.json"
+      ],
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "status": 200,
+      "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+      "title": "GWR-B3000A-2AJF | CASIO",
+      "kind": "product",
+      "page_model": "GWR-B3000A-2A",
+      "checked_at": "2026-12-01",
+      "source_references": [
+        "research/supplied-2026-master-corrections-2026-11-17.json"
+      ],
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "status": 200,
+      "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+      "title": "GWR-B3000B-8AJF | CASIO",
+      "kind": "product",
+      "page_model": "GWR-B3000B-8A",
+      "checked_at": "2026-12-01",
+      "source_references": [
+        "research/supplied-2026-master-corrections-2026-11-17.json"
+      ],
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "status": 200,
+      "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+      "title": "GWR-B3000SC-1AJR | CASIO",
+      "kind": "product",
+      "page_model": "GWR-B3000SC-1A",
+      "checked_at": "2026-12-01",
+      "source_references": [
+        "research/supplied-2026-master-corrections-2026-11-17.json"
+      ],
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
     }
   ],
   "schema_version": 1,
@@ -176735,8 +176815,8 @@
     "sitemaps_retrieved": 32,
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
-    "selected_groups": 5123,
-    "checked_requests": 5858,
+    "selected_groups": 5124,
+    "checked_requests": 5862,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked."
   },
   "selection_history": [
@@ -176894,6 +176974,139 @@
         "accepted": true
       },
       "reason": "Use the exact Casio Japan model page requested by the supplied MONOTONE MIX correction",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "GWRB30001A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000-1A/",
+        "kind": "product",
+        "page_model": "GWR-B3000-1A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:22.497401+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000-1A/",
+        "sha256": "853695b245adccf6fcaee53eedf9ed5c7eb6e07be22430155d263f6591b310b0",
+        "title": "GWR-B3000-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+        "status": 200,
+        "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+        "title": "GWR-B3000-1AJF | CASIO",
+        "kind": "product",
+        "page_model": "GWR-B3000-1A",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/"
+      },
+      "reason": "Individually checked exact Japan GWR-B3000 model page",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "GWRB3000A2A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000A-2A/",
+        "kind": "product",
+        "page_model": "GWR-B3000A-2A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:22.148546+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000A-2A/",
+        "sha256": "19535badd062dfb4e8a97c4391357b67085fd14f212d554721c6d5d8fe8e0ea6",
+        "title": "GWR-B3000A-2A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+        "status": 200,
+        "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+        "title": "GWR-B3000A-2AJF | CASIO",
+        "kind": "product",
+        "page_model": "GWR-B3000A-2A",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/"
+      },
+      "reason": "Individually checked exact Japan GWR-B3000 model page",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "GWRB3000B8A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000B-8A/",
+        "kind": "product",
+        "page_model": "GWR-B3000B-8A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:22.399939+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000B-8A/",
+        "sha256": "b0f16c42edf8dd4a40ac68a99c8015c3c6f93edc0150d73ee22c093e2e58a765",
+        "title": "GWR-B3000B-8A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+        "status": 200,
+        "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+        "title": "GWR-B3000B-8AJF | CASIO",
+        "kind": "product",
+        "page_model": "GWR-B3000B-8A",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/"
+      },
+      "reason": "Individually checked exact Japan GWR-B3000 model page",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "GWRB3000SC1A",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+        "status": 200,
+        "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+        "title": "GWR-B3000SC-1AJR | CASIO",
+        "kind": "product",
+        "page_model": "GWR-B3000SC-1A",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+      },
+      "reason": "Individually checked exact Japan GWR-B3000 model page",
       "date": "2026-12-01"
     }
   ]

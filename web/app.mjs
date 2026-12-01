@@ -95,7 +95,17 @@ function openModel(id,write=true){
 }
 
 
+function appendGwrFamilyComparison(body,id){
+ const row=master2026.records.find(r=>r.kind==='model'&&r.id===id)?.specs.master_2026_evidence.current_record;
+ if(row?.collection!=='GWR-B3000')return;
+ const section=el('section',undefined,'detail-section gwr-family-comparison');section.append(el('h3','GWR-B3000 family — four configurations'),el('p','Select a variant to open its own specifications. Dimensions and materials were checked separately on each Casio product page.','detail-description'));
+ const scroll=el('div');scroll.style.overflowX='auto';const table=el('table'),caption=el('caption','Japan references and tax-inclusive launch prices'),head=el('thead'),hr=el('tr');for(const title of ['Model','Japan release','Price (JPY, tax included)','Weight','Band / finish'])hr.append(el('th',title));head.append(hr);const rows=el('tbody');
+ for(const record of master2026.records.filter(r=>r.kind==='model'&&r.specs.master_2026_evidence.current_record.collection==='GWR-B3000')){const v=record.specs.master_2026_evidence.current_record,tr=el('tr'),name=el('td'),button=el('button',v.model,'text-button');button.type='button';button.setAttribute('aria-label','Open '+v.model);button.setAttribute('aria-pressed',String(v.model===id));button.addEventListener('click',()=>openModel(v.model));name.append(button);tr.append(name,el('td',v.japan_release_month+(v.model.includes('SC')?' · scheduled as of Dec 1, 2026':'')),el('td',v.japan_msrp_jpy_tax_included.toLocaleString('en-US')),el('td',v.model_specific_measurements.weight_g+' g'),el('td',v.official_model_specifications.band_material+'; '+v.official_model_specifications.case_finish));rows.append(tr)}
+ table.append(caption,head,rows);scroll.append(table);section.append(scroll,el('p','SC = Special Color / Special Edition is a strong interpretation, not a manufacturer-defined acronym. Casio confirms the multi-fiber strap and aviation color scheme. The pull tab is an inspired watch-strap design, not an aircraft ejection-system component.','detail-description'));body.append(section);
+}
+
 function appendMaster2026(body,id,model){
+ appendGwrFamilyComparison(body,id);
  const evidence=value(model,'master_2026_evidence');if(!evidence)return;
  const section=el('section',undefined,'detail-section');section.append(el('h3','Current 2026 master specifications and corrections'),el('p','Current exact-model record from the updated master. Manufacturer-page checks are scoped to the cited fields; unknowns and unreleased/postponed status remain explicit.','detail-description'));
  if(evidence.current_record.related_canonical_model){const b=el('button','View current specifications: '+evidence.current_record.related_canonical_model,'text-button detail-link');b.type='button';b.addEventListener('click',()=>openModel(evidence.current_record.related_canonical_model));section.append(b)}

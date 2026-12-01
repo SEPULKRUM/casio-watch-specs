@@ -4,7 +4,7 @@ import catalog,specs,master_2026_import as importer
 ROOT=Path(__file__).resolve().parents[1]
 class Master2026CorrectionsTests(unittest.TestCase):
  def test_complete_current_inventory_and_history(self):
-  n=specs.load(ROOT/importer.REFERENCE);records,data=importer.payload(ROOT);self.assertEqual(len(n['models']),203);self.assertEqual(len(n['dated_field_changes']),82);self.assertEqual(len(n['merged_record_archive']),2);self.assertEqual(sum('official_model_specifications' in r for r in n['models']),40);self.assertEqual({r['model'] for r in n['models']}|set(data['regional_identifiers']),{r['id'] for r in records if r['kind']=='model'})
+  n=specs.load(ROOT/importer.REFERENCE);records,data=importer.payload(ROOT);self.assertEqual(len(n['models']),204);self.assertEqual(len(n['dated_field_changes']),86);self.assertEqual(len(n['merged_record_archive']),2);self.assertEqual(sum('official_model_specifications' in r for r in n['models']),44);self.assertEqual({r['model'] for r in n['models']}|set(data['regional_identifiers']),{r['id'] for r in records if r['kind']=='model'})
  def test_reproducible_and_bound_to_exact_supplied_evidence(self):
   for name,s in importer.artifacts(ROOT).items():self.assertEqual((ROOT/name).read_text(),s)
   records,_=importer.payload(ROOT);catalog.validate_user_evidence(ROOT,records)

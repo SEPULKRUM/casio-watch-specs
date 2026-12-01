@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Application audit of supplied model segmentations, whole-prefix community readings, guide examples and heritage mappings. It verifies coverage and source scope, not unpublished official acronym expansions.",
-  "source_cases": 1388,
+  "source_cases": 1389,
   "counts": {
-    "applied": 443,
+    "applied": 444,
     "syntax_corrected": 105,
     "superseded_by_current_master": 203,
     "partial_or_unverified_source_grouping": 483,
@@ -4203,6 +4203,29 @@
         "110",
         "XG",
         "4A"
+      ]
+    },
+    {
+      "identifier": "GWR-B3000SC-1AJR",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GWR",
+        "B",
+        "3000",
+        "SC",
+        "1A",
+        "JR"
+      ],
+      "supplied_tokens": [
+        "GWR",
+        "B",
+        "3000",
+        "SC",
+        "1A",
+        "JR"
       ]
     },
     {

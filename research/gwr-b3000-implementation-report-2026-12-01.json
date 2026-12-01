@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-01",
+  "source_document": "GWR-B3000_Family_Implementation_2026-12-01.pdf",
+  "canonical_master_records": {
+    "before": 203,
+    "after": 204
+  },
+  "watch_groups": {
+    "before": 29354,
+    "after": 29355
+  },
+  "watch_identifiers": {
+    "before": 30077,
+    "after": 30079
+  },
+  "new_physical_watch": "GWR-B3000SC-1AJR",
+  "new_search_references": [
+    "GWR-B3000SC-1AJR",
+    "GWR-B3000SC-1A"
+  ],
+  "updated_existing_models": [
+    "GWR-B3000-1AJF",
+    "GWR-B3000A-2AJF",
+    "GWR-B3000B-8AJF"
+  ],
+  "unrelated_master_records_changed": 0,
+  "changed_existing_module_profiles": [
+    "5756"
+  ],
+  "missing_eligible_identifiers": 0,
+  "source_checks": [
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "status": 200,
+      "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+      "title": "GWR-B3000-1AJF | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "status": 200,
+      "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+      "title": "GWR-B3000A-2AJF | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "status": 200,
+      "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+      "title": "GWR-B3000B-8AJF | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "status": 200,
+      "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+      "title": "GWR-B3000SC-1AJR | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+      "status": 200,
+      "sha256": "f84185f6637f5f598fe447e244f791c6c851622a5adcb1197754b169ea9dc0e8",
+      "title": "GWR-B3000SC-1A | CASIO"
+    },
+    {
+      "url": "https://gshock.casio.com/intl/products/master-of-g/gwr-b3000sc/",
+      "status": 200,
+      "sha256": "21c3bfac4c3ec04a545077dd646ca725f93610c821adb83962299c6adcc2ea7e",
+      "title": "GWR-B3000SC | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+      "status": 200,
+      "sha256": "e6627047a3a9f00ebc11458450c6a796aec5dbbd278cd0cd3e387876e759b047",
+      "title": "Casio to Release G-SHOCK Engineered for Precision and Toughness  in Extreme Aerial Conditions | CASIO"
+    },
+    {
+      "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+      "status": 200,
+      "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+      "title": "Operation Guide 5756"
+    }
+  ],
+  "archives": [
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "archive_lookup": []
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "archive_lookup": []
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "archive_lookup": []
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "archive_lookup": []
+    }
+  ],
+  "release_policy": "SC Japan December 2026 scheduled; UK NEW 11/2026 listing stored separately",
+  "interpretation_policy": "SC Special Color / Special Edition remains inferred; Casio-confirmed strap construction is separate",
+  "images_added": 0,
+  "qa": "Data, real detail-renderer DOM contract, source reproducibility and regression suites; no visual browser QA available"
+}

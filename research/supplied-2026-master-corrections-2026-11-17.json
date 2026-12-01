@@ -562,47 +562,41 @@
       "release_month": "July",
       "market": "JP",
       "release_status_as_of_2026_11_17": "released",
-      "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
-      "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+      "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Silver-tone stainless-steel bezel.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
       "model_code_breakdown": [
         {
           "component": "GWR",
-          "kind": "family prefix",
-          "interpretation": "GRAVITYMASTER aviation G-SHOCK",
-          "confidence": "documented usage"
+          "kind": "family_prefix",
+          "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+          "confidence": "Manufacturer family usage"
         },
         {
           "component": "B",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "series-specific; literal expansion not assumed",
-          "confidence": "not established"
+          "kind": "pre_series_modifier",
+          "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+          "confidence": "Manufacturer feature; model-specific association"
         },
         {
           "component": "3000",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "kind": "series_number",
+          "interpretation": "Series identifier, not a year or module number",
+          "confidence": "Model identifier"
         },
         {
           "component": "1A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
+          "kind": "color_design_code",
+          "interpretation": "Black/dark design code",
+          "confidence": "Exact-model color/configuration"
         },
         {
           "component": "JF",
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "pattern established"
+          "kind": "regional_reference",
+          "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "confidence": "Manufacturer retail reference"
         }
       ],
-      "source_confidence": "casio official announcement or product listing",
+      "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
       "model_specific_measurements": {
         "length_mm": 56.7,
         "width_mm": 47.3,
@@ -610,40 +604,120 @@
         "weight_g": 102
       },
       "module_number": "5756",
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
-      "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+      "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+      "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
       "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GWR",
-          "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+          "evidence": "Manufacturer family usage"
         },
         "pre_series_modifier": {
           "code": "B",
-          "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+          "evidence": "Manufacturer feature; model-specific association"
         },
         "series_number": {
           "code": "3000",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Series identifier, not a year or module number",
+          "evidence": "Model identifier"
         },
         "color_design_code": {
           "code": "1A",
-          "meaning": "black/dark base; preserve exact code 1A"
+          "meaning": "Black/dark design code",
+          "evidence": "Exact-model color/configuration"
         },
         "regional_reference": {
           "code": "JF",
-          "meaning": "Japan market designation"
+          "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "evidence": "Manufacturer retail reference"
         }
       },
-      "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+      "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
       "outstanding_model_specific_verification_fields": [
-        "Japan MSRP"
-      ]
+        "Exact Japan on-sale day",
+        "Specific rechargeable cell part number"
+      ],
+      "family": "GRAVITYMASTER",
+      "collection": "GWR-B3000",
+      "japan_release_month": "2026-07",
+      "japan_release_day": null,
+      "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+      "japan_reference": "GWR-B3000-1AJF",
+      "regional_aliases": [
+        "GWR-B3000-1A"
+      ],
+      "japan_msrp_jpy_tax_included": 110000,
+      "price_currency": "JPY",
+      "price_includes_tax": true,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GWR-B3000-1A",
+          "region": "Short reference of the exact Japan product",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+        "band_material": "Bio-based soft urethane band",
+        "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+        "water_resistance": "20 bar (200 m nominal rating)",
+        "construction": [
+          "Triple G Resist: shock, centrifugal-force and vibration resistance",
+          "Carbon Core Guard"
+        ],
+        "crown": "Screw-lock crown",
+        "wrist_circumference_mm": [
+          145,
+          215
+        ],
+        "luminous_markers": "Neobrite",
+        "case_finish": "Silver-tone stainless-steel bezel",
+        "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+        "checked_on": "2026-12-01",
+        "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+        "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+      },
+      "module_functions_reference": {
+        "module": "5756",
+        "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+      },
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+        },
+        {
+          "type": "owner-supplied research",
+          "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+          "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+          "received": "2026-12-01",
+          "pages": 6
+        },
+        {
+          "type": "exact current manufacturer product content check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+          "status": 200,
+          "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+          "title": "GWR-B3000-1AJF | CASIO",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "type": "module guide",
+          "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "source_checked_model_specific": true
     },
     {
       "model": "GWR-B3000A-2AJF",
@@ -652,87 +726,173 @@
       "release_month": "July",
       "market": "JP",
       "release_status_as_of_2026_11_17": "released",
-      "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
-      "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+      "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Blue ion-plated bezel.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
       "model_code_breakdown": [
         {
           "component": "GWR",
-          "kind": "family prefix",
-          "interpretation": "GRAVITYMASTER aviation G-SHOCK",
-          "confidence": "documented usage"
+          "kind": "family_prefix",
+          "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+          "confidence": "Manufacturer family usage"
         },
         {
           "component": "B",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "series-specific; literal expansion not assumed",
-          "confidence": "not established"
+          "kind": "pre_series_modifier",
+          "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+          "confidence": "Manufacturer feature; model-specific association"
         },
         {
           "component": "3000",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "kind": "series_number",
+          "interpretation": "Series identifier, not a year or module number",
+          "confidence": "Model identifier"
         },
         {
           "component": "A",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "kind": "post_series_modifier",
+          "interpretation": "Blue IP special design variant; literal A expansion is not confirmed.",
+          "confidence": "Manufacturer configuration; literal letter expansion unverified"
         },
         {
           "component": "2A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
+          "kind": "color_design_code",
+          "interpretation": "Blue design code",
+          "confidence": "Exact-model color/configuration"
         },
         {
           "component": "JF",
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "pattern established"
+          "kind": "regional_reference",
+          "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "confidence": "Manufacturer retail reference"
         }
       ],
-      "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
+      "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+      "model_specific_measurements": {
+        "length_mm": 56.7,
+        "width_mm": 47.3,
+        "thickness_mm": 14.1,
+        "weight_g": 102
+      },
       "module_number": "5756",
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
-      "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+      "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+      "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
       "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GWR",
-          "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+          "evidence": "Manufacturer family usage"
         },
         "pre_series_modifier": {
           "code": "B",
-          "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+          "evidence": "Manufacturer feature; model-specific association"
         },
         "series_number": {
           "code": "3000",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Series identifier, not a year or module number",
+          "evidence": "Model identifier"
         },
         "post_series_modifier": {
           "code": "A",
-          "meaning": "Code A distinguishes this physical/edition variant; exact universal expansion not confirmed"
+          "meaning": "Blue IP special design variant; literal A expansion is not confirmed.",
+          "evidence": "Manufacturer configuration; literal letter expansion unverified"
         },
         "color_design_code": {
           "code": "2A",
-          "meaning": "blue; preserve exact code 2A"
+          "meaning": "Blue design code",
+          "evidence": "Exact-model color/configuration"
         },
         "regional_reference": {
           "code": "JF",
-          "meaning": "Japan market designation"
+          "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "evidence": "Manufacturer retail reference"
         }
       },
-      "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+      "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "Japan MSRP"
-      ]
+        "Exact Japan on-sale day",
+        "Specific rechargeable cell part number"
+      ],
+      "family": "GRAVITYMASTER",
+      "collection": "GWR-B3000",
+      "japan_release_month": "2026-07",
+      "japan_release_day": null,
+      "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+      "japan_reference": "GWR-B3000A-2AJF",
+      "regional_aliases": [
+        "GWR-B3000A-2A"
+      ],
+      "japan_msrp_jpy_tax_included": 126500,
+      "price_currency": "JPY",
+      "price_includes_tax": true,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GWR-B3000A-2A",
+          "region": "Short reference of the exact Japan product",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+        "band_material": "Bio-based soft urethane band",
+        "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+        "water_resistance": "20 bar (200 m nominal rating)",
+        "construction": [
+          "Triple G Resist: shock, centrifugal-force and vibration resistance",
+          "Carbon Core Guard"
+        ],
+        "crown": "Screw-lock crown",
+        "wrist_circumference_mm": [
+          145,
+          215
+        ],
+        "luminous_markers": "Neobrite",
+        "case_finish": "Blue ion-plated bezel",
+        "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+        "checked_on": "2026-12-01",
+        "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+        "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+      },
+      "module_functions_reference": {
+        "module": "5756",
+        "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+      },
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+        },
+        {
+          "type": "owner-supplied research",
+          "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+          "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+          "received": "2026-12-01",
+          "pages": 6
+        },
+        {
+          "type": "exact current manufacturer product content check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+          "status": 200,
+          "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+          "title": "GWR-B3000A-2AJF | CASIO",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "type": "module guide",
+          "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "source_checked_model_specific": true
     },
     {
       "model": "GWR-B3000B-8AJF",
@@ -741,87 +901,173 @@
       "release_month": "July",
       "market": "JP",
       "release_status_as_of_2026_11_17": "released",
-      "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
-      "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+      "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Gray ion-plated bezel.",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
       "model_code_breakdown": [
         {
           "component": "GWR",
-          "kind": "family prefix",
-          "interpretation": "GRAVITYMASTER aviation G-SHOCK",
-          "confidence": "documented usage"
+          "kind": "family_prefix",
+          "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+          "confidence": "Manufacturer family usage"
         },
         {
           "component": "B",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "series-specific; literal expansion not assumed",
-          "confidence": "not established"
+          "kind": "pre_series_modifier",
+          "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+          "confidence": "Manufacturer feature; model-specific association"
         },
         {
           "component": "3000",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "kind": "series_number",
+          "interpretation": "Series identifier, not a year or module number",
+          "confidence": "Model identifier"
         },
         {
           "component": "B",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "kind": "post_series_modifier",
+          "interpretation": "Gray IP edition identifier for GWR-B3000B; exact literal expansion is unverified.",
+          "confidence": "Manufacturer configuration; literal letter expansion unverified"
         },
         {
           "component": "8A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
+          "kind": "color_design_code",
+          "interpretation": "Gray color/configuration code",
+          "confidence": "Exact-model color/configuration"
         },
         {
           "component": "JF",
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "pattern established"
+          "kind": "regional_reference",
+          "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "confidence": "Manufacturer retail reference"
         }
       ],
-      "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
+      "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+      "model_specific_measurements": {
+        "length_mm": 56.7,
+        "width_mm": 47.3,
+        "thickness_mm": 14.1,
+        "weight_g": 102
+      },
       "module_number": "5756",
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
-      "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+      "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+      "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
       "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GWR",
-          "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+          "evidence": "Manufacturer family usage"
         },
         "pre_series_modifier": {
           "code": "B",
-          "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+          "evidence": "Manufacturer feature; model-specific association"
         },
         "series_number": {
           "code": "3000",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Series identifier, not a year or module number",
+          "evidence": "Model identifier"
         },
         "post_series_modifier": {
           "code": "B",
-          "meaning": "Bluetooth on Casio families with independently verified mobile link; black finish modifier only on documented OCW-P3000B"
+          "meaning": "Gray IP edition identifier for GWR-B3000B; exact literal expansion is unverified.",
+          "evidence": "Manufacturer configuration; literal letter expansion unverified"
         },
         "color_design_code": {
           "code": "8A",
-          "meaning": "gray/silver; preserve exact code 8A"
+          "meaning": "Gray color/configuration code",
+          "evidence": "Exact-model color/configuration"
         },
         "regional_reference": {
           "code": "JF",
-          "meaning": "Japan market designation"
+          "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "evidence": "Manufacturer retail reference"
         }
       },
-      "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+      "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "Japan MSRP"
-      ]
+        "Exact Japan on-sale day",
+        "Specific rechargeable cell part number"
+      ],
+      "family": "GRAVITYMASTER",
+      "collection": "GWR-B3000",
+      "japan_release_month": "2026-07",
+      "japan_release_day": null,
+      "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+      "japan_reference": "GWR-B3000B-8AJF",
+      "regional_aliases": [
+        "GWR-B3000B-8A"
+      ],
+      "japan_msrp_jpy_tax_included": 137500,
+      "price_currency": "JPY",
+      "price_includes_tax": true,
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GWR-B3000B-8A",
+          "region": "Short reference of the exact Japan product",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+        "band_material": "Bio-based soft urethane band",
+        "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+        "water_resistance": "20 bar (200 m nominal rating)",
+        "construction": [
+          "Triple G Resist: shock, centrifugal-force and vibration resistance",
+          "Carbon Core Guard"
+        ],
+        "crown": "Screw-lock crown",
+        "wrist_circumference_mm": [
+          145,
+          215
+        ],
+        "luminous_markers": "Neobrite",
+        "case_finish": "Gray ion-plated bezel",
+        "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+        "checked_on": "2026-12-01",
+        "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+        "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+      },
+      "module_functions_reference": {
+        "module": "5756",
+        "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+      },
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+        },
+        {
+          "type": "owner-supplied research",
+          "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+          "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+          "received": "2026-12-01",
+          "pages": 6
+        },
+        {
+          "type": "exact current manufacturer product content check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+          "status": 200,
+          "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+          "title": "GWR-B3000B-8AJF | CASIO",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "type": "module guide",
+          "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "source_checked_model_specific": true
     },
     {
       "model": "GST-W1000D-1AJF",
@@ -18864,6 +19110,204 @@
       "outstanding_model_specific_verification_fields": [
         "module_number"
       ]
+    },
+    {
+      "model": "GWR-B3000SC-1AJR",
+      "brand_line": "G-SHOCK",
+      "family": "GRAVITYMASTER",
+      "collection": "GWR-B3000",
+      "market": "JP",
+      "release_year": 2026,
+      "release_month": "December",
+      "japan_release_month": "2026-12",
+      "japan_release_day": null,
+      "japan_release_status_as_of_2026_12_01": "Announced / scheduled; not verified sold",
+      "japan_reference": "GWR-B3000SC-1AJR",
+      "regional_aliases": [
+        "GWR-B3000SC-1A"
+      ],
+      "japan_msrp_jpy_tax_included": 154000,
+      "price_currency": "JPY",
+      "price_includes_tax": true,
+      "module_number": "5756",
+      "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "feature_story_url": "https://gshock.casio.com/intl/products/master-of-g/gwr-b3000sc/",
+      "model_specific_measurements": {
+        "length_mm": 56.7,
+        "width_mm": 47.3,
+        "thickness_mm": 14.1,
+        "weight_g": 104
+      },
+      "prefer_supplied_interpretations": true,
+      "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Special aviation color scheme with cockpit-inspired multi-fiber strap.",
+      "regional_references_verified": [
+        {
+          "model_reference": "GWR-B3000SC-1A",
+          "region": "UK official listing",
+          "source_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "official_model_specifications": {
+        "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+        "band_material": "Multi-fiber cloth strap: Kevlar exterior, nylon underside, metal hardware; hook-and-loop fastening and forged adjustment buckle",
+        "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+        "water_resistance": "20 bar (200 m nominal rating)",
+        "construction": [
+          "Triple G Resist: shock, centrifugal-force and vibration resistance",
+          "Carbon Core Guard"
+        ],
+        "crown": "Screw-lock crown",
+        "wrist_circumference_mm": [
+          145,
+          215
+        ],
+        "luminous_markers": "Neobrite",
+        "case_finish": "Black and gray ion-plated bezel parts",
+        "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+        "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+        "checked_on": "2026-12-01",
+        "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+        "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+      },
+      "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
+      "module_functions_reference": {
+        "module": "5756",
+        "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+      },
+      "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
+      "outstanding_model_specific_verification_fields": [
+        "Exact Japan on-sale day",
+        "Specific rechargeable cell part number",
+        "SC literal manufacturer-defined expansion",
+        "Japan actual sale confirmation"
+      ],
+      "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+      "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+      "decoder_caveat": "No universal Casio letter expansion is claimed. SC = Special Color / Special Edition is an owner-approved strong cross-model interpretation, not a manufacturer-defined acronym.",
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "GWR",
+          "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+          "evidence": "Manufacturer family usage"
+        },
+        "pre_series_modifier": {
+          "code": "B",
+          "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+          "evidence": "Manufacturer feature; model-specific association"
+        },
+        "series_number": {
+          "code": "3000",
+          "meaning": "Series identifier, not a year or module number",
+          "evidence": "Model identifier"
+        },
+        "post_series_modifier": {
+          "code": "SC",
+          "meaning": "Special Color / Special Edition variant (strong cross-model interpretation; not manufacturer-defined). The aviation color scheme and multi-fiber strap are official Casio facts.",
+          "evidence": "Strong cross-model interpretation; not manufacturer-defined"
+        },
+        "color_design_code": {
+          "code": "1A",
+          "meaning": "Black/dark design code",
+          "evidence": "Exact-model color/configuration"
+        },
+        "regional_reference": {
+          "code": "JR",
+          "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "evidence": "Manufacturer retail reference"
+        }
+      },
+      "model_code_breakdown": [
+        {
+          "component": "GWR",
+          "kind": "family_prefix",
+          "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+          "confidence": "Manufacturer family usage"
+        },
+        {
+          "component": "B",
+          "kind": "pre_series_modifier",
+          "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+          "confidence": "Manufacturer feature; model-specific association"
+        },
+        {
+          "component": "3000",
+          "kind": "series_number",
+          "interpretation": "Series identifier, not a year or module number",
+          "confidence": "Model identifier"
+        },
+        {
+          "component": "SC",
+          "kind": "post_series_modifier",
+          "interpretation": "Special Color / Special Edition variant (strong cross-model interpretation; not manufacturer-defined). The aviation color scheme and multi-fiber strap are official Casio facts.",
+          "confidence": "Strong cross-model interpretation; not manufacturer-defined"
+        },
+        {
+          "component": "1A",
+          "kind": "color_design_code",
+          "interpretation": "Black/dark design code",
+          "confidence": "Exact-model color/configuration"
+        },
+        {
+          "component": "JR",
+          "kind": "regional_reference",
+          "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+          "confidence": "Manufacturer retail reference"
+        }
+      ],
+      "regional_evidence": [
+        {
+          "market": "JP",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+          "release_month": "2026-12",
+          "status": "Scheduled as of 2026-12-01; not verified sold"
+        },
+        {
+          "market": "UK",
+          "source_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+          "listing_label": "NEW 11/2026",
+          "listing_month": "2026-11",
+          "status": "Regional listing label; not proof of a Japanese release"
+        }
+      ],
+      "sc_edition_details": {
+        "strap": "Multi-fiber cloth strap: Kevlar exterior, nylon underside, metal hardware; hook-and-loop fastening and forged adjustment buckle",
+        "pull_tab": "Quick-release pull tab inspired by aviation emergency-ejection tags; not an aircraft ejection-system component",
+        "exterior_palette": "Gray textile strap; black and gray IP bezel parts; dark dial; yellow/red accents",
+        "packaging": "Special packaging made with recycled materials",
+        "strap_construction_confidence": "Manufacturer verified on exact Casio product and feature pages",
+        "SC_expansion": "Special Color / Special Edition",
+        "SC_expansion_confidence": "Strong cross-model interpretation / not manufacturer-defined",
+        "production_limit": null,
+        "production_limit_note": "No documented numbered production quantity"
+      },
+      "provenance": [
+        {
+          "type": "owner-supplied research",
+          "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+          "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+          "received": "2026-12-01",
+          "pages": 6
+        },
+        {
+          "type": "exact current manufacturer product content check",
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+          "status": 200,
+          "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+          "title": "GWR-B3000SC-1AJR | CASIO",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "type": "module guide",
+          "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "source_checked_model_specific": true
     }
   ],
   "merged_record_archive": [
@@ -20947,6 +21391,1015 @@
       "reason": "Implement the supplied Dec 1 MONOTONE MIX exact-model correction without changing canonical identity",
       "source_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
       "date": "2026-12-01"
+    },
+    {
+      "model": "GWR-B3000-1AJF",
+      "field": "gwr_b3000_exact_model_record",
+      "previous_value": {
+        "model": "GWR-B3000-1AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
+        "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family prefix",
+            "interpretation": "GRAVITYMASTER aviation G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "B",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "series-specific; literal expansion not assumed",
+            "confidence": "not established"
+          },
+          {
+            "component": "3000",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "1A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": "JF",
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "pattern established"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 56.7,
+          "width_mm": 47.3,
+          "thickness_mm": 14.1,
+          "weight_g": 102
+        },
+        "module_number": "5756",
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "black/dark base; preserve exact code 1A"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Japan market designation"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "Japan MSRP"
+        ]
+      },
+      "new_value": {
+        "model": "GWR-B3000-1AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Silver-tone stainless-steel bezel.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family_prefix",
+            "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+            "confidence": "Manufacturer family usage"
+          },
+          {
+            "component": "B",
+            "kind": "pre_series_modifier",
+            "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+            "confidence": "Manufacturer feature; model-specific association"
+          },
+          {
+            "component": "3000",
+            "kind": "series_number",
+            "interpretation": "Series identifier, not a year or module number",
+            "confidence": "Model identifier"
+          },
+          {
+            "component": "1A",
+            "kind": "color_design_code",
+            "interpretation": "Black/dark design code",
+            "confidence": "Exact-model color/configuration"
+          },
+          {
+            "component": "JF",
+            "kind": "regional_reference",
+            "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "confidence": "Manufacturer retail reference"
+          }
+        ],
+        "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+        "model_specific_measurements": {
+          "length_mm": 56.7,
+          "width_mm": 47.3,
+          "thickness_mm": 14.1,
+          "weight_g": 102
+        },
+        "module_number": "5756",
+        "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+        "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+            "evidence": "Manufacturer family usage"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+            "evidence": "Manufacturer feature; model-specific association"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not a year or module number",
+            "evidence": "Model identifier"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "Black/dark design code",
+            "evidence": "Exact-model color/configuration"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "evidence": "Manufacturer retail reference"
+          }
+        },
+        "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+        "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
+        "outstanding_model_specific_verification_fields": [
+          "Exact Japan on-sale day",
+          "Specific rechargeable cell part number"
+        ],
+        "family": "GRAVITYMASTER",
+        "collection": "GWR-B3000",
+        "japan_release_month": "2026-07",
+        "japan_release_day": null,
+        "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+        "japan_reference": "GWR-B3000-1AJF",
+        "regional_aliases": [
+          "GWR-B3000-1A"
+        ],
+        "japan_msrp_jpy_tax_included": 110000,
+        "price_currency": "JPY",
+        "price_includes_tax": true,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+        "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GWR-B3000-1A",
+            "region": "Short reference of the exact Japan product",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+          "band_material": "Bio-based soft urethane band",
+          "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+          "water_resistance": "20 bar (200 m nominal rating)",
+          "construction": [
+            "Triple G Resist: shock, centrifugal-force and vibration resistance",
+            "Carbon Core Guard"
+          ],
+          "crown": "Screw-lock crown",
+          "wrist_circumference_mm": [
+            145,
+            215
+          ],
+          "luminous_markers": "Neobrite",
+          "case_finish": "Silver-tone stainless-steel bezel",
+          "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+          "checked_on": "2026-12-01",
+          "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+          "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+        },
+        "module_functions_reference": {
+          "module": "5756",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+        },
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+          },
+          {
+            "type": "owner-supplied research",
+            "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+            "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+            "received": "2026-12-01",
+            "pages": 6
+          },
+          {
+            "type": "exact current manufacturer product content check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+            "status": 200,
+            "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+            "title": "GWR-B3000-1AJF | CASIO",
+            "checked_on": "2026-12-01"
+          },
+          {
+            "type": "module guide",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+            "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+            "checked_on": "2026-12-01"
+          }
+        ],
+        "source_checked_model_specific": true
+      },
+      "reason": "Replace incomplete physical specifications and model-specific code meanings with individually checked Casio facts",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "GWR-B3000A-2AJF",
+      "field": "gwr_b3000_exact_model_record",
+      "previous_value": {
+        "model": "GWR-B3000A-2AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
+        "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family prefix",
+            "interpretation": "GRAVITYMASTER aviation G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "B",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "series-specific; literal expansion not assumed",
+            "confidence": "not established"
+          },
+          {
+            "component": "3000",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "A",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "2A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": "JF",
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "pattern established"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": "5756",
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "A",
+            "meaning": "Code A distinguishes this physical/edition variant; exact universal expansion not confirmed"
+          },
+          "color_design_code": {
+            "code": "2A",
+            "meaning": "blue; preserve exact code 2A"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Japan market designation"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "Japan MSRP"
+        ]
+      },
+      "new_value": {
+        "model": "GWR-B3000A-2AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Blue ion-plated bezel.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family_prefix",
+            "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+            "confidence": "Manufacturer family usage"
+          },
+          {
+            "component": "B",
+            "kind": "pre_series_modifier",
+            "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+            "confidence": "Manufacturer feature; model-specific association"
+          },
+          {
+            "component": "3000",
+            "kind": "series_number",
+            "interpretation": "Series identifier, not a year or module number",
+            "confidence": "Model identifier"
+          },
+          {
+            "component": "A",
+            "kind": "post_series_modifier",
+            "interpretation": "Blue IP special design variant; literal A expansion is not confirmed.",
+            "confidence": "Manufacturer configuration; literal letter expansion unverified"
+          },
+          {
+            "component": "2A",
+            "kind": "color_design_code",
+            "interpretation": "Blue design code",
+            "confidence": "Exact-model color/configuration"
+          },
+          {
+            "component": "JF",
+            "kind": "regional_reference",
+            "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "confidence": "Manufacturer retail reference"
+          }
+        ],
+        "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+        "model_specific_measurements": {
+          "length_mm": 56.7,
+          "width_mm": 47.3,
+          "thickness_mm": 14.1,
+          "weight_g": 102
+        },
+        "module_number": "5756",
+        "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+        "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+            "evidence": "Manufacturer family usage"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+            "evidence": "Manufacturer feature; model-specific association"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not a year or module number",
+            "evidence": "Model identifier"
+          },
+          "post_series_modifier": {
+            "code": "A",
+            "meaning": "Blue IP special design variant; literal A expansion is not confirmed.",
+            "evidence": "Manufacturer configuration; literal letter expansion unverified"
+          },
+          "color_design_code": {
+            "code": "2A",
+            "meaning": "Blue design code",
+            "evidence": "Exact-model color/configuration"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "evidence": "Manufacturer retail reference"
+          }
+        },
+        "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+        "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
+        "outstanding_model_specific_verification_fields": [
+          "Exact Japan on-sale day",
+          "Specific rechargeable cell part number"
+        ],
+        "family": "GRAVITYMASTER",
+        "collection": "GWR-B3000",
+        "japan_release_month": "2026-07",
+        "japan_release_day": null,
+        "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+        "japan_reference": "GWR-B3000A-2AJF",
+        "regional_aliases": [
+          "GWR-B3000A-2A"
+        ],
+        "japan_msrp_jpy_tax_included": 126500,
+        "price_currency": "JPY",
+        "price_includes_tax": true,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+        "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GWR-B3000A-2A",
+            "region": "Short reference of the exact Japan product",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+          "band_material": "Bio-based soft urethane band",
+          "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+          "water_resistance": "20 bar (200 m nominal rating)",
+          "construction": [
+            "Triple G Resist: shock, centrifugal-force and vibration resistance",
+            "Carbon Core Guard"
+          ],
+          "crown": "Screw-lock crown",
+          "wrist_circumference_mm": [
+            145,
+            215
+          ],
+          "luminous_markers": "Neobrite",
+          "case_finish": "Blue ion-plated bezel",
+          "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+          "checked_on": "2026-12-01",
+          "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+          "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+        },
+        "module_functions_reference": {
+          "module": "5756",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+        },
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+          },
+          {
+            "type": "owner-supplied research",
+            "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+            "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+            "received": "2026-12-01",
+            "pages": 6
+          },
+          {
+            "type": "exact current manufacturer product content check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+            "status": 200,
+            "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+            "title": "GWR-B3000A-2AJF | CASIO",
+            "checked_on": "2026-12-01"
+          },
+          {
+            "type": "module guide",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+            "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+            "checked_on": "2026-12-01"
+          }
+        ],
+        "source_checked_model_specific": true
+      },
+      "reason": "Replace incomplete physical specifications and model-specific code meanings with individually checked Casio facts",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "GWR-B3000B-8AJF",
+      "field": "gwr_b3000_exact_model_record",
+      "previous_value": {
+        "model": "GWR-B3000B-8AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "GRAVITYMASTER Tough Movement 2, Bluetooth/MB6/solar, sapphire",
+        "source_url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family prefix",
+            "interpretation": "GRAVITYMASTER aviation G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "B",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "series-specific; literal expansion not assumed",
+            "confidence": "not established"
+          },
+          {
+            "component": "3000",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "B",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "8A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": "JF",
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "pattern established"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": "5756",
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "module_verification": "Casio official May 2026 operating guide 5756; model-family association independently documented by G-Central",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK aviation GRAVITYMASTER family"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth connectivity on the 2026 GRAVITYMASTER"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth on Casio families with independently verified mobile link; black finish modifier only on documented OCW-P3000B"
+          },
+          "color_design_code": {
+            "code": "8A",
+            "meaning": "gray/silver; preserve exact code 8A"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Japan market designation"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "Japan MSRP"
+        ]
+      },
+      "new_value": {
+        "model": "GWR-B3000B-8AJF",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "July",
+        "market": "JP",
+        "release_status_as_of_2026_11_17": "released",
+        "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Gray ion-plated bezel.",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family_prefix",
+            "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+            "confidence": "Manufacturer family usage"
+          },
+          {
+            "component": "B",
+            "kind": "pre_series_modifier",
+            "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+            "confidence": "Manufacturer feature; model-specific association"
+          },
+          {
+            "component": "3000",
+            "kind": "series_number",
+            "interpretation": "Series identifier, not a year or module number",
+            "confidence": "Model identifier"
+          },
+          {
+            "component": "B",
+            "kind": "post_series_modifier",
+            "interpretation": "Gray IP edition identifier for GWR-B3000B; exact literal expansion is unverified.",
+            "confidence": "Manufacturer configuration; literal letter expansion unverified"
+          },
+          {
+            "component": "8A",
+            "kind": "color_design_code",
+            "interpretation": "Gray color/configuration code",
+            "confidence": "Exact-model color/configuration"
+          },
+          {
+            "component": "JF",
+            "kind": "regional_reference",
+            "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "confidence": "Manufacturer retail reference"
+          }
+        ],
+        "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+        "model_specific_measurements": {
+          "length_mm": 56.7,
+          "width_mm": 47.3,
+          "thickness_mm": 14.1,
+          "weight_g": 102
+        },
+        "module_number": "5756",
+        "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+        "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+            "evidence": "Manufacturer family usage"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+            "evidence": "Manufacturer feature; model-specific association"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not a year or module number",
+            "evidence": "Model identifier"
+          },
+          "post_series_modifier": {
+            "code": "B",
+            "meaning": "Gray IP edition identifier for GWR-B3000B; exact literal expansion is unverified.",
+            "evidence": "Manufacturer configuration; literal letter expansion unverified"
+          },
+          "color_design_code": {
+            "code": "8A",
+            "meaning": "Gray color/configuration code",
+            "evidence": "Exact-model color/configuration"
+          },
+          "regional_reference": {
+            "code": "JF",
+            "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "evidence": "Manufacturer retail reference"
+          }
+        },
+        "decoder_caveat": "Edition letters are exact model-specific configuration codes, not universal Casio acronyms.",
+        "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
+        "outstanding_model_specific_verification_fields": [
+          "Exact Japan on-sale day",
+          "Specific rechargeable cell part number"
+        ],
+        "family": "GRAVITYMASTER",
+        "collection": "GWR-B3000",
+        "japan_release_month": "2026-07",
+        "japan_release_day": null,
+        "japan_release_status_as_of_2026_12_01": "July 2026 manufacturer release listing",
+        "japan_reference": "GWR-B3000B-8AJF",
+        "regional_aliases": [
+          "GWR-B3000B-8A"
+        ],
+        "japan_msrp_jpy_tax_included": 137500,
+        "price_currency": "JPY",
+        "price_includes_tax": true,
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+        "feature_story_url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GWR-B3000B-8A",
+            "region": "Short reference of the exact Japan product",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+          "band_material": "Bio-based soft urethane band",
+          "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+          "water_resistance": "20 bar (200 m nominal rating)",
+          "construction": [
+            "Triple G Resist: shock, centrifugal-force and vibration resistance",
+            "Carbon Core Guard"
+          ],
+          "crown": "Screw-lock crown",
+          "wrist_circumference_mm": [
+            145,
+            215
+          ],
+          "luminous_markers": "Neobrite",
+          "case_finish": "Gray ion-plated bezel",
+          "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+          "checked_on": "2026-12-01",
+          "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+          "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+        },
+        "module_functions_reference": {
+          "module": "5756",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+        },
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.co.jp/release/2026/0604-gwr-b3000/"
+          },
+          {
+            "type": "owner-supplied research",
+            "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+            "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+            "received": "2026-12-01",
+            "pages": 6
+          },
+          {
+            "type": "exact current manufacturer product content check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+            "status": 200,
+            "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+            "title": "GWR-B3000B-8AJF | CASIO",
+            "checked_on": "2026-12-01"
+          },
+          {
+            "type": "module guide",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+            "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+            "checked_on": "2026-12-01"
+          }
+        ],
+        "source_checked_model_specific": true
+      },
+      "reason": "Replace incomplete physical specifications and model-specific code meanings with individually checked Casio facts",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+      "date": "2026-12-01"
+    },
+    {
+      "model": "GWR-B3000SC-1AJR",
+      "field": "gwr_b3000_exact_model_record",
+      "previous_value": null,
+      "new_value": {
+        "model": "GWR-B3000SC-1AJR",
+        "brand_line": "G-SHOCK",
+        "family": "GRAVITYMASTER",
+        "collection": "GWR-B3000",
+        "market": "JP",
+        "release_year": 2026,
+        "release_month": "December",
+        "japan_release_month": "2026-12",
+        "japan_release_day": null,
+        "japan_release_status_as_of_2026_12_01": "Announced / scheduled; not verified sold",
+        "japan_reference": "GWR-B3000SC-1AJR",
+        "regional_aliases": [
+          "GWR-B3000SC-1A"
+        ],
+        "japan_msrp_jpy_tax_included": 154000,
+        "price_currency": "JPY",
+        "price_includes_tax": true,
+        "module_number": "5756",
+        "source_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+        "official_product_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+        "feature_story_url": "https://gshock.casio.com/intl/products/master-of-g/gwr-b3000sc/",
+        "model_specific_measurements": {
+          "length_mm": 56.7,
+          "width_mm": 47.3,
+          "thickness_mm": 14.1,
+          "weight_g": 104
+        },
+        "prefer_supplied_interpretations": true,
+        "description": "G-SHOCK MASTER OF G - AIR / GRAVITYMASTER; TOUGH MVT.2, Tough Solar, Multi Band 6 and Bluetooth. Special aviation color scheme with cockpit-inspired multi-fiber strap.",
+        "regional_references_verified": [
+          {
+            "model_reference": "GWR-B3000SC-1A",
+            "region": "UK official listing",
+            "source_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "official_model_specifications": {
+          "case_bezel_material": "Carbon-fiber-reinforced bio-based resin / stainless steel",
+          "band_material": "Multi-fiber cloth strap: Kevlar exterior, nylon underside, metal hardware; hook-and-loop fastening and forged adjustment buckle",
+          "crystal": "Spherical / curved sapphire glass with inner-surface anti-reflective coating",
+          "water_resistance": "20 bar (200 m nominal rating)",
+          "construction": [
+            "Triple G Resist: shock, centrifugal-force and vibration resistance",
+            "Carbon Core Guard"
+          ],
+          "crown": "Screw-lock crown",
+          "wrist_circumference_mm": [
+            145,
+            215
+          ],
+          "luminous_markers": "Neobrite",
+          "case_finish": "Black and gray ion-plated bezel parts",
+          "manufactured_in": "Japan (Made in Japan on this exact Casio product page)",
+          "verified_from": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+          "checked_on": "2026-12-01",
+          "confidence": "Manufacturer specifications independently checked on this exact product page; current source, not an archived snapshot",
+          "module_support_url": "https://www.casio.com/jp/support/watches/manual/?module=5756"
+        },
+        "module_verification": "Exact Japan product page links to official module=5756 support; English Watch Operation Guide 5756 retrieved and checked 2026-12-01.",
+        "module_functions_reference": {
+          "module": "5756",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "scope": "Movement functions are stored in the separate module profile; physical specifications are verified separately for each watch."
+        },
+        "verification_audit_status": "Source checked 2026-12-01: exact official Casio Japan product identity, dimensions, weight, price, materials, functions and linked module. No Wayback snapshot found.",
+        "outstanding_model_specific_verification_fields": [
+          "Exact Japan on-sale day",
+          "Specific rechargeable cell part number",
+          "SC literal manufacturer-defined expansion",
+          "Japan actual sale confirmation"
+        ],
+        "source_confidence": "Exact manufacturer product specifications checked; interpretation confidence separately scoped.",
+        "family_specific_suffix_note": "B before 3000 identifies the documented Bluetooth family; any letter after 3000 is a separate edition/configuration marker.",
+        "decoder_caveat": "No universal Casio letter expansion is claimed. SC = Special Color / Special Edition is an owner-approved strong cross-model interpretation, not a manufacturer-defined acronym.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GWR",
+            "meaning": "G-SHOCK GRAVITYMASTER aviation family",
+            "evidence": "Manufacturer family usage"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth-equipped watch family, verified for this exact model",
+            "evidence": "Manufacturer feature; model-specific association"
+          },
+          "series_number": {
+            "code": "3000",
+            "meaning": "Series identifier, not a year or module number",
+            "evidence": "Model identifier"
+          },
+          "post_series_modifier": {
+            "code": "SC",
+            "meaning": "Special Color / Special Edition variant (strong cross-model interpretation; not manufacturer-defined). The aviation color scheme and multi-fiber strap are official Casio facts.",
+            "evidence": "Strong cross-model interpretation; not manufacturer-defined"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "Black/dark design code",
+            "evidence": "Exact-model color/configuration"
+          },
+          "regional_reference": {
+            "code": "JR",
+            "meaning": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "evidence": "Manufacturer retail reference"
+          }
+        },
+        "model_code_breakdown": [
+          {
+            "component": "GWR",
+            "kind": "family_prefix",
+            "interpretation": "G-SHOCK GRAVITYMASTER aviation family",
+            "confidence": "Manufacturer family usage"
+          },
+          {
+            "component": "B",
+            "kind": "pre_series_modifier",
+            "interpretation": "Bluetooth-equipped watch family, verified for this exact model",
+            "confidence": "Manufacturer feature; model-specific association"
+          },
+          {
+            "component": "3000",
+            "kind": "series_number",
+            "interpretation": "Series identifier, not a year or module number",
+            "confidence": "Model identifier"
+          },
+          {
+            "component": "SC",
+            "kind": "post_series_modifier",
+            "interpretation": "Special Color / Special Edition variant (strong cross-model interpretation; not manufacturer-defined). The aviation color scheme and multi-fiber strap are official Casio facts.",
+            "confidence": "Strong cross-model interpretation; not manufacturer-defined"
+          },
+          {
+            "component": "1A",
+            "kind": "color_design_code",
+            "interpretation": "Black/dark design code",
+            "confidence": "Exact-model color/configuration"
+          },
+          {
+            "component": "JR",
+            "kind": "regional_reference",
+            "interpretation": "Documented Japanese-market reference; does not establish manufacturing country or packaging by itself.",
+            "confidence": "Manufacturer retail reference"
+          }
+        ],
+        "regional_evidence": [
+          {
+            "market": "JP",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+            "release_month": "2026-12",
+            "status": "Scheduled as of 2026-12-01; not verified sold"
+          },
+          {
+            "market": "UK",
+            "source_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+            "listing_label": "NEW 11/2026",
+            "listing_month": "2026-11",
+            "status": "Regional listing label; not proof of a Japanese release"
+          }
+        ],
+        "sc_edition_details": {
+          "strap": "Multi-fiber cloth strap: Kevlar exterior, nylon underside, metal hardware; hook-and-loop fastening and forged adjustment buckle",
+          "pull_tab": "Quick-release pull tab inspired by aviation emergency-ejection tags; not an aircraft ejection-system component",
+          "exterior_palette": "Gray textile strap; black and gray IP bezel parts; dark dial; yellow/red accents",
+          "packaging": "Special packaging made with recycled materials",
+          "strap_construction_confidence": "Manufacturer verified on exact Casio product and feature pages",
+          "SC_expansion": "Special Color / Special Edition",
+          "SC_expansion_confidence": "Strong cross-model interpretation / not manufacturer-defined",
+          "production_limit": null,
+          "production_limit_note": "No documented numbered production quantity"
+        },
+        "provenance": [
+          {
+            "type": "owner-supplied research",
+            "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+            "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+            "received": "2026-12-01",
+            "pages": 6
+          },
+          {
+            "type": "exact current manufacturer product content check",
+            "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+            "status": 200,
+            "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+            "title": "GWR-B3000SC-1AJR | CASIO",
+            "checked_on": "2026-12-01"
+          },
+          {
+            "type": "module guide",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+            "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+            "checked_on": "2026-12-01"
+          }
+        ],
+        "source_checked_model_specific": true
+      },
+      "reason": "Add the SC physical variant",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "date": "2026-12-01"
     }
   ],
   "audit_methodology": {
@@ -21034,6 +22487,21 @@
       "regional_aliases": "Reference records and detail lookups only; no new canonical master entries or physical-watch groups",
       "module_policy": "All four module numbers remain null",
       "source_pdf_sha256": "7294a9b88dec8e6ba92ace8ebcde30dde4a3aa29824cb69cec1383e48a3eee0b"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "GWR-B3000 four-configuration implementation",
+      "starting_records": 203,
+      "resulting_records": 204,
+      "newly_discovered_models": 1,
+      "new_model": "GWR-B3000SC-1AJR",
+      "updated_models": [
+        "GWR-B3000-1AJF",
+        "GWR-B3000A-2AJF",
+        "GWR-B3000B-8AJF"
+      ],
+      "regional_aliases": "Preserved as search references, not separate physical watches",
+      "source_pdf_sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6"
     }
   ],
   "original_baseline": {
@@ -21215,6 +22683,142 @@
         }
       ],
       "archive_status": "No archived snapshot supplied or independently retrieved for this correction; no archive verification is claimed."
+    },
+    {
+      "filename": "1-GWR-B3000_Family_Implementation_2026-12-01.pdf",
+      "sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6",
+      "received": "2026-12-01",
+      "pages": 6,
+      "current_source_checks": [
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+          "status": 200,
+          "sha256": "e90003fed4109bfdf99faca6779be5c5443fccaf060fefcd68c868c9f8d6d943",
+          "title": "GWR-B3000-1AJF | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+          "status": 200,
+          "sha256": "6f5f81e0acbf160df1d585763482c339bc4b48910b545c5b84033eb1033fc84d",
+          "title": "GWR-B3000A-2AJF | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+          "status": 200,
+          "sha256": "4a73050da615cf771a408f1cc4079349307821543a2e80b535ebc47bddc2c120",
+          "title": "GWR-B3000B-8AJF | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+          "status": 200,
+          "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+          "title": "GWR-B3000SC-1AJR | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+          "status": 200,
+          "sha256": "f84185f6637f5f598fe447e244f791c6c851622a5adcb1197754b169ea9dc0e8",
+          "title": "GWR-B3000SC-1A | CASIO"
+        },
+        {
+          "url": "https://gshock.casio.com/intl/products/master-of-g/gwr-b3000sc/",
+          "status": 200,
+          "sha256": "21c3bfac4c3ec04a545077dd646ca725f93610c821adb83962299c6adcc2ea7e",
+          "title": "GWR-B3000SC | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+          "status": 200,
+          "sha256": "e6627047a3a9f00ebc11458450c6a796aec5dbbd278cd0cd3e387876e759b047",
+          "title": "Casio to Release G-SHOCK Engineered for Precision and Toughness  in Extreme Aerial Conditions | CASIO"
+        },
+        {
+          "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+          "status": 200,
+          "sha256": "a2d2458473b0b37c5aa46ed0b0fca7591cee40d1110a927c30497e8ec6e261de",
+          "title": "Operation Guide 5756"
+        }
+      ],
+      "archive_checks": [
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+          "archive_lookup": []
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+          "archive_lookup": []
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+          "archive_lookup": []
+        },
+        {
+          "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+          "archive_lookup": []
+        }
+      ]
+    }
+  ],
+  "module_updates": [
+    {
+      "module": "5756",
+      "specifications": {
+        "power_supply": "Tough Solar rechargeable system; cell part number not established",
+        "accuracy_seconds_per_month": 15,
+        "accuracy_condition": "Without radio calibration or smartphone synchronization",
+        "world_time_cities": 26,
+        "world_time_zones": 38,
+        "alarm_count": 1,
+        "stopwatch": "1-second measurement; 24-hour counter",
+        "timer": "1-minute setting unit; maximum 24 hours; 1-second measurement",
+        "illumination": "White LED Super Illuminator with afterglow",
+        "calendar": "Full automatic calendar; analog time, weekday and date",
+        "radio_reception": {
+          "system": "Multi Band 6",
+          "automatic_receives_per_day": 6,
+          "BPC_receives_per_day": 5,
+          "signals_khz": {
+            "JJY": [
+              40,
+              60
+            ],
+            "WWVB": 60,
+            "MSF": 60,
+            "DCF77": 77.5,
+            "BPC": 68.5
+          }
+        },
+        "battery_runtime": {
+          "normal_operation_without_light_months": 5,
+          "power_saving_without_light_months": 22,
+          "condition": "Approximate duration from full charge without further light exposure"
+        },
+        "supplied_module_specifications": {
+          "movement": "TOUGH MVT.2 (Tough Movement 2)",
+          "automatic_hand_position_correction": "Periodic correction plus immediate shock-triggered correction",
+          "magnetic_field_detection": "Temporarily stops hand movement in a strong field; corrects and resumes after the field disappears",
+          "world_time": "26 cities / 38 time zones plus UTC; DST; home/world city swap; direct UTC",
+          "app": "CASIO WATCHES / Bluetooth Mobile Link",
+          "app_functions": [
+            "Automatic time correction",
+            "Simple watch settings",
+            "Approximately 300-city app world time",
+            "Flight log",
+            "Phone finder"
+          ],
+          "unsupported_claims": "No on-watch GPS receiver, ABC environment sensors, hourly chime or specific cell part number is established by these sources"
+        }
+      },
+      "source_urls": [
+        "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/57/5756/qw5756_EN.pdf",
+        "https://www.casio.com/intl/news/2026/0604-gwr-b3000/",
+        "https://www.casio.com/jp/watches/gshock/product.GWR-B3000-1A/",
+        "https://www.casio.com/jp/watches/gshock/product.GWR-B3000A-2A/",
+        "https://www.casio.com/jp/watches/gshock/product.GWR-B3000B-8A/",
+        "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+      ],
+      "checked_on": "2026-12-01",
+      "scope": "Movement functions only. Case, band, crystal, dimensions, weight and water resistance stay on individual watch records."
     }
   ]
 }
