@@ -6,7 +6,7 @@
     "filename": "Casio_2026_Worldwide_Master_2026-11-17.json",
     "sha256": "88ab2f917ac181d0bda0c0bd88eae400381a3b9d5464fb4797b00cb202b83216"
   },
-  "status": "Cumulative 2026 database; 205 baseline records archived/provenanced; 203 current distinct physical watch entries after 2 documented XG alias merges. Partial manufacturer specification audit; not exhaustive.",
+  "status": "Cumulative 2026 database; 205 baseline records archived/provenanced; 204 current canonical entries after 2 documented XG alias merges and the GWR-B3000SC addition. Partial manufacturer specification audit; not exhaustive.",
   "scope": "Distinct model variants where manufacturer or official distributor evidence exists; country-specific sales suffixes are not counted as different watch configurations; no ShockBase data.",
   "source_quality_notes": [
     "Some entries are product-page-confirmed for 2026 but exact release day or sale status not corroborated.",
