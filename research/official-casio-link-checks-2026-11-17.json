@@ -3859,22 +3859,19 @@
     },
     "GW94001": {
       "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
       "kind": "product",
       "page_model": "GW-9400-1",
-      "source_references": [
-        "research/products-expansion-2026-11-14.json",
-        "research/casio-master-research-2026-11-16.json",
-        "imports/official-products-expansion-2026-11-14.json",
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:03:23.219181+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
-      "sha256": "a372f7769206c44c21d3f08931553e926e671a76103e9ec9f2ce8622dad4f865",
+      "sha256": "b26a98201cc05e3180cf6c7375a27617ea367e3b1365ef4c28fd24472fcb2b6b",
       "title": "GW-9400-1 | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "OCWS7000A2A": {
       "url": "https://www.casio.com/jp/watches/oceanus/product.OCW-S7000A-2A/",
@@ -16847,19 +16844,19 @@
     },
     "GW9400Y1": {
       "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
       "kind": "product",
       "page_model": "GW-9400Y-1",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:45.763673+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
-      "sha256": "b9caf04348edf29fedfb432eb4c5ede839aa60da53d901180013a1f20be9649d",
+      "sha256": "27f8fa11c6fa94fab912267f997c66b7fa099adc367a9bc38a5086f41fd80398",
       "title": "GW-9400Y-1 | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "MTGB2000XMG1A": {
       "url": "https://www.casio.com/intl/watches/gshock/product.MTG-B2000XMG-1A/",
@@ -19407,19 +19404,19 @@
     },
     "GW94001B": {
       "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
       "kind": "product",
       "page_model": "GW-9400-1B",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:05:03.104861+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
-      "sha256": "76a6bc25d4ccd94afe4eb957d84773f2bf51e2ce2bde361d9f7365259639afff",
+      "sha256": "e27b62e0517675a1c8f251db10a8d3a73250bc39b27aa741a2ef36f24c772e8a",
       "title": "GW-9400-1B | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "G5600SFJ9": {
       "url": "https://www.casio.com/intl/watches/gshock/product.G-5600SFJ-9/",
@@ -57727,19 +57724,19 @@
     },
     "GW9400J1": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
       "kind": "product",
       "page_model": "GW-9400J-1",
-      "source_references": [
-        "https://www.casio.com/jp/sitemap/watches.xml"
-      ],
-      "checked_at": "2026-11-18T00:09:20.014783+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
-      "sha256": "ea46397378bd498c7b53c8a34eb170d3c6438136bc7498a93409e4db5796feda",
+      "sha256": "bf16af6c80b7fb42046045e7c5fa9e5c8954962059869c658fe042f6c497492b",
       "title": "GW-9400J-1JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW9400NVJ2": {
       "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400NVJ-2/",
@@ -58206,36 +58203,36 @@
       "accepted": true
     },
     "GW9430EJ9": {
-      "url": "https://www.casio.com/sg/watches/gshock/support.GW-9430EJ-9/",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
       "kind": "support",
       "page_model": "GW-9430EJ-9",
-      "source_references": [
-        "https://www.casio.com/sg/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:09:23.033707+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/sg/watches/gshock/support.GW-9430EJ-9/",
-      "sha256": "fa075e90cf62ebcc720bbe743835fd27bf7b1e5aad7d5a12ecb20c96ae9a33d3",
-      "title": "GW-9430EJ-9JR Support Page | CASIO SINGAPORE",
+      "sha256": "8de3a59151668bc00fe79b03bae7f0e1a8ef4fe161f3c883fca540dcd38cd8ff",
+      "title": "GW-9430EJ-9JRサポートページ | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": false,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW9407KJ3": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
       "kind": "product",
       "page_model": "GW-9407KJ-3",
-      "source_references": [
-        "https://www.casio.com/jp/sitemap/watches.xml"
-      ],
-      "checked_at": "2026-11-18T00:09:23.083788+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
-      "sha256": "458b1b200c07f10cb460d88c8687579acc42f3f91ad1dbd9af10537aa2a35943",
+      "sha256": "41c4fb672a9b277b6703f5e35c298e2dc4194dd95305a5aaf5d221a29f279095",
       "title": "GW-9407KJ-3JR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW9404KJ3": {
       "url": "https://www.casio.com/sg/watches/gshock/support.GW-9404KJ-3/",
@@ -58478,20 +58475,20 @@
       "accepted": true
     },
     "GW9400CMJ3": {
-      "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400CMJ-3/",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
       "kind": "support",
       "page_model": "GW-9400CMJ-3",
-      "source_references": [
-        "https://www.casio.com/sg/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:09:25.311214+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/sg/watches/gshock/support.GW-9400CMJ-3/",
-      "sha256": "dcf82e84d87d62e7cae1d04ffc96f32c3ceba5d131896bf9816cd9463a3ac3a1",
-      "title": "GW-9400CMJ-3JR Support Page | CASIO SINGAPORE",
+      "sha256": "056a227697ec847b0b22d60f4aaba42cfa342c139a9af029e2c982a318b125e0",
+      "title": "GW-9400CMJ-3JRサポートページ | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": false,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW9301K6": {
       "url": "https://www.casio.com/sg/watches/gshock/support.GW-9301K-6/",
@@ -81215,35 +81212,35 @@
     },
     "GW9400YJ1": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
       "kind": "product",
       "page_model": "GW-9400YJ-1",
-      "source_references": [
-        "https://www.casio.com/jp/sitemap/watches.xml"
-      ],
-      "checked_at": "2026-11-18T00:12:50.147884+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
-      "sha256": "f4b44aae854edfeca6fb76fea3ae04dc0d65723865f389840a0225881897ad26",
+      "sha256": "5f3d47cb76b245c08d5b9688c22ba42912e5254f736cec8be5908b56fa3b4eda",
       "title": "GW-9400YJ-1JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW9408KJ7": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
       "kind": "product",
       "page_model": "GW-9408KJ-7",
-      "source_references": [
-        "https://www.casio.com/jp/sitemap/watches.xml"
-      ],
-      "checked_at": "2026-11-18T00:12:50.199596+00:00",
+      "checked_at": "2026-12-02",
       "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
-      "sha256": "60a54f5cc56f6f64f4dd023c7ee3ad16a10b256fb3520bc2fd144500efa1c943",
+      "sha256": "3551e2ea9d33b9ae05741fa05744f433e3a3eddcde92a16b151a24ed52394e10",
       "title": "GW-9408KJ-7JR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     },
     "GW8201K7": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GW-8201K-7/",
@@ -176606,6 +176603,150 @@
       "has_specifications": true,
       "accepted": true,
       "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+      "kind": "product",
+      "page_model": "GW-9400-1",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "b26a98201cc05e3180cf6c7375a27617ea367e3b1365ef4c28fd24472fcb2b6b",
+      "title": "GW-9400-1 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+      "kind": "product",
+      "page_model": "GW-9400J-1",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "bf16af6c80b7fb42046045e7c5fa9e5c8954962059869c658fe042f6c497492b",
+      "title": "GW-9400J-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+      "kind": "support",
+      "page_model": "GW-9430EJ-9",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "8de3a59151668bc00fe79b03bae7f0e1a8ef4fe161f3c883fca540dcd38cd8ff",
+      "title": "GW-9430EJ-9JRサポートページ | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+      "kind": "product",
+      "page_model": "GW-9400Y-1",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "27f8fa11c6fa94fab912267f997c66b7fa099adc367a9bc38a5086f41fd80398",
+      "title": "GW-9400Y-1 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+      "kind": "product",
+      "page_model": "GW-9400YJ-1",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "5f3d47cb76b245c08d5b9688c22ba42912e5254f736cec8be5908b56fa3b4eda",
+      "title": "GW-9400YJ-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+      "kind": "support",
+      "page_model": "GW-9400CMJ-3",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "056a227697ec847b0b22d60f4aaba42cfa342c139a9af029e2c982a318b125e0",
+      "title": "GW-9400CMJ-3JRサポートページ | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+      "kind": "product",
+      "page_model": "GW-9400-1B",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "e27b62e0517675a1c8f251db10a8d3a73250bc39b27aa741a2ef36f24c772e8a",
+      "title": "GW-9400-1B | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+      "kind": "product",
+      "page_model": "GW-9407KJ-3",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "41c4fb672a9b277b6703f5e35c298e2dc4194dd95305a5aaf5d221a29f279095",
+      "title": "GW-9407KJ-3JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+      "kind": "product",
+      "page_model": "GW-9408KJ-7",
+      "checked_at": "2026-12-02",
+      "status": 200,
+      "sha256": "3551e2ea9d33b9ae05741fa05744f433e3a3eddcde92a16b151a24ed52394e10",
+      "title": "GW-9408KJ-7JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-rangeman3410-2026-12-02.json"
+      ]
     }
   ],
   "schema_version": 1,
@@ -176816,7 +176957,7 @@
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
     "selected_groups": 5124,
-    "checked_requests": 5862,
+    "checked_requests": 5871,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked."
   },
   "selection_history": [
@@ -177108,6 +177249,342 @@
       },
       "reason": "Individually checked exact Japan GWR-B3000 model page",
       "date": "2026-12-01"
+    },
+    {
+      "key": "GW94001",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+        "kind": "product",
+        "page_model": "GW-9400-1",
+        "source_references": [
+          "research/products-expansion-2026-11-14.json",
+          "research/casio-master-research-2026-11-16.json",
+          "imports/official-products-expansion-2026-11-14.json",
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:03:23.219181+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+        "sha256": "a372f7769206c44c21d3f08931553e926e671a76103e9ec9f2ce8622dad4f865",
+        "title": "GW-9400-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+        "kind": "product",
+        "page_model": "GW-9400-1",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "b26a98201cc05e3180cf6c7375a27617ea367e3b1365ef4c28fd24472fcb2b6b",
+        "title": "GW-9400-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9400J1",
+      "previous": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+        "kind": "product",
+        "page_model": "GW-9400J-1",
+        "source_references": [
+          "https://www.casio.com/jp/sitemap/watches.xml"
+        ],
+        "checked_at": "2026-11-18T00:09:20.014783+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+        "sha256": "ea46397378bd498c7b53c8a34eb170d3c6438136bc7498a93409e4db5796feda",
+        "title": "GW-9400J-1JF | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+        "kind": "product",
+        "page_model": "GW-9400J-1",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "bf16af6c80b7fb42046045e7c5fa9e5c8954962059869c658fe042f6c497492b",
+        "title": "GW-9400J-1JF | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9430EJ9",
+      "previous": {
+        "url": "https://www.casio.com/sg/watches/gshock/support.GW-9430EJ-9/",
+        "kind": "support",
+        "page_model": "GW-9430EJ-9",
+        "source_references": [
+          "https://www.casio.com/sg/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:09:23.033707+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/sg/watches/gshock/support.GW-9430EJ-9/",
+        "sha256": "fa075e90cf62ebcc720bbe743835fd27bf7b1e5aad7d5a12ecb20c96ae9a33d3",
+        "title": "GW-9430EJ-9JR Support Page | CASIO SINGAPORE",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+        "kind": "support",
+        "page_model": "GW-9430EJ-9",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "8de3a59151668bc00fe79b03bae7f0e1a8ef4fe161f3c883fca540dcd38cd8ff",
+        "title": "GW-9430EJ-9JRサポートページ | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9400Y1",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+        "kind": "product",
+        "page_model": "GW-9400Y-1",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:45.763673+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+        "sha256": "b9caf04348edf29fedfb432eb4c5ede839aa60da53d901180013a1f20be9649d",
+        "title": "GW-9400Y-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+        "kind": "product",
+        "page_model": "GW-9400Y-1",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "27f8fa11c6fa94fab912267f997c66b7fa099adc367a9bc38a5086f41fd80398",
+        "title": "GW-9400Y-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9400YJ1",
+      "previous": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+        "kind": "product",
+        "page_model": "GW-9400YJ-1",
+        "source_references": [
+          "https://www.casio.com/jp/sitemap/watches.xml"
+        ],
+        "checked_at": "2026-11-18T00:12:50.147884+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+        "sha256": "f4b44aae854edfeca6fb76fea3ae04dc0d65723865f389840a0225881897ad26",
+        "title": "GW-9400YJ-1JF | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+        "kind": "product",
+        "page_model": "GW-9400YJ-1",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "5f3d47cb76b245c08d5b9688c22ba42912e5254f736cec8be5908b56fa3b4eda",
+        "title": "GW-9400YJ-1JF | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9400CMJ3",
+      "previous": {
+        "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400CMJ-3/",
+        "kind": "support",
+        "page_model": "GW-9400CMJ-3",
+        "source_references": [
+          "https://www.casio.com/sg/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:09:25.311214+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/sg/watches/gshock/support.GW-9400CMJ-3/",
+        "sha256": "dcf82e84d87d62e7cae1d04ffc96f32c3ceba5d131896bf9816cd9463a3ac3a1",
+        "title": "GW-9400CMJ-3JR Support Page | CASIO SINGAPORE",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+        "kind": "support",
+        "page_model": "GW-9400CMJ-3",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "056a227697ec847b0b22d60f4aaba42cfa342c139a9af029e2c982a318b125e0",
+        "title": "GW-9400CMJ-3JRサポートページ | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW94001B",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+        "kind": "product",
+        "page_model": "GW-9400-1B",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:05:03.104861+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+        "sha256": "76a6bc25d4ccd94afe4eb957d84773f2bf51e2ce2bde361d9f7365259639afff",
+        "title": "GW-9400-1B | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+        "kind": "product",
+        "page_model": "GW-9400-1B",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "e27b62e0517675a1c8f251db10a8d3a73250bc39b27aa741a2ef36f24c772e8a",
+        "title": "GW-9400-1B | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9407KJ3",
+      "previous": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+        "kind": "product",
+        "page_model": "GW-9407KJ-3",
+        "source_references": [
+          "https://www.casio.com/jp/sitemap/watches.xml"
+        ],
+        "checked_at": "2026-11-18T00:09:23.083788+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+        "sha256": "458b1b200c07f10cb460d88c8687579acc42f3f91ad1dbd9af10537aa2a35943",
+        "title": "GW-9407KJ-3JR | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+        "kind": "product",
+        "page_model": "GW-9407KJ-3",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "41c4fb672a9b277b6703f5e35c298e2dc4194dd95305a5aaf5d221a29f279095",
+        "title": "GW-9407KJ-3JR | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "GW9408KJ7",
+      "previous": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+        "kind": "product",
+        "page_model": "GW-9408KJ-7",
+        "source_references": [
+          "https://www.casio.com/jp/sitemap/watches.xml"
+        ],
+        "checked_at": "2026-11-18T00:12:50.199596+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+        "sha256": "60a54f5cc56f6f64f4dd023c7ee3ad16a10b256fb3520bc2fd144500efa1c943",
+        "title": "GW-9408KJ-7JR | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+        "kind": "product",
+        "page_model": "GW-9408KJ-7",
+        "checked_at": "2026-12-02",
+        "status": 200,
+        "sha256": "3551e2ea9d33b9ae05741fa05744f433e3a3eddcde92a16b151a24ed52394e10",
+        "title": "GW-9408KJ-7JR | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-rangeman3410-2026-12-02.json"
+        ]
+      },
+      "reason": "Exact Rangeman source identity checked",
+      "date": "2026-12-02"
     }
   ]
 }

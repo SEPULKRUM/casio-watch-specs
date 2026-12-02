@@ -1,0 +1,18 @@
+{
+  "raw_before": 30079,
+  "raw_after": 30104,
+  "groups_before": 29355,
+  "groups_after": 29355,
+  "groups_added": [],
+  "groups_removed": [],
+  "date": "2026-12-02",
+  "physical_configurations_documented": 31,
+  "source_reference": "research/supplied-rangeman3410-2026-12-02.json",
+  "eligible_identifiers_missing": 0,
+  "master_2026_canonical_records": 204,
+  "private_issue_policy": "FSD remains provisional; requires caseback and fitted module confirmation",
+  "source_policy": "Current Casio pages and consumer manual; archived manufacturer/specialist pages; confidence and date precision scoped per field",
+  "scope_guard": "GW-4000SC-3A support manual conflict is excluded; no GW-9500/GPR-H1000 mapping or 9409 extrapolation",
+  "images_added": 0,
+  "visual_browser_qa": "Unavailable; real detail renderer DOM contract and data tests used"
+}

@@ -1,0 +1,3726 @@
+[
+  {
+    "kind": "model",
+    "id": "GW-9400-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-1",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "1"
+          ],
+          "color_token": "1",
+          "market_suffix": null,
+          "aliases": [
+            "GW-9400-1ER"
+          ],
+          "variant_name": "Black; standard resin band",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "release_region": "Reported release; region not independently established",
+          "band_type": "Standard resin band",
+          "lcd_polarity": "positive",
+          "source_ids": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                1,
+                3,
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                1,
+                3,
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                1,
+                3,
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                1,
+                3,
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            2
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400-1: rangeman_3410_evidence = {\"model\": \"GW-9400-1\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"1\"], \"color_token\": \"1\", \"market_suffix\": null, \"aliases\": [\"GW-9400-1ER\"], \"variant_name\": \"Black; standard resin band\", \"release_date\": \"2013\", \"release_date_precision\": \"year\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": \"positive\", \"source_ids\": [1, 2, 3, 8], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [1, 3, 8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [1, 3, 8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [1, 3, 8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [1, 3, 8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/intl/watches/gshock/product.GW-9400-1/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [2], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-3",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "3"
+          ],
+          "color_token": "3",
+          "market_suffix": null,
+          "aliases": [
+            "GW-9400-3ER"
+          ],
+          "variant_name": "Olive green; standard resin band",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "release_region": "Reported release; region not independently established",
+          "band_type": "Standard resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            3,
+            8
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                3,
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                3,
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                3,
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                3,
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/product.GW-9400-3/",
+            "kind": "product",
+            "checked_at": "2026-11-18T00:09:23.185906+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400-3: rangeman_3410_evidence = {\"model\": \"GW-9400-3\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"3\"], \"color_token\": \"3\", \"market_suffix\": null, \"aliases\": [\"GW-9400-3ER\"], \"variant_name\": \"Olive green; standard resin band\", \"release_date\": \"2013\", \"release_date_precision\": \"year\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [3, 8], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [3, 8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [3, 8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [3, 8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [3, 8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/product.GW-9400-3/\", \"kind\": \"product\", \"checked_at\": \"2026-11-18T00:09:23.185906+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-1JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-1JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "J",
+            "1",
+            "JF"
+          ],
+          "color_token": "1",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400J-1"
+          ],
+          "variant_name": "Black; carbon-insert band",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "positive",
+          "source_ids": [
+            6,
+            8
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                6,
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                6,
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                6,
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                6,
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            6
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400J-1JF: rangeman_3410_evidence = {\"model\": \"GW-9400J-1JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"J\", \"1\", \"JF\"], \"color_token\": \"1\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400J-1\"], \"variant_name\": \"Black; carbon-insert band\", \"release_date\": \"2013\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"positive\", \"source_ids\": [6, 8], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [6, 8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [6, 8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [6, 8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [6, 8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9400J-1/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [6], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-3JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-3JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "J",
+            "3",
+            "JF"
+          ],
+          "color_token": "3",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400J-3"
+          ],
+          "variant_name": "Olive green; carbon-insert band",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400J-3/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:25.461218+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400J-3JF: rangeman_3410_evidence = {\"model\": \"GW-9400J-3JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"J\", \"3\", \"JF\"], \"color_token\": \"3\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400J-3\"], \"variant_name\": \"Olive green; carbon-insert band\", \"release_date\": \"2013\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400J-3/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:25.461218+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BJ-1JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BJ-1JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "B",
+            "J",
+            "1",
+            "JF"
+          ],
+          "color_token": "1",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400BJ-1"
+          ],
+          "variant_name": "Stealth black; carbon-insert band",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400BJ-1/",
+            "kind": "product",
+            "checked_at": "2026-11-18T00:09:23.389042+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400BJ-1JF: rangeman_3410_evidence = {\"model\": \"GW-9400BJ-1JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"B\", \"J\", \"1\", \"JF\"], \"color_token\": \"1\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400BJ-1\"], \"variant_name\": \"Stealth black; carbon-insert band\", \"release_date\": \"2013\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9400BJ-1/\", \"kind\": \"product\", \"checked_at\": \"2026-11-18T00:09:23.389042+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9430EJ-9JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9430EJ-9JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "30",
+            "E",
+            "J",
+            "9",
+            "JR"
+          ],
+          "color_token": "9",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9430EJ-9"
+          ],
+          "variant_name": "Lightning Yellow; 30th anniversary; yellow-tinted positive LCD; red accents; anniversary engraving; special packaging",
+          "release_date": "2013-11-15",
+          "release_date_precision": "day",
+          "release_region": "JP retailer announcement",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "positive",
+          "source_ids": [
+            4,
+            5,
+            7
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                5
+              ],
+              "status": "retailer announced Japan on-sale date, not global launch date"
+            },
+            "band_type": {
+              "source_ids": [
+                5
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                4,
+                5,
+                7
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                4,
+                5,
+                7
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "original_japan_price": {
+            "currency": "JPY",
+            "tax_included": 54600,
+            "before_tax": 52000,
+            "tax_rate_percent": 5,
+            "source_ids": [
+              5
+            ]
+          },
+          "anniversary": 30,
+          "casio_international_press_date": "2013-11-11",
+          "package": "Special anniversary packaging",
+          "lcd_tint": "Yellow",
+          "caseback": "30th anniversary engraving",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/",
+            "kind": "support",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating"
+          },
+          "physical_source_ids": [
+            4
+          ],
+          "physical_confidence": "Exact anniversary manufacturer release in distributor archive; approximate weight"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9430EJ-9JR: rangeman_3410_evidence = {\"model\": \"GW-9430EJ-9JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"30\", \"E\", \"J\", \"9\", \"JR\"], \"color_token\": \"9\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9430EJ-9\"], \"variant_name\": \"Lightning Yellow; 30th anniversary; yellow-tinted positive LCD; red accents; anniversary engraving; special packaging\", \"release_date\": \"2013-11-15\", \"release_date_precision\": \"day\", \"release_region\": \"JP retailer announcement\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"positive\", \"source_ids\": [4, 5, 7], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [5], \"status\": \"retailer announced Japan on-sale date, not global launch date\"}, \"band_type\": {\"source_ids\": [5], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [4, 5, 7], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [4, 5, 7], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"original_japan_price\": {\"currency\": \"JPY\", \"tax_included\": 54600, \"before_tax\": 52000, \"tax_rate_percent\": 5, \"source_ids\": [5]}, \"anniversary\": 30, \"casio_international_press_date\": \"2013-11-11\", \"package\": \"Special anniversary packaging\", \"lcd_tint\": \"Yellow\", \"caseback\": \"30th anniversary engraving\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/support.GW-9430EJ-9/\", \"kind\": \"support\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\"}, \"physical_source_ids\": [4], \"physical_confidence\": \"Exact anniversary manufacturer release in distributor archive; approximate weight\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400NV-2",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400NV-2",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "NV",
+            "2"
+          ],
+          "color_token": "2",
+          "market_suffix": null,
+          "aliases": [],
+          "variant_name": "Navy blue; standard resin band",
+          "release_date": "2014",
+          "release_date_precision": "year",
+          "release_region": "Reported release; region not independently established",
+          "band_type": "Standard resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/",
+            "kind": "homepage",
+            "note": "No verified exact official destination currently in registry"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400NV-2: rangeman_3410_evidence = {\"model\": \"GW-9400NV-2\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"NV\", \"2\"], \"color_token\": \"2\", \"market_suffix\": null, \"aliases\": [], \"variant_name\": \"Navy blue; standard resin band\", \"release_date\": \"2014\", \"release_date_precision\": \"year\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/\", \"kind\": \"homepage\", \"note\": \"No verified exact official destination currently in registry\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400NVJ-2JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400NVJ-2JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "NV",
+            "J",
+            "2",
+            "JF"
+          ],
+          "color_token": "2",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400NVJ-2"
+          ],
+          "variant_name": "Men in Navy; carbon-insert band",
+          "release_date": "2014",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400NVJ-2/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:20.235643+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400NVJ-2JF: rangeman_3410_evidence = {\"model\": \"GW-9400NVJ-2JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"NV\", \"J\", \"2\", \"JF\"], \"color_token\": \"2\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400NVJ-2\"], \"variant_name\": \"Men in Navy; carbon-insert band\", \"release_date\": \"2014\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400NVJ-2/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:20.235643+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400RD-4",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400RD-4",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "RD",
+            "4"
+          ],
+          "color_token": "4",
+          "market_suffix": null,
+          "aliases": [],
+          "variant_name": "Red; standard resin band",
+          "release_date": "2014",
+          "release_date_precision": "year",
+          "release_region": "Reported release; region not independently established",
+          "band_type": "Standard resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/",
+            "kind": "homepage",
+            "note": "No verified exact official destination currently in registry"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400RD-4: rangeman_3410_evidence = {\"model\": \"GW-9400RD-4\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"RD\", \"4\"], \"color_token\": \"4\", \"market_suffix\": null, \"aliases\": [], \"variant_name\": \"Red; standard resin band\", \"release_date\": \"2014\", \"release_date_precision\": \"year\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/\", \"kind\": \"homepage\", \"note\": \"No verified exact official destination currently in registry\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400RDJ-4JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400RDJ-4JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "RD",
+            "J",
+            "4",
+            "JF"
+          ],
+          "color_token": "4",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400RDJ-4"
+          ],
+          "variant_name": "Men in Rescue Red; carbon-insert band",
+          "release_date": "2014",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400RDJ-4/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:19.911757+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400RDJ-4JF: rangeman_3410_evidence = {\"model\": \"GW-9400RDJ-4JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"RD\", \"J\", \"4\", \"JF\"], \"color_token\": \"4\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400RDJ-4\"], \"variant_name\": \"Men in Rescue Red; carbon-insert band\", \"release_date\": \"2014\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400RDJ-4/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:19.911757+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400CMJ-3JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400CMJ-3JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "CM",
+            "J",
+            "3",
+            "JR"
+          ],
+          "color_token": "3",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9400CMJ-3"
+          ],
+          "variant_name": "Men in Camouflage; green camouflage band",
+          "release_date": "2015",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8,
+            12
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8,
+                12
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8,
+                12
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8,
+                12
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8,
+                12
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            4
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/",
+            "kind": "support",
+            "checked_at": "2026-12-02"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7, 8, 9",
+            "evidence": "GW-9400CMJ-3JR: rangeman_3410_evidence = {\"model\": \"GW-9400CMJ-3JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"CM\", \"J\", \"3\", \"JR\"], \"color_token\": \"3\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9400CMJ-3\"], \"variant_name\": \"Men in Camouflage; green camouflage band\", \"release_date\": \"2015\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8, 12], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8, 12], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8, 12], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8, 12], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8, 12], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [4], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/support.GW-9400CMJ-3/\", \"kind\": \"support\", \"checked_at\": \"2026-12-02\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400FBJ-4JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400FBJ-4JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "FB",
+            "J",
+            "4",
+            "JR"
+          ],
+          "color_token": "4",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9400FBJ-4"
+          ],
+          "variant_name": "Kobe City Fire Bureau; orange and navy",
+          "release_date": "2015",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8,
+            13
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400FBJ-4/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:21.154507+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400FBJ-4JR: rangeman_3410_evidence = {\"model\": \"GW-9400FBJ-4JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"FB\", \"J\", \"4\", \"JR\"], \"color_token\": \"4\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9400FBJ-4\"], \"variant_name\": \"Kobe City Fire Bureau; orange and navy\", \"release_date\": \"2015\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8, 13], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8, 13], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8, 13], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8, 13], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8, 13], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400FBJ-4/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:21.154507+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400SRJ-4JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400SRJ-4JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "SR",
+            "J",
+            "4",
+            "JF"
+          ],
+          "color_token": "4",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400SRJ-4"
+          ],
+          "variant_name": "Men in Sunrise Purple",
+          "release_date": "2015-10",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400SRJ-4/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:19.761709+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400SRJ-4JF: rangeman_3410_evidence = {\"model\": \"GW-9400SRJ-4JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"SR\", \"J\", \"4\", \"JF\"], \"color_token\": \"4\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400SRJ-4\"], \"variant_name\": \"Men in Sunrise Purple\", \"release_date\": \"2015-10\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400SRJ-4/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:19.761709+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BTJ-8JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BTJ-8JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "BT",
+            "J",
+            "8",
+            "JR"
+          ],
+          "color_token": "8",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9400BTJ-8"
+          ],
+          "variant_name": "Burton Snowboards; gray/snow camouflage",
+          "release_date": "2015-12",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400BTJ-8/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:19.961681+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400BTJ-8JR: rangeman_3410_evidence = {\"model\": \"GW-9400BTJ-8JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"BT\", \"J\", \"8\", \"JR\"], \"color_token\": \"8\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9400BTJ-8\"], \"variant_name\": \"Burton Snowboards; gray/snow camouflage\", \"release_date\": \"2015-12\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400BTJ-8/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:19.961681+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400DCJ-1JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400DCJ-1JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "DC",
+            "J",
+            "1",
+            "JF"
+          ],
+          "color_token": "1",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400DCJ-1"
+          ],
+          "variant_name": "Master in Desert Camouflage",
+          "release_date": "2016-09",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "positive",
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400DCJ-1/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:22.225636+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400DCJ-1JF: rangeman_3410_evidence = {\"model\": \"GW-9400DCJ-1JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"DC\", \"J\", \"1\", \"JF\"], \"color_token\": \"1\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400DCJ-1\"], \"variant_name\": \"Master in Desert Camouflage\", \"release_date\": \"2016-09\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"positive\", \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400DCJ-1/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:22.225636+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400FSD-4",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400FSD-4",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "FSD",
+            "4"
+          ],
+          "color_token": "4",
+          "market_suffix": null,
+          "aliases": [],
+          "variant_name": "Hong Kong Fire Services Department 150th anniversary; reported private issue",
+          "release_date": "2018",
+          "release_date_precision": "year",
+          "release_region": "Reported release; region not independently established",
+          "band_type": null,
+          "lcd_polarity": null,
+          "source_ids": [
+            14
+          ],
+          "verification_status": "reported_private_issue_pending_caseback_and_module_confirmation",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                14
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                14
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                14
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                14
+              ],
+              "status": "Reported association requiring caseback confirmation"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "verification_note": "Reported private issue; caseback and fitted module confirmation required before full verification.",
+          "official_destination": {
+            "url": "https://www.casio.com/",
+            "kind": "homepage",
+            "note": "No verified exact official destination currently in registry"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400FSD-4: rangeman_3410_evidence = {\"model\": \"GW-9400FSD-4\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"FSD\", \"4\"], \"color_token\": \"4\", \"market_suffix\": null, \"aliases\": [], \"variant_name\": \"Hong Kong Fire Services Department 150th anniversary; reported private issue\", \"release_date\": \"2018\", \"release_date_precision\": \"year\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": null, \"lcd_polarity\": null, \"source_ids\": [14], \"verification_status\": \"reported_private_issue_pending_caseback_and_module_confirmation\", \"field_evidence\": {\"release_date\": {\"source_ids\": [14], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [14], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [14], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [14], \"status\": \"Reported association requiring caseback confirmation\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"verification_note\": \"Reported private issue; caseback and fitted module confirmation required before full verification.\", \"official_destination\": {\"url\": \"https://www.casio.com/\", \"kind\": \"homepage\", \"note\": \"No verified exact official destination currently in registry\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-1BJF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-1BJF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "J",
+            "1B",
+            "JF"
+          ],
+          "color_token": "1B",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400J-1B"
+          ],
+          "variant_name": "Blackout; carbon-insert band",
+          "release_date": "2020-01",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            15
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                15
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                15
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                15
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                15
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "alias_conflict": "A gallery reports 1BJR, but dedicated release reporting supports 1BJF. Do not auto-register 1BJR.",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400J-1B/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:21.862677+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400J-1BJF: rangeman_3410_evidence = {\"model\": \"GW-9400J-1BJF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"J\", \"1B\", \"JF\"], \"color_token\": \"1B\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400J-1B\"], \"variant_name\": \"Blackout; carbon-insert band\", \"release_date\": \"2020-01\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [15], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [15], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [15], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [15], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [15], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"alias_conflict\": \"A gallery reports 1BJR, but dedicated release reporting supports 1BJF. Do not auto-register 1BJR.\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400J-1B/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:21.862677+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400-1B",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-1B",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "1B"
+          ],
+          "color_token": "1B",
+          "market_suffix": null,
+          "aliases": [
+            "GW-9400-1BER"
+          ],
+          "variant_name": "Blackout; standard resin band",
+          "release_date": "2020-02",
+          "release_date_precision": "month",
+          "release_region": "US",
+          "band_type": "Standard resin band",
+          "lcd_polarity": "negative",
+          "source_ids": [
+            15,
+            16
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                15,
+                16
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                15,
+                16
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                15,
+                16
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                15,
+                16
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            16
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400-1B: rangeman_3410_evidence = {\"model\": \"GW-9400-1B\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"1B\"], \"color_token\": \"1B\", \"market_suffix\": null, \"aliases\": [\"GW-9400-1BER\"], \"variant_name\": \"Blackout; standard resin band\", \"release_date\": \"2020-02\", \"release_date_precision\": \"month\", \"release_region\": \"US\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": \"negative\", \"source_ids\": [15, 16], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [15, 16], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [15, 16], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [15, 16], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [15, 16], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/intl/watches/gshock/product.GW-9400-1B/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [16], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400NFST-1AJR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400NFST-1AJR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "NFST",
+            "1A",
+            "JR"
+          ],
+          "color_token": "1A",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9400NFST-1A"
+          ],
+          "variant_name": "Emergency Fire Response Team; black/red",
+          "release_date": "2020-07",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": null,
+          "lcd_polarity": null,
+          "source_ids": [
+            8,
+            13
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8,
+                13
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400NFST-1A/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:25.146033+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400NFST-1AJR: rangeman_3410_evidence = {\"model\": \"GW-9400NFST-1AJR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"NFST\", \"1A\", \"JR\"], \"color_token\": \"1A\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9400NFST-1A\"], \"variant_name\": \"Emergency Fire Response Team; black/red\", \"release_date\": \"2020-07\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": null, \"lcd_polarity\": null, \"source_ids\": [8, 13], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8, 13], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8, 13], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8, 13], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8, 13], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400NFST-1A/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:25.146033+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BSPP-1ER",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BSPP-1ER",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "BSPP",
+            "1",
+            "ER"
+          ],
+          "color_token": "1",
+          "market_suffix": "ER",
+          "aliases": [
+            "GW-9400BSPP-1"
+          ],
+          "variant_name": "Paris Fire Brigade; special band",
+          "release_date": "2021-09",
+          "release_date_precision": "month",
+          "release_region": "Europe",
+          "band_type": "Special collaboration band; material not established in this PDF",
+          "lcd_polarity": null,
+          "source_ids": [
+            17
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                17
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                17
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                17
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                17
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/",
+            "kind": "homepage",
+            "note": "No verified exact official destination currently in registry"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400BSPP-1ER: rangeman_3410_evidence = {\"model\": \"GW-9400BSPP-1ER\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"BSPP\", \"1\", \"ER\"], \"color_token\": \"1\", \"market_suffix\": \"ER\", \"aliases\": [\"GW-9400BSPP-1\"], \"variant_name\": \"Paris Fire Brigade; special band\", \"release_date\": \"2021-09\", \"release_date_precision\": \"month\", \"release_region\": \"Europe\", \"band_type\": \"Special collaboration band; material not established in this PDF\", \"lcd_polarity\": null, \"source_ids\": [17], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [17], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [17], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [17], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [17], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/\", \"kind\": \"homepage\", \"note\": \"No verified exact official destination currently in registry\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400Y-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400Y-1",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "Y",
+            "1"
+          ],
+          "color_token": "1",
+          "market_suffix": null,
+          "aliases": [],
+          "variant_name": "Emergency yellow accents; standard resin band",
+          "release_date": "2023-01",
+          "release_date_precision": "month",
+          "release_region": "Reported release; region not independently established",
+          "band_type": "Standard resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            9,
+            18
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                9,
+                18
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                9,
+                18
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                9,
+                18
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                9,
+                18
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            9
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400Y-1: rangeman_3410_evidence = {\"model\": \"GW-9400Y-1\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"Y\", \"1\"], \"color_token\": \"1\", \"market_suffix\": null, \"aliases\": [], \"variant_name\": \"Emergency yellow accents; standard resin band\", \"release_date\": \"2023-01\", \"release_date_precision\": \"month\", \"release_region\": \"Reported release; region not independently established\", \"band_type\": \"Standard resin band\", \"lcd_polarity\": null, \"source_ids\": [9, 18], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [9, 18], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [9, 18], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [9, 18], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [9, 18], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/intl/watches/gshock/product.GW-9400Y-1/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [9], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400YJ-1JF",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400YJ-1JF",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "Y",
+            "J",
+            "1",
+            "JF"
+          ],
+          "color_token": "1",
+          "market_suffix": "JF",
+          "aliases": [
+            "GW-9400YJ-1"
+          ],
+          "variant_name": "Emergency yellow accents; carbon-insert band",
+          "release_date": "2023-01",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            10,
+            18
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                10,
+                18
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                10,
+                18
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                10,
+                18
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                10,
+                18
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            5
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            10
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7, 8, 9",
+            "evidence": "GW-9400YJ-1JF: rangeman_3410_evidence = {\"model\": \"GW-9400YJ-1JF\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"Y\", \"J\", \"1\", \"JF\"], \"color_token\": \"1\", \"market_suffix\": \"JF\", \"aliases\": [\"GW-9400YJ-1\"], \"variant_name\": \"Emergency yellow accents; carbon-insert band\", \"release_date\": \"2023-01\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [10, 18], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [10, 18], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [10, 18], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [10, 18], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [10, 18], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [5], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9400YJ-1/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [10], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400KJ-8JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400KJ-8JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "00",
+            "K",
+            "J",
+            "8",
+            "JR"
+          ],
+          "color_token": "8",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9400KJ-8"
+          ],
+          "variant_name": "Earthwatch; gray",
+          "release_date": "2014",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9400KJ-8/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:24.932779+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9400KJ-8JR: rangeman_3410_evidence = {\"model\": \"GW-9400KJ-8JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"00\", \"K\", \"J\", \"8\", \"JR\"], \"color_token\": \"8\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9400KJ-8\"], \"variant_name\": \"Earthwatch; gray\", \"release_date\": \"2014\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9400KJ-8/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:24.932779+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9401KJ-3JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9401KJ-3JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "01",
+            "K",
+            "J",
+            "3",
+            "JR"
+          ],
+          "color_token": "3",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9401KJ-3"
+          ],
+          "variant_name": "Earthwatch; green/yellow",
+          "release_date": "2015",
+          "release_date_precision": "year",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9401KJ-3/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:24.419565+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9401KJ-3JR: rangeman_3410_evidence = {\"model\": \"GW-9401KJ-3JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"01\", \"K\", \"J\", \"3\", \"JR\"], \"color_token\": \"3\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9401KJ-3\"], \"variant_name\": \"Earthwatch; green/yellow\", \"release_date\": \"2015\", \"release_date_precision\": \"year\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9401KJ-3/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:24.419565+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9402KJ-2JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9402KJ-2JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "02",
+            "K",
+            "J",
+            "2",
+            "JR"
+          ],
+          "color_token": "2",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9402KJ-2"
+          ],
+          "variant_name": "Earthwatch; blue-footed booby",
+          "release_date": "2016-06",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9402KJ-2/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:18.822230+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9402KJ-2JR: rangeman_3410_evidence = {\"model\": \"GW-9402KJ-2JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"02\", \"K\", \"J\", \"2\", \"JR\"], \"color_token\": \"2\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9402KJ-2\"], \"variant_name\": \"Earthwatch; blue-footed booby\", \"release_date\": \"2016-06\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9402KJ-2/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:18.822230+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9403KJ-9JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9403KJ-9JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "03",
+            "K",
+            "J",
+            "9",
+            "JR"
+          ],
+          "color_token": "9",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9403KJ-9"
+          ],
+          "variant_name": "Earthwatch; salpa; translucent yellow",
+          "release_date": "2017-06",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9403KJ-9/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:22.175304+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9403KJ-9JR: rangeman_3410_evidence = {\"model\": \"GW-9403KJ-9JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"03\", \"K\", \"J\", \"9\", \"JR\"], \"color_token\": \"9\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9403KJ-9\"], \"variant_name\": \"Earthwatch; salpa; translucent yellow\", \"release_date\": \"2017-06\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9403KJ-9/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:22.175304+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9404KJ-3JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9404KJ-3JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "04",
+            "K",
+            "J",
+            "3",
+            "JR"
+          ],
+          "color_token": "3",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9404KJ-3"
+          ],
+          "variant_name": "Earthwatch; kakapo; striped gray/green",
+          "release_date": "2019-02",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9404KJ-3/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:23.135807+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9404KJ-3JR: rangeman_3410_evidence = {\"model\": \"GW-9404KJ-3JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"04\", \"K\", \"J\", \"3\", \"JR\"], \"color_token\": \"3\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9404KJ-3\"], \"variant_name\": \"Earthwatch; kakapo; striped gray/green\", \"release_date\": \"2019-02\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9404KJ-3/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:23.135807+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9405KJ-5JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9405KJ-5JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "05",
+            "K",
+            "J",
+            "5",
+            "JR"
+          ],
+          "color_token": "5",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9405KJ-5"
+          ],
+          "variant_name": "Earthwatch; okapi; brown",
+          "release_date": "2019-11",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8,
+            11
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8,
+                11
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8,
+                11
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8,
+                11
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8,
+                11
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9405KJ-5/",
+            "kind": "product",
+            "checked_at": "2026-11-18T00:09:22.524886+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9405KJ-5JR: rangeman_3410_evidence = {\"model\": \"GW-9405KJ-5JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"05\", \"K\", \"J\", \"5\", \"JR\"], \"color_token\": \"5\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9405KJ-5\"], \"variant_name\": \"Earthwatch; okapi; brown\", \"release_date\": \"2019-11\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8, 11], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8, 11], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8, 11], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8, 11], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8, 11], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9405KJ-5/\", \"kind\": \"product\", \"checked_at\": \"2026-11-18T00:09:22.524886+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9406KJ-2JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9406KJ-2JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "06",
+            "K",
+            "J",
+            "2",
+            "JR"
+          ],
+          "color_token": "2",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9406KJ-2"
+          ],
+          "variant_name": "Earthwatch; cassowary; blue/black/red",
+          "release_date": "2020-11",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            8
+          ],
+          "verification_status": "corroborated_specialist_report_pending_independent_source_review",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                8
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                8
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                8
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                8
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/sg/watches/gshock/support.GW-9406KJ-2/",
+            "kind": "support",
+            "checked_at": "2026-11-18T00:09:19.407349+00:00"
+          }
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9406KJ-2JR: rangeman_3410_evidence = {\"model\": \"GW-9406KJ-2JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"06\", \"K\", \"J\", \"2\", \"JR\"], \"color_token\": \"2\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9406KJ-2\"], \"variant_name\": \"Earthwatch; cassowary; blue/black/red\", \"release_date\": \"2020-11\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [8], \"verification_status\": \"corroborated_specialist_report_pending_independent_source_review\", \"field_evidence\": {\"release_date\": {\"source_ids\": [8], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [8], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [8], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [8], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/sg/watches/gshock/support.GW-9406KJ-2/\", \"kind\": \"support\", \"checked_at\": \"2026-11-18T00:09:19.407349+00:00\"}}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9407KJ-3JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9407KJ-3JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "07",
+            "K",
+            "J",
+            "3",
+            "JR"
+          ],
+          "color_token": "3",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9407KJ-3"
+          ],
+          "variant_name": "Earthwatch; swell shark; translucent green and black",
+          "release_date": "2021-11",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            19
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                19
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                19
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                19
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                19
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            19
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9407KJ-3JR: rangeman_3410_evidence = {\"model\": \"GW-9407KJ-3JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"07\", \"K\", \"J\", \"3\", \"JR\"], \"color_token\": \"3\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9407KJ-3\"], \"variant_name\": \"Earthwatch; swell shark; translucent green and black\", \"release_date\": \"2021-11\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [19], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [19], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [19], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [19], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [19], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9407KJ-3/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [19], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9408KJ-7JR",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9408KJ-7JR",
+          "family": "GW-9400 RANGEMAN",
+          "module_id": "3410",
+          "prefix_tokens": [
+            "G",
+            "W",
+            "94",
+            "08",
+            "K",
+            "J",
+            "7",
+            "JR"
+          ],
+          "color_token": "7",
+          "market_suffix": "JR",
+          "aliases": [
+            "GW-9408KJ-7"
+          ],
+          "variant_name": "Earthwatch; polar bear; off-white/blue",
+          "release_date": "2022-11",
+          "release_date_precision": "month",
+          "release_region": "Japan",
+          "band_type": "Carbon-fiber-insert resin band",
+          "lcd_polarity": null,
+          "source_ids": [
+            20
+          ],
+          "verification_status": "manufacturer_documented",
+          "field_evidence": {
+            "release_date": {
+              "source_ids": [
+                20
+              ],
+              "status": "Reported date with stated precision"
+            },
+            "band_type": {
+              "source_ids": [
+                20
+              ],
+              "status": "Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix"
+            },
+            "lcd_polarity": {
+              "source_ids": [
+                20
+              ],
+              "status": "Explicit supplied/official model description; STN is not inferred"
+            },
+            "module_id": {
+              "source_ids": [
+                20
+              ],
+              "status": "Documented GW-9400-platform association; not inferred from GW prefix"
+            }
+          },
+          "pdf_pages": [
+            6
+          ],
+          "decoder_evidence": "Family-scoped pattern interpretations, not an official Casio letter-by-letter key",
+          "official_destination": {
+            "url": "https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/",
+            "kind": "product",
+            "checked_at": "2026-12-02"
+          },
+          "independently_checked_physical_specifications": {
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 53.5,
+              "thickness": 18.2
+            },
+            "weight_g": 93,
+            "water_resistance_rating": "20 bar / 200 m nominal rating",
+            "case_material": "Resin case and bezel",
+            "glass": "Mineral glass"
+          },
+          "physical_source_ids": [
+            20
+          ],
+          "physical_confidence": "Exact model manufacturer page checked"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7, 8, 9",
+            "evidence": "GW-9408KJ-7JR: rangeman_3410_evidence = {\"model\": \"GW-9408KJ-7JR\", \"family\": \"GW-9400 RANGEMAN\", \"module_id\": \"3410\", \"prefix_tokens\": [\"G\", \"W\", \"94\", \"08\", \"K\", \"J\", \"7\", \"JR\"], \"color_token\": \"7\", \"market_suffix\": \"JR\", \"aliases\": [\"GW-9408KJ-7\"], \"variant_name\": \"Earthwatch; polar bear; off-white/blue\", \"release_date\": \"2022-11\", \"release_date_precision\": \"month\", \"release_region\": \"Japan\", \"band_type\": \"Carbon-fiber-insert resin band\", \"lcd_polarity\": null, \"source_ids\": [20], \"verification_status\": \"manufacturer_documented\", \"field_evidence\": {\"release_date\": {\"source_ids\": [20], \"status\": \"Reported date with stated precision\"}, \"band_type\": {\"source_ids\": [20], \"status\": \"Model-specific supplied construction claim; J is a paired-model interpretation, not a market suffix\"}, \"lcd_polarity\": {\"source_ids\": [20], \"status\": \"Explicit supplied/official model description; STN is not inferred\"}, \"module_id\": {\"source_ids\": [20], \"status\": \"Documented GW-9400-platform association; not inferred from GW prefix\"}}, \"pdf_pages\": [6], \"decoder_evidence\": \"Family-scoped pattern interpretations, not an official Casio letter-by-letter key\", \"official_destination\": {\"url\": \"https://www.casio.com/jp/watches/gshock/product.GW-9408KJ-7/\", \"kind\": \"product\", \"checked_at\": \"2026-12-02\"}, \"independently_checked_physical_specifications\": {\"dimensions_mm\": {\"length\": 55.2, \"width\": 53.5, \"thickness\": 18.2}, \"weight_g\": 93, \"water_resistance_rating\": \"20 bar / 200 m nominal rating\", \"case_material\": \"Resin case and bezel\", \"glass\": \"Mineral glass\"}, \"physical_source_ids\": [20], \"physical_confidence\": \"Exact model manufacturer page checked\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "module",
+    "id": "3410",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "module_id": "3410",
+          "technical_specifications": {
+            "accuracy_seconds_per_month": 15,
+            "accuracy_condition": "At normal temperature without radio-signal calibration",
+            "power_supply": {
+              "energy_source": "Tough Solar",
+              "battery": "Rechargeable storage cell",
+              "count": 1
+            },
+            "battery_cell": {
+              "type": "CTL1616",
+              "confidence": "Casio service-manual reproduction checked; not stated in the consumer operation guide",
+              "source_ids": [
+                21
+              ]
+            },
+            "battery_runtime": {
+              "typical_months_after_full_charge": 8,
+              "dark_storage_power_saving_months": 23,
+              "scope": "Approximate under stated manual operating conditions, not a service-life guarantee"
+            },
+            "world_time_cities": 48,
+            "world_time_zones": 31,
+            "calendar": {
+              "type": "Full automatic",
+              "end_year": 2099,
+              "time_format": "12/24-hour",
+              "date_day": true
+            },
+            "alarm_count": 5,
+            "snooze_alarm": true,
+            "stopwatch": {
+              "resolution_seconds": 0.01,
+              "max_display": "999:59:59.99",
+              "modes": [
+                "Elapsed",
+                "Split",
+                "Two finishes"
+              ],
+              "one_touch_start": true,
+              "source_conflict": "Anniversary press release says 1/10 second; the QW-3410 operation guide is authoritative at 1/100 second"
+            },
+            "timer": {
+              "max_hours": 24,
+              "resolution_seconds": 1,
+              "setting_steps_minutes": 1
+            },
+            "illumination": {
+              "type": "White LED Super Illuminator",
+              "full_auto": true,
+              "duration_seconds": [
+                1.5,
+                3
+              ],
+              "afterglow": true
+            },
+            "radio_reception": {
+              "system": "Multi Band 6",
+              "automatic": true,
+              "manual": true,
+              "attempts_per_day": 6,
+              "BPC_attempts_per_day": 5,
+              "signals_khz": {
+                "DCF77": 77.5,
+                "MSF": 60,
+                "WWVB": 60,
+                "JJY": [
+                  40,
+                  60
+                ],
+                "BPC": 68.5
+              }
+            },
+            "digital_compass": {
+              "range_degrees": [
+                0,
+                359
+              ],
+              "step_degrees": 1,
+              "directions": 16,
+              "continuous_seconds": 60,
+              "bearing_memory": true,
+              "two_point_calibration": true,
+              "magnetic_declination_correction": true
+            },
+            "thermometer": {
+              "range_celsius": [
+                -10,
+                60
+              ],
+              "step_celsius": 0.1,
+              "step_fahrenheit": 0.2,
+              "calibration": true
+            },
+            "supplied_module_specifications": {
+              "sensor_system": "Triple Sensor Version 3; first G-SHOCK Triple Sensor per Casio launch release",
+              "altimeter": {
+                "measurement_range_m": [
+                  -700,
+                  10000
+                ],
+                "display_range_m": [
+                  -10000,
+                  10000
+                ],
+                "step_m": 1,
+                "step_ft": 5,
+                "relative_difference_range_m": [
+                  -3000,
+                  3000
+                ],
+                "measurement_interval": "Every second for first 3 minutes, then 5 seconds or 2 minutes",
+                "statistics": [
+                  "Automatic high/low",
+                  "Cumulative ascent/descent",
+                  "Reference altitude",
+                  "Differential graph"
+                ]
+              },
+              "barometer": {
+                "range_hpa": [
+                  260,
+                  1100
+                ],
+                "step_hpa": 1,
+                "step_inhg": 0.05,
+                "history_hours": 42,
+                "features": [
+                  "Pressure differential",
+                  "Significant-change indicator/alarm"
+                ]
+              },
+              "shared_manual_memory": {
+                "capacity_total": 40,
+                "record_types": [
+                  "Date/time",
+                  "Bearing",
+                  "Altitude",
+                  "Pressure",
+                  "Temperature"
+                ],
+                "scope": "40 total manually saved records shared across types; not 40 per sensor"
+              },
+              "sensor_precision": {
+                "bearing_degrees": 10,
+                "temperature_celsius": 2,
+                "pressure_hpa": 3,
+                "altimeter_m": 75,
+                "condition": "Under the manual stated temperature and test conditions"
+              },
+              "sunrise_sunset": "Selectable date",
+              "hourly_chime": true,
+              "button_tone_toggle": true,
+              "charge_indicator": true,
+              "power_saving": true,
+              "one_touch_timestamp": true
+            }
+          },
+          "source_ids": [
+            1,
+            2,
+            3,
+            21
+          ],
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/34/3410/qw3410_EN.pdf",
+          "reference_date": "2026-12-02",
+          "physical_specification_policy": "Case, strap, LCD polarity, mass, dimensions and water resistance remain exact-watch fields."
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 1, 2, 8, 9",
+            "evidence": "3410: rangeman_3410_evidence = {\"module_id\": \"3410\", \"technical_specifications\": {\"accuracy_seconds_per_month\": 15, \"accuracy_condition\": \"At normal temperature without radio-signal calibration\", \"power_supply\": {\"energy_source\": \"Tough Solar\", \"battery\": \"Rechargeable storage cell\", \"count\": 1}, \"battery_cell\": {\"type\": \"CTL1616\", \"confidence\": \"Casio service-manual reproduction checked; not stated in the consumer operation guide\", \"source_ids\": [21]}, \"battery_runtime\": {\"typical_months_after_full_charge\": 8, \"dark_storage_power_saving_months\": 23, \"scope\": \"Approximate under stated manual operating conditions, not a service-life guarantee\"}, \"world_time_cities\": 48, \"world_time_zones\": 31, \"calendar\": {\"type\": \"Full automatic\", \"end_year\": 2099, \"time_format\": \"12/24-hour\", \"date_day\": true}, \"alarm_count\": 5, \"snooze_alarm\": true, \"stopwatch\": {\"resolution_seconds\": 0.01, \"max_display\": \"999:59:59.99\", \"modes\": [\"Elapsed\", \"Split\", \"Two finishes\"], \"one_touch_start\": true, \"source_conflict\": \"Anniversary press release says 1/10 second; the QW-3410 operation guide is authoritative at 1/100 second\"}, \"timer\": {\"max_hours\": 24, \"resolution_seconds\": 1, \"setting_steps_minutes\": 1}, \"illumination\": {\"type\": \"White LED Super Illuminator\", \"full_auto\": true, \"duration_seconds\": [1.5, 3], \"afterglow\": true}, \"radio_reception\": {\"system\": \"Multi Band 6\", \"automatic\": true, \"manual\": true, \"attempts_per_day\": 6, \"BPC_attempts_per_day\": 5, \"signals_khz\": {\"DCF77\": 77.5, \"MSF\": 60, \"WWVB\": 60, \"JJY\": [40, 60], \"BPC\": 68.5}}, \"digital_compass\": {\"range_degrees\": [0, 359], \"step_degrees\": 1, \"directions\": 16, \"continuous_seconds\": 60, \"bearing_memory\": true, \"two_point_calibration\": true, \"magnetic_declination_correction\": true}, \"thermometer\": {\"range_celsius\": [-10, 60], \"step_celsius\": 0.1, \"step_fahrenheit\": 0.2, \"calibration\": true}, \"supplied_module_specifications\": {\"sensor_system\": \"Triple Sensor Version 3; first G-SHOCK Triple Sensor per Casio launch release\", \"altimeter\": {\"measurement_range_m\": [-700, 10000], \"display_range_m\": [-10000, 10000], \"step_m\": 1, \"step_ft\": 5, \"relative_difference_range_m\": [-3000, 3000], \"measurement_interval\": \"Every second for first 3 minutes, then 5 seconds or 2 minutes\", \"statistics\": [\"Automatic high/low\", \"Cumulative ascent/descent\", \"Reference altitude\", \"Differential graph\"]}, \"barometer\": {\"range_hpa\": [260, 1100], \"step_hpa\": 1, \"step_inhg\": 0.05, \"history_hours\": 42, \"features\": [\"Pressure differential\", \"Significant-change indicator/alarm\"]}, \"shared_manual_memory\": {\"capacity_total\": 40, \"record_types\": [\"Date/time\", \"Bearing\", \"Altitude\", \"Pressure\", \"Temperature\"], \"scope\": \"40 total manually saved records shared across types; not 40 per sensor\"}, \"sensor_precision\": {\"bearing_degrees\": 10, \"temperature_celsius\": 2, \"pressure_hpa\": 3, \"altimeter_m\": 75, \"condition\": \"Under the manual stated temperature and test conditions\"}, \"sunrise_sunset\": \"Selectable date\", \"hourly_chime\": true, \"button_tone_toggle\": true, \"charge_indicator\": true, \"power_saving\": true, \"one_touch_timestamp\": true}}, \"source_ids\": [1, 2, 3, 21], \"manual_url\": \"https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/34/3410/qw3410_EN.pdf\", \"reference_date\": \"2026-12-02\", \"physical_specification_policy\": \"Case, strap, LCD polarity, mass, dimensions and water resistance remain exact-watch fields.\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400-1ER",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-1ER",
+          "related_canonical_model": "GW-9400-1",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400-1ER: rangeman_3410_evidence = {\"model\": \"GW-9400-1ER\", \"related_canonical_model\": \"GW-9400-1\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400-3ER",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-3ER",
+          "related_canonical_model": "GW-9400-3",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400-3ER: rangeman_3410_evidence = {\"model\": \"GW-9400-3ER\", \"related_canonical_model\": \"GW-9400-3\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-1",
+          "related_canonical_model": "GW-9400J-1JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400J-1: rangeman_3410_evidence = {\"model\": \"GW-9400J-1\", \"related_canonical_model\": \"GW-9400J-1JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-3",
+          "related_canonical_model": "GW-9400J-3JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400J-3: rangeman_3410_evidence = {\"model\": \"GW-9400J-3\", \"related_canonical_model\": \"GW-9400J-3JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BJ-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BJ-1",
+          "related_canonical_model": "GW-9400BJ-1JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400BJ-1: rangeman_3410_evidence = {\"model\": \"GW-9400BJ-1\", \"related_canonical_model\": \"GW-9400BJ-1JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9430EJ-9",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9430EJ-9",
+          "related_canonical_model": "GW-9430EJ-9JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9430EJ-9: rangeman_3410_evidence = {\"model\": \"GW-9430EJ-9\", \"related_canonical_model\": \"GW-9430EJ-9JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400NVJ-2",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400NVJ-2",
+          "related_canonical_model": "GW-9400NVJ-2JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400NVJ-2: rangeman_3410_evidence = {\"model\": \"GW-9400NVJ-2\", \"related_canonical_model\": \"GW-9400NVJ-2JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400RDJ-4",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400RDJ-4",
+          "related_canonical_model": "GW-9400RDJ-4JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400RDJ-4: rangeman_3410_evidence = {\"model\": \"GW-9400RDJ-4\", \"related_canonical_model\": \"GW-9400RDJ-4JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400CMJ-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400CMJ-3",
+          "related_canonical_model": "GW-9400CMJ-3JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 4, 7",
+            "evidence": "GW-9400CMJ-3: rangeman_3410_evidence = {\"model\": \"GW-9400CMJ-3\", \"related_canonical_model\": \"GW-9400CMJ-3JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400FBJ-4",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400FBJ-4",
+          "related_canonical_model": "GW-9400FBJ-4JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400FBJ-4: rangeman_3410_evidence = {\"model\": \"GW-9400FBJ-4\", \"related_canonical_model\": \"GW-9400FBJ-4JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400SRJ-4",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400SRJ-4",
+          "related_canonical_model": "GW-9400SRJ-4JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400SRJ-4: rangeman_3410_evidence = {\"model\": \"GW-9400SRJ-4\", \"related_canonical_model\": \"GW-9400SRJ-4JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BTJ-8",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BTJ-8",
+          "related_canonical_model": "GW-9400BTJ-8JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400BTJ-8: rangeman_3410_evidence = {\"model\": \"GW-9400BTJ-8\", \"related_canonical_model\": \"GW-9400BTJ-8JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400DCJ-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400DCJ-1",
+          "related_canonical_model": "GW-9400DCJ-1JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400DCJ-1: rangeman_3410_evidence = {\"model\": \"GW-9400DCJ-1\", \"related_canonical_model\": \"GW-9400DCJ-1JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400J-1B",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400J-1B",
+          "related_canonical_model": "GW-9400J-1BJF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400J-1B: rangeman_3410_evidence = {\"model\": \"GW-9400J-1B\", \"related_canonical_model\": \"GW-9400J-1BJF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400-1BER",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400-1BER",
+          "related_canonical_model": "GW-9400-1B",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400-1BER: rangeman_3410_evidence = {\"model\": \"GW-9400-1BER\", \"related_canonical_model\": \"GW-9400-1B\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400NFST-1A",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400NFST-1A",
+          "related_canonical_model": "GW-9400NFST-1AJR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400NFST-1A: rangeman_3410_evidence = {\"model\": \"GW-9400NFST-1A\", \"related_canonical_model\": \"GW-9400NFST-1AJR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400BSPP-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400BSPP-1",
+          "related_canonical_model": "GW-9400BSPP-1ER",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400BSPP-1: rangeman_3410_evidence = {\"model\": \"GW-9400BSPP-1\", \"related_canonical_model\": \"GW-9400BSPP-1ER\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400YJ-1",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400YJ-1",
+          "related_canonical_model": "GW-9400YJ-1JF",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 5, 7",
+            "evidence": "GW-9400YJ-1: rangeman_3410_evidence = {\"model\": \"GW-9400YJ-1\", \"related_canonical_model\": \"GW-9400YJ-1JF\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9400KJ-8",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9400KJ-8",
+          "related_canonical_model": "GW-9400KJ-8JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9400KJ-8: rangeman_3410_evidence = {\"model\": \"GW-9400KJ-8\", \"related_canonical_model\": \"GW-9400KJ-8JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9401KJ-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9401KJ-3",
+          "related_canonical_model": "GW-9401KJ-3JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9401KJ-3: rangeman_3410_evidence = {\"model\": \"GW-9401KJ-3\", \"related_canonical_model\": \"GW-9401KJ-3JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9402KJ-2",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9402KJ-2",
+          "related_canonical_model": "GW-9402KJ-2JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9402KJ-2: rangeman_3410_evidence = {\"model\": \"GW-9402KJ-2\", \"related_canonical_model\": \"GW-9402KJ-2JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9403KJ-9",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9403KJ-9",
+          "related_canonical_model": "GW-9403KJ-9JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9403KJ-9: rangeman_3410_evidence = {\"model\": \"GW-9403KJ-9\", \"related_canonical_model\": \"GW-9403KJ-9JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9404KJ-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9404KJ-3",
+          "related_canonical_model": "GW-9404KJ-3JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9404KJ-3: rangeman_3410_evidence = {\"model\": \"GW-9404KJ-3\", \"related_canonical_model\": \"GW-9404KJ-3JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9405KJ-5",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9405KJ-5",
+          "related_canonical_model": "GW-9405KJ-5JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9405KJ-5: rangeman_3410_evidence = {\"model\": \"GW-9405KJ-5\", \"related_canonical_model\": \"GW-9405KJ-5JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9406KJ-2",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9406KJ-2",
+          "related_canonical_model": "GW-9406KJ-2JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9406KJ-2: rangeman_3410_evidence = {\"model\": \"GW-9406KJ-2\", \"related_canonical_model\": \"GW-9406KJ-2JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9407KJ-3",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9407KJ-3",
+          "related_canonical_model": "GW-9407KJ-3JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9407KJ-3: rangeman_3410_evidence = {\"model\": \"GW-9407KJ-3\", \"related_canonical_model\": \"GW-9407KJ-3JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-9408KJ-7",
+    "specs": {
+      "rangeman_3410_evidence": {
+        "value": {
+          "model": "GW-9408KJ-7",
+          "related_canonical_model": "GW-9408KJ-7JR",
+          "scope": "Documented market/short reference; physical data are linked to the canonical configuration, not copied"
+        },
+        "uncertainty": "Scoped supplied Rangeman research. Official facts, paired-model interpretations and reported private issues retain separate confidence; no platform exterior inheritance.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-rangeman3410-2026-12-02.json",
+            "source_sha256": "659ca9ff4e7f7746e18b49c5835b77fa421a60feaefbd2b653a7aa4006a24408",
+            "accessed": "2026-12-02",
+            "locator": "1-Module_3410_Rangeman_Codex.pdf / PDF pages 6, 7",
+            "evidence": "GW-9408KJ-7: rangeman_3410_evidence = {\"model\": \"GW-9408KJ-7\", \"related_canonical_model\": \"GW-9408KJ-7JR\", \"scope\": \"Documented market/short reference; physical data are linked to the canonical configuration, not copied\"}"
+          }
+        ]
+      }
+    }
+  }
+]

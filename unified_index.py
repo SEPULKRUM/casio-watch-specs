@@ -69,6 +69,11 @@ def build(root=Path('.')):
     worldwide_path=root/'research/supplied-worldwide-2020-2026-2026-11-17.json'
     if worldwide_path.exists():
         category_resolutions.update(load(worldwide_path).get('category_resolutions',{}))
+    rangeman_path=root/'research/supplied-rangeman3410-2026-12-02.json'
+    if rangeman_path.exists():
+        note=load(rangeman_path)
+        for row in note['variants']:
+            for identifier in [row['model'],*row['aliases']]:category_resolutions[identifier]='watch'
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path

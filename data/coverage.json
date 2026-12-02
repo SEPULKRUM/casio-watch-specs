@@ -1,8 +1,8 @@
 {
-  "models": 2708,
+  "models": 2733,
   "modules": 287,
   "facts_by_status": {
-    "pending_review": 12183,
+    "pending_review": 12416,
     "verified": 33
   },
   "models_by_series": {
@@ -19,7 +19,7 @@
     "Casio Vintage": 3,
     "Clocks": 5,
     "Edifice": 20,
-    "G-SHOCK": 531,
+    "G-SHOCK": 553,
     "LINEAGE": 11,
     "Lineage": 22,
     "OVERLAND": 2,
@@ -28,7 +28,7 @@
     "Pro Trek": 87,
     "Sea-Pathfinder": 4,
     "Sheen": 15,
-    "Unclassified": 1109,
+    "Unclassified": 1112,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -10112,7 +10112,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-9400-3": [
+    "GW-9400-1BER": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10120,7 +10120,30 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400-1ER": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400-3": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400-3-UPF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400-3ER": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10136,11 +10159,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400BJ-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400BSPP-1": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400BSPP-1ER": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10152,11 +10189,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400BTJ-8JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400CMJ-3": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400CMJ-3JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10168,11 +10219,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400DCJ-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400FBJ-4": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400FBJ-4JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10200,11 +10265,10 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-9400J-1JF": [
+    "GW-9400J-1BJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
-      "band_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10216,11 +10280,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400J-3JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400KJ-8": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400KJ-8JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10232,11 +10310,18 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-9400NV-2": [
+    "GW-9400NFST-1AJR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9400NV-2": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10248,11 +10333,17 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400NVJ-2JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400RD-4": [
       "dimensions_mm",
       "weight_g",
       "case_material",
-      "band_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10264,6 +10355,13 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9400RDJ-4JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9400SRJ-4": [
       "dimensions_mm",
       "weight_g",
@@ -10272,15 +10370,14 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-9400YJ-1": [
+    "GW-9400SRJ-4JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
-      "band_material",
       "glass",
       "water_resistance_rating"
     ],
-    "GW-9400YJ-1JF": [
+    "GW-9400YJ-1": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10296,11 +10393,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9401KJ-3JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9402KJ-2": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9402KJ-2JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10312,11 +10423,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9403KJ-9JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9404KJ-3": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9404KJ-3JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10328,11 +10453,25 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GW-9405KJ-5JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GW-9406KJ-2": [
       "dimensions_mm",
       "weight_g",
       "case_material",
       "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-9406KJ-2JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
       "glass",
       "water_resistance_rating"
     ],
@@ -10359,6 +10498,10 @@
       "band_material",
       "glass",
       "water_resistance_rating"
+    ],
+    "GW-9430EJ-9JR": [
+      "case_material",
+      "glass"
     ],
     "GW-9500-1A4JF": [
       "dimensions_mm",
@@ -20190,8 +20333,9 @@
     "GW-9300GY-1",
     "GW-9300SR-4",
     "GW-9330B-1",
-    "GW-9400J-1JF",
-    "GW-9400YJ-1JF",
+    "GW-9400-1BER",
+    "GW-9400-1ER",
+    "GW-9400-3ER",
     "GW-9500-1A4JF",
     "GW-9500-1JF",
     "GW-9500-3JF",
@@ -20958,7 +21102,7 @@
     "WVA-M650D-2AJF",
     "WVQ-M410DE-1A2JF"
   ],
-  "models_with_single_module_reference": 894,
+  "models_with_single_module_reference": 918,
   "user_provided_module_references": {
     "29CS-49B-1": "29",
     "56CS-528-2": "56",
@@ -21252,8 +21396,6 @@
     "GW-9300K-3": "3260",
     "GW-9301K-6": "3260",
     "GW-9330A-4": "3260",
-    "GW-9400-1B": "3410",
-    "GW-9400-3": "3410",
     "GW-9400-3-UPF": "3410",
     "GW-9400BJ-1": "3410",
     "GW-9400BSPP-1": "3410",
@@ -21261,18 +21403,14 @@
     "GW-9400CMJ-3": "3410",
     "GW-9400DCJ-1": "3410",
     "GW-9400FBJ-4": "3410",
-    "GW-9400FSD-4": "3410",
     "GW-9400J-1": "3410",
     "GW-9400J-1B": "3410",
     "GW-9400J-3": "3410",
     "GW-9400KJ-8": "3410",
     "GW-9400NFST-1A": "3410",
-    "GW-9400NV-2": "3410",
     "GW-9400NVJ-2": "3410",
-    "GW-9400RD-4": "3410",
     "GW-9400RDJ-4": "3410",
     "GW-9400SRJ-4": "3410",
-    "GW-9400Y-1": "3410",
     "GW-9400YJ-1": "3410",
     "GW-9401KJ-3": "3410",
     "GW-9402KJ-2": "3410",
@@ -22848,8 +22986,9 @@
     "GW-9300GY-1",
     "GW-9300SR-4",
     "GW-9330B-1",
-    "GW-9400J-1JF",
-    "GW-9400YJ-1JF",
+    "GW-9400-1BER",
+    "GW-9400-1ER",
+    "GW-9400-3ER",
     "GW-9500-1A4JF",
     "GW-9500-1JF",
     "GW-9500-3JF",
@@ -23608,15 +23747,15 @@
     "accuracy_condition": 104,
     "accuracy_seconds_per_month": 153,
     "alarm_count": 115,
-    "battery_cell": 34,
-    "battery_runtime": 36,
+    "battery_cell": 35,
+    "battery_runtime": 37,
     "calendar": 149,
     "catalog_1983_evidence": 29,
     "catalog_2011_associations": 48,
     "catalog_features": 15,
     "catalog_reference": 91,
     "depth_meter": 1,
-    "digital_compass": 1,
+    "digital_compass": 2,
     "display_polarity": 2,
     "dive_log": 1,
     "illumination": 62,
@@ -23626,12 +23765,13 @@
     "module_comparison_evidence": 2,
     "power_supply": 107,
     "radio_reception": 32,
+    "rangeman_3410_evidence": 1,
     "research_pdf_evidence": 3,
     "series_pdf_evidence": 15,
     "snooze_alarm": 42,
     "stopwatch": 85,
-    "supplied_module_specifications": 12,
-    "thermometer": 2,
+    "supplied_module_specifications": 13,
+    "thermometer": 3,
     "tide_moon": 1,
     "timer": 59,
     "world_time_cities": 75,
@@ -23651,10 +23791,11 @@
     "10": 19,
     "11": 11,
     "12": 12,
-    "13": 3,
+    "13": 2,
     "14": 2,
     "15": 3,
     "16": 1,
+    "19": 1,
     "20": 1
   },
   "modules_with_sparse_profiles": [
