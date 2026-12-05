@@ -18203,52 +18203,52 @@
       "accepted": true
     },
     "GWB5600CD1A3": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+      "status": 200,
+      "title": "GW-B5600CD-1A3JR | CASIO",
+      "sha256": "fdccc95cc50925d6e2e377ce5be61456113df9124ba7415563bda8699a42667a",
       "kind": "product",
       "page_model": "GW-B5600CD-1A3",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:53.832376+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
-      "sha256": "52f6c4222ee07b3175ee994a9f5966eb18211a24cd08fa35e450649b834e5089",
-      "title": "GW-B5600CD-1A3 | CASIO",
+      "checked_at": "2026-12-05",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     },
     "GWB5600CD9": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+      "status": 200,
+      "title": "GW-B5600CD-9JR | CASIO",
+      "sha256": "b807a8ca614a7f47a09c380bb96f38e4a8f892137a10ea03d1fe84e14f2af5ad",
       "kind": "product",
       "page_model": "GW-B5600CD-9",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:53.921658+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
-      "sha256": "4a5339763e93e34a2521b58917965ced3e1d4c0783c2f51e1dbb43b0bcf8eee5",
-      "title": "GW-B5600CD-9 | CASIO",
+      "checked_at": "2026-12-05",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     },
     "GWB5600CD1A2": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+      "status": 200,
+      "title": "GW-B5600CD-1A2JR | CASIO",
+      "sha256": "c03f0c45e3ebc03ab041a137d7311834dfc2c168b80a791a3323da89cd81d6a6",
       "kind": "product",
       "page_model": "GW-B5600CD-1A2",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:54.073491+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
-      "sha256": "4ac74a46df4c7b038d505ff37b46a063a3590c79aff02121c0d0f9add5d4bde9",
-      "title": "GW-B5600CD-1A2 | CASIO",
+      "checked_at": "2026-12-05",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     },
     "GWGB10001A4": {
       "url": "https://www.casio.com/intl/watches/gshock/product.GWG-B1000-1A4/",
@@ -19707,36 +19707,36 @@
       "accepted": true
     },
     "GAB2100CD1A7": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+      "status": 200,
+      "title": "GA-B2100CD-1A7JR | CASIO",
+      "sha256": "ac1d4b6cd1a76057f30ffb79af39cef684510fb004d17290137106c6e7a51b45",
       "kind": "product",
       "page_model": "GA-B2100CD-1A7",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:05:04.921300+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
-      "sha256": "089f5ba01bacc28782af4447cbe872405692489a1b62f5f1d662fafcfecd1d43",
-      "title": "GA-B2100CD-1A7 | CASIO",
+      "checked_at": "2026-12-05",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     },
     "GAB2100CD1A4": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+      "status": 200,
+      "title": "GA-B2100CD-1A4JR | CASIO",
+      "sha256": "ca0cad0e87541438919df2e709c443a3b7b0388ca4455425721c7eac56b3e0f1",
       "kind": "product",
       "page_model": "GA-B2100CD-1A4",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:05:05.319555+00:00",
-      "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
-      "sha256": "2ceba37aeedecfa4626eb10cb4585ee136b823d5fd982b9cd156482dc8802667",
-      "title": "GA-B2100CD-1A4 | CASIO",
+      "checked_at": "2026-12-05",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     },
     "GMS21107A6": {
       "url": "https://www.casio.com/intl/watches/gshock/product.GM-S2110-7A6/",
@@ -82533,6 +82533,166 @@
       "has_specifications": true,
       "accepted": true,
       "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+    },
+    "GAB2100DF1A": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+      "status": 200,
+      "title": "GA-B2100DF-1AJR | CASIO",
+      "sha256": "c47a9788b5f05c7b531af2cc6b1c9046a0fb16e6ff1f260f0378bfd7df1fa8b6",
+      "kind": "product",
+      "page_model": "GA-B2100DF-1A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "GAB2100DF4A": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+      "status": 200,
+      "title": "GA-B2100DF-4AJR | CASIO",
+      "sha256": "db9c61bb82d94ed80dc5a0837463f2c7fdda3dfcc080ea7b6573e5e91fb7bb78",
+      "kind": "product",
+      "page_model": "GA-B2100DF-4A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "GWB5600CDF4": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+      "status": 200,
+      "title": "GW-B5600CDF-4JR | CASIO",
+      "sha256": "e17059b5466127286d90d962cd1e75c88cb7cce3353c2c7a59fcb08e50573b3d",
+      "kind": "product",
+      "page_model": "GW-B5600CDF-4",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "GAB2100CDF2A": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+      "status": 200,
+      "title": "GA-B2100CDF-2AJR | CASIO",
+      "sha256": "6f70313550d41ffa6c7695edc99dc591e661cc608bdbfcdf575bb9bc5e2c1447",
+      "kind": "product",
+      "page_model": "GA-B2100CDF-2A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "AW500D2ET": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+      "status": 200,
+      "title": "AW-500D-2ETサポートページ | CASIO",
+      "sha256": "64c75d4d82f76da87f0b331b58a74fbeba3de9649f55ba8970c41c608b558e41",
+      "kind": "support",
+      "page_model": "AW-500D-2ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "AW500D3ET": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+      "status": 200,
+      "title": "AW-500D-3ETサポートページ | CASIO",
+      "sha256": "d69ac900fb00fd61820aa7794574315e5d7fb7b79ff17938781ae4b5d6e66b67",
+      "kind": "support",
+      "page_model": "AW-500D-3ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "AW500D4ET": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+      "status": 200,
+      "title": "AW-500D-4ETサポートページ | CASIO",
+      "sha256": "582748b35edb2397c322853b1798ea2b7b7c18c35f9cdf20702477e558a55270",
+      "kind": "support",
+      "page_model": "AW-500D-4ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "AW500D9E1T": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+      "status": 200,
+      "title": "AW-500D-9E1Tサポートページ | CASIO",
+      "sha256": "01937a87f3d8f2615fbdb08e053ac0661143ba7fca7c2609dd0541067e1728ad",
+      "kind": "support",
+      "page_model": "AW-500D-9E1T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "AW500D9E2T": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+      "status": 200,
+      "title": "AW-500D-9E2Tサポートページ | CASIO",
+      "sha256": "9efbd8d07467e1a6553921c1076a24b06807b47b5b3f6a4c772a0494f73ee7f6",
+      "kind": "support",
+      "page_model": "AW-500D-9E2T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "DW9350DJ2T": {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+      "status": 200,
+      "title": "DW-9350DJ-2Tサポートページ | CASIO",
+      "sha256": "32fdc6863988573a58dc1cbdc1697500f4b4745d186bebb8d9cf9b2e468d1a17",
+      "kind": "support",
+      "page_model": "DW-9350DJ-2T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     }
   },
   "checks": [
@@ -176747,6 +176907,390 @@
       "source_references": [
         "research/supplied-rangeman3410-2026-12-02.json"
       ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+      "status": 200,
+      "title": "GW-B5600CD-1A2 | CASIO",
+      "sha256": "f945d1c5d00960d0493a91d8256eadf475ed99aa230812096c8bb82fcfbe48bf",
+      "kind": "product",
+      "page_model": "GW-B5600CD-1A2",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+      "status": 200,
+      "title": "GW-B5600CD-1A2JR | CASIO",
+      "sha256": "c03f0c45e3ebc03ab041a137d7311834dfc2c168b80a791a3323da89cd81d6a6",
+      "kind": "product",
+      "page_model": "GW-B5600CD-1A2",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+      "status": 200,
+      "title": "GW-B5600CD-1A3 | CASIO",
+      "sha256": "2f0a539eb5bcd727834178ae57f3eef9f3035f5ac2f846126dc6c962e08d50c2",
+      "kind": "product",
+      "page_model": "GW-B5600CD-1A3",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+      "status": 200,
+      "title": "GW-B5600CD-1A3JR | CASIO",
+      "sha256": "fdccc95cc50925d6e2e377ce5be61456113df9124ba7415563bda8699a42667a",
+      "kind": "product",
+      "page_model": "GW-B5600CD-1A3",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+      "status": 200,
+      "title": "GW-B5600CD-9 | CASIO",
+      "sha256": "f742098e05211c22f06bcdf5858d068e843d56f0ea6b040bcf1835f954d4c0bb",
+      "kind": "product",
+      "page_model": "GW-B5600CD-9",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+      "status": 200,
+      "title": "GW-B5600CD-9JR | CASIO",
+      "sha256": "b807a8ca614a7f47a09c380bb96f38e4a8f892137a10ea03d1fe84e14f2af5ad",
+      "kind": "product",
+      "page_model": "GW-B5600CD-9",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+      "status": 200,
+      "title": "GA-B2100CD-1A4 | CASIO",
+      "sha256": "e657c1f930364c243b1863ba7e45f6087f69eda5c6c62ce1f6f4a4e5650d6da6",
+      "kind": "product",
+      "page_model": "GA-B2100CD-1A4",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+      "status": 200,
+      "title": "GA-B2100CD-1A4JR | CASIO",
+      "sha256": "ca0cad0e87541438919df2e709c443a3b7b0388ca4455425721c7eac56b3e0f1",
+      "kind": "product",
+      "page_model": "GA-B2100CD-1A4",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+      "status": 200,
+      "title": "GA-B2100CD-1A7 | CASIO",
+      "sha256": "b67b84f99698ab49333624d543199a63fda245e42ab29fc05463ba7fb25b2565",
+      "kind": "product",
+      "page_model": "GA-B2100CD-1A7",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+      "status": 200,
+      "title": "GA-B2100CD-1A7JR | CASIO",
+      "sha256": "ac1d4b6cd1a76057f30ffb79af39cef684510fb004d17290137106c6e7a51b45",
+      "kind": "product",
+      "page_model": "GA-B2100CD-1A7",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+      "status": 200,
+      "title": "GA-B2100DF-1A | CASIO",
+      "sha256": "9d4a9ab119c1d8c010514f837125f97b1de548d1fdad52af4cbd1a3dfa2eff77",
+      "kind": "product",
+      "page_model": "GA-B2100DF-1A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+      "status": 200,
+      "title": "GA-B2100DF-1AJR | CASIO",
+      "sha256": "c47a9788b5f05c7b531af2cc6b1c9046a0fb16e6ff1f260f0378bfd7df1fa8b6",
+      "kind": "product",
+      "page_model": "GA-B2100DF-1A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+      "status": 200,
+      "title": "GA-B2100DF-4A | CASIO",
+      "sha256": "0258273ffa8f310d0066f894349c8e651066acae73bca9096a96fa7d2bab927a",
+      "kind": "product",
+      "page_model": "GA-B2100DF-4A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+      "status": 200,
+      "title": "GA-B2100DF-4AJR | CASIO",
+      "sha256": "db9c61bb82d94ed80dc5a0837463f2c7fdda3dfcc080ea7b6573e5e91fb7bb78",
+      "kind": "product",
+      "page_model": "GA-B2100DF-4A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "status": 200,
+      "title": "GW-B5600CDF-4 | CASIO",
+      "sha256": "830a4e1742ad3b63ce19c43bb9b4960aa1c29b8bd2a3e3878037bb0f9acdee26",
+      "kind": "product",
+      "page_model": "GW-B5600CDF-4",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+      "status": 200,
+      "title": "GW-B5600CDF-4JR | CASIO",
+      "sha256": "e17059b5466127286d90d962cd1e75c88cb7cce3353c2c7a59fcb08e50573b3d",
+      "kind": "product",
+      "page_model": "GW-B5600CDF-4",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "status": 200,
+      "title": "GA-B2100CDF-2A | CASIO",
+      "sha256": "081c12e0e1434630015abb1ffbdf5145e80c951b005a0d35610152217ab15491",
+      "kind": "product",
+      "page_model": "GA-B2100CDF-2A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+      "status": 200,
+      "title": "GA-B2100CDF-2AJR | CASIO",
+      "sha256": "6f70313550d41ffa6c7695edc99dc591e661cc608bdbfcdf575bb9bc5e2c1447",
+      "kind": "product",
+      "page_model": "GA-B2100CDF-2A",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+      "status": 200,
+      "title": "AW-500D-2ETサポートページ | CASIO",
+      "sha256": "64c75d4d82f76da87f0b331b58a74fbeba3de9649f55ba8970c41c608b558e41",
+      "kind": "support",
+      "page_model": "AW-500D-2ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+      "status": 200,
+      "title": "AW-500D-3ETサポートページ | CASIO",
+      "sha256": "d69ac900fb00fd61820aa7794574315e5d7fb7b79ff17938781ae4b5d6e66b67",
+      "kind": "support",
+      "page_model": "AW-500D-3ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+      "status": 200,
+      "title": "AW-500D-4ETサポートページ | CASIO",
+      "sha256": "582748b35edb2397c322853b1798ea2b7b7c18c35f9cdf20702477e558a55270",
+      "kind": "support",
+      "page_model": "AW-500D-4ET",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+      "status": 200,
+      "title": "AW-500D-9E1Tサポートページ | CASIO",
+      "sha256": "01937a87f3d8f2615fbdb08e053ac0661143ba7fca7c2609dd0541067e1728ad",
+      "kind": "support",
+      "page_model": "AW-500D-9E1T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+      "status": 200,
+      "title": "AW-500D-9E2Tサポートページ | CASIO",
+      "sha256": "9efbd8d07467e1a6553921c1076a24b06807b47b5b3f6a4c772a0494f73ee7f6",
+      "kind": "support",
+      "page_model": "AW-500D-9E2T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+      "status": 200,
+      "title": "DW-9350DJ-2Tサポートページ | CASIO",
+      "sha256": "32fdc6863988573a58dc1cbdc1697500f4b4745d186bebb8d9cf9b2e468d1a17",
+      "kind": "support",
+      "page_model": "DW-9350DJ-2T",
+      "checked_at": "2026-12-05",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-charles-darwin-2026-12-05.json"
+      ]
     }
   ],
   "schema_version": 1,
@@ -176956,8 +177500,8 @@
     "sitemaps_retrieved": 32,
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
-    "selected_groups": 5124,
-    "checked_requests": 5871,
+    "selected_groups": 5134,
+    "checked_requests": 5895,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked."
   },
   "selection_history": [
@@ -177585,6 +178129,744 @@
       },
       "reason": "Exact Rangeman source identity checked",
       "date": "2026-12-02"
+    },
+    {
+      "key": "GWB5600CD1A2",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A2",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:54.073491+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "sha256": "4ac74a46df4c7b038d505ff37b46a063a3590c79aff02121c0d0f9add5d4bde9",
+        "title": "GW-B5600CD-1A2 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "status": 200,
+        "title": "GW-B5600CD-1A2 | CASIO",
+        "sha256": "f945d1c5d00960d0493a91d8256eadf475ed99aa230812096c8bb82fcfbe48bf",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A2",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CD1A2",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A2/",
+        "status": 200,
+        "title": "GW-B5600CD-1A2 | CASIO",
+        "sha256": "f945d1c5d00960d0493a91d8256eadf475ed99aa230812096c8bb82fcfbe48bf",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A2",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A2/",
+        "status": 200,
+        "title": "GW-B5600CD-1A2JR | CASIO",
+        "sha256": "c03f0c45e3ebc03ab041a137d7311834dfc2c168b80a791a3323da89cd81d6a6",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A2",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CD1A3",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A3",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:53.832376+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "sha256": "52f6c4222ee07b3175ee994a9f5966eb18211a24cd08fa35e450649b834e5089",
+        "title": "GW-B5600CD-1A3 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "status": 200,
+        "title": "GW-B5600CD-1A3 | CASIO",
+        "sha256": "2f0a539eb5bcd727834178ae57f3eef9f3035f5ac2f846126dc6c962e08d50c2",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A3",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CD1A3",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-1A3/",
+        "status": 200,
+        "title": "GW-B5600CD-1A3 | CASIO",
+        "sha256": "2f0a539eb5bcd727834178ae57f3eef9f3035f5ac2f846126dc6c962e08d50c2",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A3",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-1A3/",
+        "status": 200,
+        "title": "GW-B5600CD-1A3JR | CASIO",
+        "sha256": "fdccc95cc50925d6e2e377ce5be61456113df9124ba7415563bda8699a42667a",
+        "kind": "product",
+        "page_model": "GW-B5600CD-1A3",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CD9",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "kind": "product",
+        "page_model": "GW-B5600CD-9",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:53.921658+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "sha256": "4a5339763e93e34a2521b58917965ced3e1d4c0783c2f51e1dbb43b0bcf8eee5",
+        "title": "GW-B5600CD-9 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "status": 200,
+        "title": "GW-B5600CD-9 | CASIO",
+        "sha256": "f742098e05211c22f06bcdf5858d068e843d56f0ea6b040bcf1835f954d4c0bb",
+        "kind": "product",
+        "page_model": "GW-B5600CD-9",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CD9",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CD-9/",
+        "status": 200,
+        "title": "GW-B5600CD-9 | CASIO",
+        "sha256": "f742098e05211c22f06bcdf5858d068e843d56f0ea6b040bcf1835f954d4c0bb",
+        "kind": "product",
+        "page_model": "GW-B5600CD-9",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CD-9/",
+        "status": 200,
+        "title": "GW-B5600CD-9JR | CASIO",
+        "sha256": "b807a8ca614a7f47a09c380bb96f38e4a8f892137a10ea03d1fe84e14f2af5ad",
+        "kind": "product",
+        "page_model": "GW-B5600CD-9",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CD1A4",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A4",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:05:05.319555+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "sha256": "2ceba37aeedecfa4626eb10cb4585ee136b823d5fd982b9cd156482dc8802667",
+        "title": "GA-B2100CD-1A4 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "status": 200,
+        "title": "GA-B2100CD-1A4 | CASIO",
+        "sha256": "e657c1f930364c243b1863ba7e45f6087f69eda5c6c62ce1f6f4a4e5650d6da6",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CD1A4",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A4/",
+        "status": 200,
+        "title": "GA-B2100CD-1A4 | CASIO",
+        "sha256": "e657c1f930364c243b1863ba7e45f6087f69eda5c6c62ce1f6f4a4e5650d6da6",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A4/",
+        "status": 200,
+        "title": "GA-B2100CD-1A4JR | CASIO",
+        "sha256": "ca0cad0e87541438919df2e709c443a3b7b0388ca4455425721c7eac56b3e0f1",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CD1A7",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A7",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:05:04.921300+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "sha256": "089f5ba01bacc28782af4447cbe872405692489a1b62f5f1d662fafcfecd1d43",
+        "title": "GA-B2100CD-1A7 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "status": 200,
+        "title": "GA-B2100CD-1A7 | CASIO",
+        "sha256": "b67b84f99698ab49333624d543199a63fda245e42ab29fc05463ba7fb25b2565",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A7",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CD1A7",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CD-1A7/",
+        "status": 200,
+        "title": "GA-B2100CD-1A7 | CASIO",
+        "sha256": "b67b84f99698ab49333624d543199a63fda245e42ab29fc05463ba7fb25b2565",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A7",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CD-1A7/",
+        "status": 200,
+        "title": "GA-B2100CD-1A7JR | CASIO",
+        "sha256": "ac1d4b6cd1a76057f30ffb79af39cef684510fb004d17290137106c6e7a51b45",
+        "kind": "product",
+        "page_model": "GA-B2100CD-1A7",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100DF1A",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+        "status": 200,
+        "title": "GA-B2100DF-1A | CASIO",
+        "sha256": "9d4a9ab119c1d8c010514f837125f97b1de548d1fdad52af4cbd1a3dfa2eff77",
+        "kind": "product",
+        "page_model": "GA-B2100DF-1A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100DF1A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-1A/",
+        "status": 200,
+        "title": "GA-B2100DF-1A | CASIO",
+        "sha256": "9d4a9ab119c1d8c010514f837125f97b1de548d1fdad52af4cbd1a3dfa2eff77",
+        "kind": "product",
+        "page_model": "GA-B2100DF-1A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
+        "status": 200,
+        "title": "GA-B2100DF-1AJR | CASIO",
+        "sha256": "c47a9788b5f05c7b531af2cc6b1c9046a0fb16e6ff1f260f0378bfd7df1fa8b6",
+        "kind": "product",
+        "page_model": "GA-B2100DF-1A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100DF4A",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+        "status": 200,
+        "title": "GA-B2100DF-4A | CASIO",
+        "sha256": "0258273ffa8f310d0066f894349c8e651066acae73bca9096a96fa7d2bab927a",
+        "kind": "product",
+        "page_model": "GA-B2100DF-4A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100DF4A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100DF-4A/",
+        "status": 200,
+        "title": "GA-B2100DF-4A | CASIO",
+        "sha256": "0258273ffa8f310d0066f894349c8e651066acae73bca9096a96fa7d2bab927a",
+        "kind": "product",
+        "page_model": "GA-B2100DF-4A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-4A/",
+        "status": 200,
+        "title": "GA-B2100DF-4AJR | CASIO",
+        "sha256": "db9c61bb82d94ed80dc5a0837463f2c7fdda3dfcc080ea7b6573e5e91fb7bb78",
+        "kind": "product",
+        "page_model": "GA-B2100DF-4A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CDF4",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+        "status": 200,
+        "title": "GW-B5600CDF-4 | CASIO",
+        "sha256": "830a4e1742ad3b63ce19c43bb9b4960aa1c29b8bd2a3e3878037bb0f9acdee26",
+        "kind": "product",
+        "page_model": "GW-B5600CDF-4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GWB5600CDF4",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+        "status": 200,
+        "title": "GW-B5600CDF-4 | CASIO",
+        "sha256": "830a4e1742ad3b63ce19c43bb9b4960aa1c29b8bd2a3e3878037bb0f9acdee26",
+        "kind": "product",
+        "page_model": "GW-B5600CDF-4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+        "status": 200,
+        "title": "GW-B5600CDF-4JR | CASIO",
+        "sha256": "e17059b5466127286d90d962cd1e75c88cb7cce3353c2c7a59fcb08e50573b3d",
+        "kind": "product",
+        "page_model": "GW-B5600CDF-4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CDF2A",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+        "status": 200,
+        "title": "GA-B2100CDF-2A | CASIO",
+        "sha256": "081c12e0e1434630015abb1ffbdf5145e80c951b005a0d35610152217ab15491",
+        "kind": "product",
+        "page_model": "GA-B2100CDF-2A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAB2100CDF2A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+        "status": 200,
+        "title": "GA-B2100CDF-2A | CASIO",
+        "sha256": "081c12e0e1434630015abb1ffbdf5145e80c951b005a0d35610152217ab15491",
+        "kind": "product",
+        "page_model": "GA-B2100CDF-2A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+        "status": 200,
+        "title": "GA-B2100CDF-2AJR | CASIO",
+        "sha256": "6f70313550d41ffa6c7695edc99dc591e661cc608bdbfcdf575bb9bc5e2c1447",
+        "kind": "product",
+        "page_model": "GA-B2100CDF-2A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "AW500D2ET",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-2ET/",
+        "status": 200,
+        "title": "AW-500D-2ETサポートページ | CASIO",
+        "sha256": "64c75d4d82f76da87f0b331b58a74fbeba3de9649f55ba8970c41c608b558e41",
+        "kind": "support",
+        "page_model": "AW-500D-2ET",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "AW500D3ET",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-3ET/",
+        "status": 200,
+        "title": "AW-500D-3ETサポートページ | CASIO",
+        "sha256": "d69ac900fb00fd61820aa7794574315e5d7fb7b79ff17938781ae4b5d6e66b67",
+        "kind": "support",
+        "page_model": "AW-500D-3ET",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "AW500D4ET",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-4ET/",
+        "status": 200,
+        "title": "AW-500D-4ETサポートページ | CASIO",
+        "sha256": "582748b35edb2397c322853b1798ea2b7b7c18c35f9cdf20702477e558a55270",
+        "kind": "support",
+        "page_model": "AW-500D-4ET",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "AW500D9E1T",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E1T/",
+        "status": 200,
+        "title": "AW-500D-9E1Tサポートページ | CASIO",
+        "sha256": "01937a87f3d8f2615fbdb08e053ac0661143ba7fca7c2609dd0541067e1728ad",
+        "kind": "support",
+        "page_model": "AW-500D-9E1T",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "AW500D9E2T",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.AW-500D-9E2T/",
+        "status": 200,
+        "title": "AW-500D-9E2Tサポートページ | CASIO",
+        "sha256": "9efbd8d07467e1a6553921c1076a24b06807b47b5b3f6a4c772a0494f73ee7f6",
+        "kind": "support",
+        "page_model": "AW-500D-9E2T",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "DW9350DJ2T",
+      "previous": null,
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-9350DJ-2T/",
+        "status": 200,
+        "title": "DW-9350DJ-2Tサポートページ | CASIO",
+        "sha256": "32fdc6863988573a58dc1cbdc1697500f4b4745d186bebb8d9cf9b2e468d1a17",
+        "kind": "support",
+        "page_model": "DW-9350DJ-2T",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": false,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      },
+      "date": "2026-12-05",
+      "reason": "Exact Charles Darwin product/support identity independently checked"
     }
   ]
 }

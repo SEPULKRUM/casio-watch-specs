@@ -1,8 +1,8 @@
 {
-  "models": 2733,
+  "models": 2752,
   "modules": 287,
   "facts_by_status": {
-    "pending_review": 12416,
+    "pending_review": 12556,
     "verified": 33
   },
   "models_by_series": {
@@ -19,7 +19,7 @@
     "Casio Vintage": 3,
     "Clocks": 5,
     "Edifice": 20,
-    "G-SHOCK": 553,
+    "G-SHOCK": 565,
     "LINEAGE": 11,
     "Lineage": 22,
     "OVERLAND": 2,
@@ -28,7 +28,7 @@
     "Pro Trek": 87,
     "Sea-Pathfinder": 4,
     "Sheen": 15,
-    "Unclassified": 1112,
+    "Unclassified": 1119,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -756,6 +756,46 @@
       "water_resistance_rating"
     ],
     "AW-500BUA-1E": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AW-500D-2ET": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AW-500D-3ET": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AW-500D-4ET": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AW-500D-9E1T": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AW-500D-9E2T": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -4306,6 +4346,14 @@
       "glass",
       "water_resistance_rating"
     ],
+    "DW-9350DJ-2T": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "DW-9500M-8T": [
       "dimensions_mm",
       "weight_g",
@@ -6784,6 +6832,30 @@
       "water_resistance_rating"
     ],
     "GA-B2100CD-1A7JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GA-B2100CDF-2AJR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GA-B2100DF-1AJR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GA-B2100DF-4AJR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10683,7 +10755,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-B5600CD-1A2": [
+    "GW-B5600CD-1A2JR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10691,7 +10763,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-B5600CD-1A3": [
+    "GW-B5600CD-1A3JR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -10699,7 +10771,15 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GW-B5600CD-9": [
+    "GW-B5600CD-9JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GW-B5600CDF-4JR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19710,6 +19790,7 @@
     "DW-9200K-4T",
     "DW-9200K-7T",
     "DW-9200K-8T",
+    "DW-9350DJ-2T",
     "DW-9500M-8T",
     "DW-9500XS-2T",
     "DW-9500XS-3T",
@@ -19971,6 +20052,9 @@
     "GA-B2100C-9A",
     "GA-B2100CD-1A4JR",
     "GA-B2100CD-1A7JR",
+    "GA-B2100CDF-2AJR",
+    "GA-B2100DF-1AJR",
+    "GA-B2100DF-4AJR",
     "GA-B2100KB-2AJR",
     "GA-B2100LUU-5AJF",
     "GA-B2100LUU-8AJF",
@@ -20349,6 +20433,10 @@
     "GW-A1130-1A",
     "GW-B5600-2",
     "GW-B5600BC-1BJF",
+    "GW-B5600CD-1A2JR",
+    "GW-B5600CD-1A3JR",
+    "GW-B5600CD-9JR",
+    "GW-B5600CDF-4JR",
     "GW-BX5600CBG-2JR",
     "GW-M5610LY-1JF",
     "GWF-1000-1",
@@ -21102,7 +21190,7 @@
     "WVA-M650D-2AJF",
     "WVQ-M410DE-1A2JF"
   ],
-  "models_with_single_module_reference": 918,
+  "models_with_single_module_reference": 929,
   "user_provided_module_references": {
     "29CS-49B-1": "29",
     "56CS-528-2": "56",
@@ -21437,9 +21525,6 @@
     "GW-B5600BC-1B": "3461",
     "GW-B5600BL-1": "3461",
     "GW-B5600BP-1": "3461",
-    "GW-B5600CD-1A2": "3540",
-    "GW-B5600CD-1A3": "3540",
-    "GW-B5600CD-9": "3540",
     "GW-B5600CT-1": "3461",
     "GW-B5600CY-1": "3540",
     "GW-B5600DC-1": "3461",
@@ -22367,6 +22452,7 @@
     "DW-9200K-4T",
     "DW-9200K-7T",
     "DW-9200K-8T",
+    "DW-9350DJ-2T",
     "DW-9500M-8T",
     "DW-9500XS-2T",
     "DW-9500XS-3T",
@@ -22624,6 +22710,9 @@
     "GA-B2100C-9A",
     "GA-B2100CD-1A4JR",
     "GA-B2100CD-1A7JR",
+    "GA-B2100CDF-2AJR",
+    "GA-B2100DF-1AJR",
+    "GA-B2100DF-4AJR",
     "GA-B2100KB-2AJR",
     "GA-B2100LUU-5AJF",
     "GA-B2100LUU-8AJF",
@@ -23001,6 +23090,10 @@
     "GW-A1100-2A",
     "GW-A1130-1A",
     "GW-B5600BC-1BJF",
+    "GW-B5600CD-1A2JR",
+    "GW-B5600CD-1A3JR",
+    "GW-B5600CD-9JR",
+    "GW-B5600CDF-4JR",
     "GW-BX5600CBG-2JR",
     "GW-M5610LY-1JF",
     "GWF-1000-1",
@@ -23754,6 +23847,7 @@
     "catalog_2011_associations": 48,
     "catalog_features": 15,
     "catalog_reference": 91,
+    "charles_darwin_evidence": 3,
     "depth_meter": 1,
     "digital_compass": 2,
     "display_polarity": 2,
@@ -23779,16 +23873,16 @@
     "worldwide_evidence": 3
   },
   "module_profiles_by_fact_count": {
-    "1": 113,
-    "2": 17,
+    "1": 112,
+    "2": 18,
     "3": 13,
     "4": 13,
     "5": 18,
     "6": 20,
-    "7": 14,
-    "8": 15,
-    "9": 12,
-    "10": 19,
+    "7": 13,
+    "8": 16,
+    "9": 11,
+    "10": 20,
     "11": 11,
     "12": 12,
     "13": 2,

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Application audit of supplied model segmentations, whole-prefix community readings, guide examples and heritage mappings. It verifies coverage and source scope, not unpublished official acronym expansions.",
-  "source_cases": 1389,
+  "source_cases": 1391,
   "counts": {
-    "applied": 444,
+    "applied": 446,
     "syntax_corrected": 105,
     "superseded_by_current_master": 203,
     "partial_or_unverified_source_grouping": 483,
@@ -4226,6 +4226,51 @@
         "SC",
         "1A",
         "JR"
+      ]
+    },
+    {
+      "identifier": "GW-B5600CDF-4",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "G",
+        "W",
+        "B",
+        "5600",
+        "CDF",
+        "4"
+      ],
+      "supplied_tokens": [
+        "GW",
+        "B",
+        "5600",
+        "CDF",
+        "4"
+      ]
+    },
+    {
+      "identifier": "GA-B2100CDF-2A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "G",
+        "A",
+        "B",
+        "2100",
+        "CDF",
+        "2",
+        "A"
+      ],
+      "supplied_tokens": [
+        "GA",
+        "B",
+        "2100",
+        "CDF",
+        "2A"
       ]
     },
     {
@@ -9546,11 +9591,13 @@
       "status": "syntax_corrected",
       "recognized": true,
       "visible_tokens": [
-        "GA",
+        "G",
+        "A",
         "B",
         "2100",
         "CD",
-        "1A4",
+        "1",
+        "A4",
         "JR"
       ],
       "supplied_tokens": [
@@ -9569,11 +9616,13 @@
       "status": "syntax_corrected",
       "recognized": true,
       "visible_tokens": [
-        "GA",
+        "G",
+        "A",
         "B",
         "2100",
         "CD",
-        "1A7",
+        "1",
+        "A7",
         "JR"
       ],
       "supplied_tokens": [
@@ -14245,7 +14294,8 @@
       "status": "partial_or_unverified_source_grouping",
       "recognized": true,
       "visible_tokens": [
-        "GW",
+        "G",
+        "W",
         "B",
         "5600",
         "CD",
@@ -14260,7 +14310,8 @@
       "status": "partial_or_unverified_source_grouping",
       "recognized": true,
       "visible_tokens": [
-        "GW",
+        "G",
+        "W",
         "B",
         "5600",
         "CD",
@@ -14275,7 +14326,8 @@
       "status": "partial_or_unverified_source_grouping",
       "recognized": true,
       "visible_tokens": [
-        "GW",
+        "G",
+        "W",
         "B",
         "5600",
         "CD",

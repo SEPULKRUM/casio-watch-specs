@@ -74,6 +74,8 @@ def build(root=Path('.')):
         note=load(rangeman_path)
         for row in note['variants']:
             for identifier in [row['model'],*row['aliases']]:category_resolutions[identifier]='watch'
+    darwin_path=root/'research/supplied-charles-darwin-2026-12-05.json'
+    if darwin_path.exists():category_resolutions.update(load(darwin_path).get('category_resolutions',dict.fromkeys(load(darwin_path)['models'],'watch')))
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path

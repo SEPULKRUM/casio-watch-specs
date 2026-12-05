@@ -1,12 +1,12 @@
 {
   "type": "supplied_2026_master_corrections",
   "provided_by": "SEPULKRUM",
-  "received": "2026-12-01",
+  "received": "2026-12-05",
   "source_document": {
     "filename": "Casio_2026_Worldwide_Master_2026-11-17.json",
     "sha256": "88ab2f917ac181d0bda0c0bd88eae400381a3b9d5464fb4797b00cb202b83216"
   },
-  "status": "Cumulative 2026 database; 205 baseline records archived/provenanced; 204 current canonical entries after 2 documented XG alias merges and the GWR-B3000SC addition. Partial manufacturer specification audit; not exhaustive.",
+  "status": "Cumulative 2026 database; 205 baseline records archived/provenanced; 206 current canonical entries after documented alias merges, GWR-B3000SC and two 2026 Charles Darwin Foundation additions. Partial manufacturer audit; not exhaustive.",
   "scope": "Distinct model variants where manufacturer or official distributor evidence exists; country-specific sales suffixes are not counted as different watch configurations; no ShockBase data.",
   "source_quality_notes": [
     "Some entries are product-page-confirmed for 2026 but exact release day or sale status not corroborated.",
@@ -19308,6 +19308,154 @@
         }
       ],
       "source_checked_model_specific": true
+    },
+    {
+      "model": "GW-B5600CDF-4",
+      "brand_line": "G-SHOCK",
+      "release_year": 2026,
+      "release_month": "December",
+      "japan_release_date": "2026-12-05",
+      "release_date_precision": "day",
+      "release_evidence": "Casio release month; exact day from Japanese press or secondary reporting",
+      "market": "JP/INTL",
+      "japan_reference": "GW-B5600CDF-4JR",
+      "japan_msrp_jpy_tax_included": 30800,
+      "description": "Charles Darwin Foundation / Galápagos — American flamingo",
+      "source_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "source_reference": "research/supplied-charles-darwin-2026-12-05.json",
+      "module_number": "3540",
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "GW",
+          "meaning": "G-SHOCK digital radio-controlled family association"
+        },
+        "pre_series_modifier": {
+          "code": "B",
+          "meaning": "Bluetooth Mobile Link documented on this exact model; not a universal letter key"
+        },
+        "series_number": {
+          "code": "5600",
+          "meaning": "Model series identifier, not a release year"
+        },
+        "post_series_modifier": {
+          "code": "CDF",
+          "meaning": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary."
+        },
+        "color_design_code": {
+          "code": "4",
+          "meaning": "Coral pink, red keeper; exact configuration token retained"
+        }
+      },
+      "model_code_breakdown": [
+        {
+          "component": "GW",
+          "interpretation": "G-SHOCK digital radio-controlled family association",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "B",
+          "interpretation": "Bluetooth Mobile Link documented on this exact model; not a universal letter key",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "5600",
+          "interpretation": "Model series identifier, not a release year",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "CDF",
+          "interpretation": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary.",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "4",
+          "interpretation": "Coral pink, red keeper; exact configuration token retained",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        }
+      ],
+      "verification_audit_status": "Source-qualified Charles Darwin research; exact checks and uncertain fields in the collaboration record",
+      "outstanding_model_specific_verification_fields": [
+        "Production count and numbered-edition status",
+        "Exact rechargeable cell and collaboration-specific parts",
+        "LCD subtype and optical artwork construction",
+        "Factory/batch data unless supported by a specimen",
+        "Formal code etymology"
+      ],
+      "historical_scope_note": "Only this 2026 release is included here; prior 1999–2025 collaborations remain in the historical collection index."
+    },
+    {
+      "model": "GA-B2100CDF-2A",
+      "brand_line": "G-SHOCK",
+      "release_year": 2026,
+      "release_month": "December",
+      "japan_release_date": "2026-12-05",
+      "release_date_precision": "day",
+      "release_evidence": "Casio release month; exact day from Japanese press or secondary reporting",
+      "market": "JP/INTL",
+      "japan_reference": "GA-B2100CDF-2AJR",
+      "japan_msrp_jpy_tax_included": 28050,
+      "description": "Charles Darwin Foundation / Galápagos — Galápagos sea lion",
+      "source_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "source_reference": "research/supplied-charles-darwin-2026-12-05.json",
+      "module_number": "5689",
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "GA",
+          "meaning": "G-SHOCK analog-digital family association"
+        },
+        "pre_series_modifier": {
+          "code": "B",
+          "meaning": "Bluetooth Mobile Link documented on this exact model; not a universal letter key"
+        },
+        "series_number": {
+          "code": "2100",
+          "meaning": "Model series identifier, not a release year"
+        },
+        "post_series_modifier": {
+          "code": "CDF",
+          "meaning": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary."
+        },
+        "color_design_code": {
+          "code": "2A",
+          "meaning": "Ocean blue, sand-colored dial, cream keeper; exact configuration token retained"
+        }
+      },
+      "model_code_breakdown": [
+        {
+          "component": "GA",
+          "interpretation": "G-SHOCK analog-digital family association",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "B",
+          "interpretation": "Bluetooth Mobile Link documented on this exact model; not a universal letter key",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "2100",
+          "interpretation": "Model series identifier, not a release year",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "CDF",
+          "interpretation": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary.",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        },
+        {
+          "component": "2A",
+          "interpretation": "Ocean blue, sand-colored dial, cream keeper; exact configuration token retained",
+          "confidence": "Exact-model association; letter-level interpretation not official"
+        }
+      ],
+      "verification_audit_status": "Source-qualified Charles Darwin research; exact checks and uncertain fields in the collaboration record",
+      "outstanding_model_specific_verification_fields": [
+        "Production count and numbered-edition status",
+        "Exact rechargeable cell and collaboration-specific parts",
+        "LCD subtype and optical artwork construction",
+        "Factory/batch data unless supported by a specimen",
+        "Formal code etymology"
+      ],
+      "historical_scope_note": "Only this 2026 release is included here; prior 1999–2025 collaborations remain in the historical collection index."
     }
   ],
   "merged_record_archive": [
@@ -22400,6 +22548,170 @@
       "reason": "Add the SC physical variant",
       "source_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
       "date": "2026-12-01"
+    },
+    {
+      "model": "GW-B5600CDF-4",
+      "field": "charles_darwin_2026_record",
+      "previous_value": null,
+      "new_value": {
+        "model": "GW-B5600CDF-4",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "December",
+        "japan_release_date": "2026-12-05",
+        "release_date_precision": "day",
+        "release_evidence": "Casio release month; exact day from Japanese press or secondary reporting",
+        "market": "JP/INTL",
+        "japan_reference": "GW-B5600CDF-4JR",
+        "japan_msrp_jpy_tax_included": 30800,
+        "description": "Charles Darwin Foundation / Galápagos — American flamingo",
+        "source_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+        "source_reference": "research/supplied-charles-darwin-2026-12-05.json",
+        "module_number": "3540",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GW",
+            "meaning": "G-SHOCK digital radio-controlled family association"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth Mobile Link documented on this exact model; not a universal letter key"
+          },
+          "series_number": {
+            "code": "5600",
+            "meaning": "Model series identifier, not a release year"
+          },
+          "post_series_modifier": {
+            "code": "CDF",
+            "meaning": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary."
+          },
+          "color_design_code": {
+            "code": "4",
+            "meaning": "Coral pink, red keeper; exact configuration token retained"
+          }
+        },
+        "model_code_breakdown": [
+          {
+            "component": "GW",
+            "interpretation": "G-SHOCK digital radio-controlled family association",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "B",
+            "interpretation": "Bluetooth Mobile Link documented on this exact model; not a universal letter key",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "5600",
+            "interpretation": "Model series identifier, not a release year",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "CDF",
+            "interpretation": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary.",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "4",
+            "interpretation": "Coral pink, red keeper; exact configuration token retained",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          }
+        ],
+        "verification_audit_status": "Source-qualified Charles Darwin research; exact checks and uncertain fields in the collaboration record",
+        "outstanding_model_specific_verification_fields": [
+          "Production count and numbered-edition status",
+          "Exact rechargeable cell and collaboration-specific parts",
+          "LCD subtype and optical artwork construction",
+          "Factory/batch data unless supported by a specimen",
+          "Formal code etymology"
+        ],
+        "historical_scope_note": "Only this 2026 release is included here; prior 1999–2025 collaborations remain in the historical collection index."
+      },
+      "reason": "Add only the 2026 Charles Darwin Foundation CDF release; JR is a regional reference rather than another watch",
+      "source_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "date": "2026-12-05"
+    },
+    {
+      "model": "GA-B2100CDF-2A",
+      "field": "charles_darwin_2026_record",
+      "previous_value": null,
+      "new_value": {
+        "model": "GA-B2100CDF-2A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "December",
+        "japan_release_date": "2026-12-05",
+        "release_date_precision": "day",
+        "release_evidence": "Casio release month; exact day from Japanese press or secondary reporting",
+        "market": "JP/INTL",
+        "japan_reference": "GA-B2100CDF-2AJR",
+        "japan_msrp_jpy_tax_included": 28050,
+        "description": "Charles Darwin Foundation / Galápagos — Galápagos sea lion",
+        "source_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+        "source_reference": "research/supplied-charles-darwin-2026-12-05.json",
+        "module_number": "5689",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GA",
+            "meaning": "G-SHOCK analog-digital family association"
+          },
+          "pre_series_modifier": {
+            "code": "B",
+            "meaning": "Bluetooth Mobile Link documented on this exact model; not a universal letter key"
+          },
+          "series_number": {
+            "code": "2100",
+            "meaning": "Model series identifier, not a release year"
+          },
+          "post_series_modifier": {
+            "code": "CDF",
+            "meaning": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary."
+          },
+          "color_design_code": {
+            "code": "2A",
+            "meaning": "Ocean blue, sand-colored dial, cream keeper; exact configuration token retained"
+          }
+        },
+        "model_code_breakdown": [
+          {
+            "component": "GA",
+            "interpretation": "G-SHOCK analog-digital family association",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "B",
+            "interpretation": "Bluetooth Mobile Link documented on this exact model; not a universal letter key",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "2100",
+            "interpretation": "Model series identifier, not a release year",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "CDF",
+            "interpretation": "Charles Darwin Foundation collaboration identifier; kept whole. Literal letter expansion is interpretive, not a manufacturer code dictionary.",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          },
+          {
+            "component": "2A",
+            "interpretation": "Ocean blue, sand-colored dial, cream keeper; exact configuration token retained",
+            "confidence": "Exact-model association; letter-level interpretation not official"
+          }
+        ],
+        "verification_audit_status": "Source-qualified Charles Darwin research; exact checks and uncertain fields in the collaboration record",
+        "outstanding_model_specific_verification_fields": [
+          "Production count and numbered-edition status",
+          "Exact rechargeable cell and collaboration-specific parts",
+          "LCD subtype and optical artwork construction",
+          "Factory/batch data unless supported by a specimen",
+          "Formal code etymology"
+        ],
+        "historical_scope_note": "Only this 2026 release is included here; prior 1999–2025 collaborations remain in the historical collection index."
+      },
+      "reason": "Add only the 2026 Charles Darwin Foundation CDF release; JR is a regional reference rather than another watch",
+      "source_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "date": "2026-12-05"
     }
   ],
   "audit_methodology": {
@@ -22502,6 +22814,17 @@
       ],
       "regional_aliases": "Preserved as search references, not separate physical watches",
       "source_pdf_sha256": "c3c3a971281da7eebf16a6f15f868273ca126dda93e0a256b7e64f3eae8d90c6"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "Two 2026 CDF model additions",
+      "starting_records": 204,
+      "resulting_records": 206,
+      "new_models": [
+        "GW-B5600CDF-4",
+        "GA-B2100CDF-2A"
+      ],
+      "historical_records_added_to_2026": 0
     }
   ],
   "original_baseline": {
@@ -22757,6 +23080,12 @@
           "archive_lookup": []
         }
       ]
+    },
+    {
+      "filename": "Charles_Darwin_Foundation_1999-2026_Codex.json",
+      "sha256": "4aba730b451d2c86da4ed10ba65eefe8a156585f81d3156c3cfe61dac09be934",
+      "received": "2026-12-05",
+      "scope": "Only the two 2026 CDF releases in this master. Full 15-record historical collaboration research is separate."
     }
   ],
   "module_updates": [

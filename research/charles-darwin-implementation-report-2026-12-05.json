@@ -1,0 +1,46 @@
+{
+  "raw_before": 30104,
+  "raw_after": 30123,
+  "groups_before": 29355,
+  "groups_after": 29365,
+  "groups_added": [
+    "AW-500D-2ET",
+    "AW-500D-3ET",
+    "AW-500D-4ET",
+    "AW-500D-9E1T",
+    "AW-500D-9E2T",
+    "DW-9350DJ-2T",
+    "GA-B2100CD-1A4",
+    "GA-B2100CD-1A7",
+    "GA-B2100CDF-2A",
+    "GA-B2100DF-1A",
+    "GA-B2100DF-4A",
+    "GW-B5600CDF-4"
+  ],
+  "groups_removed": [
+    "GA-B2100CD-1A4JR",
+    "GA-B2100CD-1A7JR"
+  ],
+  "scope_rows": 15,
+  "candidate_collaborations": 1,
+  "confirmed_modern": 9,
+  "historical_secondary": 5,
+  "canonical_2026_before": 204,
+  "canonical_2026_after": 206,
+  "source_reference": "research/supplied-charles-darwin-2026-12-05.json",
+  "date": "2026-12-05",
+  "images_added": 0,
+  "missing": 0,
+  "scope_note": "All 15 watch identities are eligible. The Raysman is not counted as a confirmed collaboration; five AW collaboration histories remain secondary. Two JR-only group display keys changed to international references without losing records.",
+  "renamed_group_display_identifiers": [
+    {
+      "previous": "GA-B2100CD-1A4JR",
+      "current": "GA-B2100CD-1A4"
+    },
+    {
+      "previous": "GA-B2100CD-1A7JR",
+      "current": "GA-B2100CD-1A7"
+    }
+  ],
+  "eligible_watch_identifiers_removed": []
+}
