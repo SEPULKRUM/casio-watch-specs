@@ -55,3 +55,23 @@ test('real details open all alias spellings and expose a nine-variant selector w
 test('bounded update is immutable and idempotent, retains verified facts and earlier evidence, and omits zero eligible identifiers',()=>{
  const verified={value:999,status:'verified',sources:[]},catalog={models:{'GMC-2500D-1A2':{id:'GMC-2500D-1A2',specs:{weight_g:structuredClone(verified)}}},modules:{}},index={schema_version:1,_sha256:'base',sources:[],records:[],counts:{watch:0}},report={index_sha256:'base',missing_model_count:0,distinct_individual_watch_identifiers:0,total_imported_identifiers:0};const before=structuredClone(catalog),p=applySeries2500(catalog,index,report);validateSearchIndex(p.index,p.catalog);assert.deepEqual(catalog,before);assert.deepEqual(p.catalog.models['GMC-2500D-1A2'].specs.weight_g,verified);assert.ok(p.report.series2500_update.superseded_or_retained.some(r=>r.id==='GMC-2500D-1A2'&&r.field==='weight_g'&&r.retained_verified));const twice=applySeries2500(p.catalog,p.index,p.report);assert.equal(twice.index.records.length,p.index.records.length);assert.equal(twice.report.total_imported_identifiers,p.report.total_imported_identifiers);assert.equal(twice.report.missing_model_count,0);for(const id of series2500.watch_identifiers)assert.ok(twice.index.records.some(r=>r.id===id&&r.category==='watch'),id);
 });
+
+test('family-only 2500 references explain their own letters without borrowing a watch color or regional ending',()=>{
+ const families=[
+  ['GAC-2500',['G','A','C','2500'],['GAC-2500-1A','GAC-2500-3A','GAC-2500-7A','GAC-2500-9A']],
+  ['GMC-2500',['G','M','C','2500'],['GMC-2500-1A','GMC-2500-1A8','GMC-2500G-9A','GMC-2500D-1A','GMC-2500D-1A2']],
+  ['GMC-2500D',['G','M','C','2500','D'],['GMC-2500D-1A','GMC-2500D-1A2']],
+  ['GMC-2500G',['G','M','C','2500','G'],['GMC-2500G-9A']]
+ ];
+ for(const [family,tokens,variants]of families)for(const query of [family,family.replaceAll('-','').toLowerCase()])for(const catalog of [c,null]){
+  const result=decodeModel(query,catalog);assert.equal(result.familyOnly,true,query);assert.ok(!result.prefixOnly,'A numeric family is separate from a bare prefix');assert.equal(result.prefix,family.startsWith('GAC')?'GAC':'GMC');assert.equal(result.normalized,family);assert.equal(result.exact,null,'Family lookup must not select one arbitrary watch');assert.deepEqual(result.segments.map(s=>s.token),tokens);assert.deepEqual(result.familyVariants.slice().sort(),variants.slice().sort());assert.equal(result.moduleAssociation.module_id,'5757');assert.ok(!result.segments.some(s=>['variant','order','market'].includes(s.type)),'Base-family result must not borrow color, trim or JF');assert.ok(!result.familyVariants.some(id=>id.endsWith('JF')),'Regional aliases do not inflate a family selector');
+ }
+});
+
+test('real prefix renderer shows family chips, relevant selectable watches and source headers without undefined pages',async()=>{
+ const hasId=(button,id)=>new RegExp('(?:^|\\s)'+id+'(?:\\s|$)').test(button.textContent);const h=await createDetailHarness(c,i),families=[['GAC-2500',['G','A','C','2500'],expected.filter(([id])=>id.startsWith('GAC')).map(([id])=>id)],['GMC-2500',['G','M','C','2500'],expected.filter(([id])=>id.startsWith('GMC')).map(([id])=>id)],['GMC-2500D',['G','M','C','2500','D'],['GMC-2500D-1A','GMC-2500D-1A2']],['GMC-2500G',['G','M','C','2500','G'],['GMC-2500G-9A']]];
+ for(const [family,tokens,variants]of families){h.query(family);h.render();const root=h.roots.get('#prefix-result');assert.equal(root.hidden,false);assert.doesNotMatch(root.textContent,/undefined/i);assert.deepEqual(root.querySelectorAll('.decode-chip').map(chip=>chip.textContent),tokens);assert.doesNotMatch(root.textContent,/This exact model is not yet/,'A known family must provide its watches instead of a missing-model message');const buttons=root.querySelectorAll('button').filter(button=>variants.some(id=>hasId(button,id)));assert.equal(buttons.length,variants.length);
+  for(const id of variants){const button=buttons.find(item=>hasId(item,id));assert.ok(button,id);h.dialog.close();button.click();assert.ok(h.dialog.open,id);assert.equal(h.body.querySelector('h2').textContent,id)}
+ }
+ for(const [id]of expected){h.query(id);h.render();const root=h.roots.get('#prefix-result');assert.doesNotMatch(root.textContent,/page\s+undefined/i,id);const contexts=root.querySelectorAll('.guide-context');assert.ok(contexts.length,id);for(const box of contexts){const header=box.querySelector('h4');assert.ok(header?.textContent.trim(),id);assert.doesNotMatch(header.textContent,/undefined|null/i,id)}}
+});
