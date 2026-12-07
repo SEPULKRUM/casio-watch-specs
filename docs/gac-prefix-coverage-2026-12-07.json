@@ -1,0 +1,420 @@
+{
+  "checked_on": "2026-12-07",
+  "repository_inventory": [
+    {
+      "id": "GAC-100-1A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100-1A2JF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100-8A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100-BAJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100AC-2A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100AC-2AJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100BR-1A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100GW-7A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100RG-7A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-100RG-7AJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-110-1A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-110-1AJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-110-6A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-110-6AJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-1OOGW-7AJF",
+      "category": "uncertain",
+      "family": "Unclassified",
+      "module_ids": [],
+      "catalog_record": false
+    },
+    {
+      "id": "GAC-2500-1A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [
+        "5757"
+      ],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-1AJF",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-3A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [
+        "5757"
+      ],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-3AJF",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-7A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [
+        "5757"
+      ],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-7AJF",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-9A",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [
+        "5757"
+      ],
+      "catalog_record": true
+    },
+    {
+      "id": "GAC-2500-9AJF",
+      "category": "watch",
+      "family": "G-SHOCK",
+      "module_ids": [],
+      "catalog_record": true
+    }
+  ],
+  "inventory_counts": {
+    "all_gac_identifiers": 23,
+    "watch": 16,
+    "uncertain": 7
+  },
+  "current_source_checks": [
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-100-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.casio.com/us/watches/gshock/support.GAC-100-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100-1A/",
+      "status": 200,
+      "sha256": "a388a0a4d63ce11c6f86580302289e4c31d104bdd0bca813b17791838cf33f50"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-110-1A/",
+      "status": 200,
+      "sha256": "dcc063b544560d4ed6e525519f67f61589169bb07397814f3b3168c01b5febf4"
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-110-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-1000-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-1000-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/support.GAC-1000-1A/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "model": "GAC-100-1A2",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100-1A2/",
+      "status": 200,
+      "sha256": "82041d931172b1e2a663fbf42742f8b61b04992d4123e47af45d07a17388382c",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-100-8A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100-8A/",
+      "status": 200,
+      "sha256": "c251a4c7aa77432772efd344fb792aa6f47be360992149f84a0f2daf9e599231",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-100-BA",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100-BA/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "model": "GAC-100AC-2A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100AC-2A/",
+      "status": 200,
+      "sha256": "545ad68a1167b1881bafa65d9a230eecc0da4674c1c18264267ebf0a93485ea7",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-100BR-1A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100BR-1A/",
+      "status": 200,
+      "sha256": "2d9f425923b1233f5b47107b4ad37863cb2824a6f379b631b18fc4425f5ca391",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-100GW-7A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100GW-7A/",
+      "status": 200,
+      "sha256": "e5dac32d014864d1b5d3c1d65d5e5f7c0262ce49d1260f3bcc8a0de680f54029",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-100RG-7A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-100RG-7A/",
+      "status": 200,
+      "sha256": "2c561c3e38acf1c5285b8a5aa80cab8b0bb005eea8ebf77a3f54add6087cda23",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf"
+      ]
+    },
+    {
+      "model": "GAC-110-6A",
+      "url": "https://www.casio.com/jp/watches/gshock/support.GAC-110-6A/",
+      "status": 200,
+      "sha256": "498d0af998dc0a1219102c2c622956f468fe56ad6fd5b930ec31ee853a61db76",
+      "manual_links": [
+        "/content/dam/casio/global/support/manuals/watches/pdf/53/5363/qw5363_JA.pdf"
+      ]
+    }
+  ],
+  "archived_source_checks": [
+    {
+      "original_url": "https://www.casio.com/intl/watches/gshock/product.GAC-100-1A/",
+      "lookup": [],
+      "accepted": false
+    },
+    {
+      "original_url": "http://www.casio.com/products/Watches/G-Shock/GAC100-1A/",
+      "lookup": [
+        [
+          "urlkey",
+          "timestamp",
+          "original",
+          "mimetype",
+          "statuscode",
+          "digest",
+          "length"
+        ],
+        [
+          "com,casio)/products/watches/g-shock/gac100-1a",
+          "20140710034758",
+          "http://www.casio.com:80/products/Watches/G-Shock/GAC100-1A",
+          "text/html",
+          "200",
+          "X2D5QVHLXAZ5NHMKVK6CS7GPEWGKQTTI",
+          "5109"
+        ]
+      ],
+      "status": 200,
+      "archive_url": "https://web.archive.org/web/20140710034758/http://www.casio.com:80/products/Watches/G-Shock/GAC100-1A",
+      "timestamp": "20140710034758",
+      "sha256": "eee0f87f30b0282ccfe659d9b4c4b4a6201d1a6f36003e1610466a9486bb4efc",
+      "accepted": true
+    },
+    {
+      "original_url": "https://www.casio.com/intl/watches/gshock/product.GAC-110-1A/",
+      "lookup": [],
+      "accepted": false
+    },
+    {
+      "original_url": "http://www.casio.com/products/Watches/G-Shock/GAC110-1A/",
+      "lookup": [
+        [
+          "urlkey",
+          "timestamp",
+          "original",
+          "mimetype",
+          "statuscode",
+          "digest",
+          "length"
+        ],
+        [
+          "com,casio)/products/watches/g-shock/gac110-1a",
+          "20150313062951",
+          "http://www.casio.com:80/products/Watches/G-Shock/GAC110-1A",
+          "text/html",
+          "200",
+          "EOR4OCAXK3EWDQEB6B23OKADHIDJ67I2",
+          "5492"
+        ]
+      ],
+      "status": 200,
+      "archive_url": "https://web.archive.org/web/20150313062951/http://www.casio.com:80/products/Watches/G-Shock/GAC110-1A",
+      "timestamp": "20150313062951",
+      "sha256": "cccc6fbd4e583a5826ec848f6b2b7fcd2faa96b33316abc0109200c2ae902404",
+      "accepted": true
+    },
+    {
+      "original_url": "*.casio.com/*GAC-1000*",
+      "lookup": [
+        [
+          "urlkey",
+          "timestamp",
+          "original",
+          "mimetype",
+          "statuscode",
+          "digest",
+          "length"
+        ],
+        [
+          "com,casio,wwwworld)/robots.txt",
+          "20131016112701",
+          "http://wwwworld.casio.com/robots.txt",
+          "text/plain",
+          "200",
+          "JCZH6XGVKNW56TS2VNZC7YXJY5R6ERFC",
+          "505"
+        ]
+      ],
+      "status": 200,
+      "archive_url": "https://web.archive.org/web/20131016112701/http://wwwworld.casio.com/robots.txt",
+      "timestamp": "20131016112701",
+      "sha256": "77a31965014fb621119ff322134a0dea0f23cb560e8a081acdbbb0ffd4dbb4c8",
+      "accepted": false,
+      "rejection_reason": "Wildcard CDX response returned unrelated robots.txt, not a GAC-1000 model page"
+    }
+  ],
+  "scope_safe_family_description": "GAC identifies G-SHOCK analog chronograph model families. G-SHOCK Analog Chronograph is an inferred reading, not a manufacturer-defined acronym here. Construction, movement, power and timing functions vary by series; verify the exact model.",
+  "historical_evidence": [
+    {
+      "model": "GAC-100-1A",
+      "archive_url": "https://web.archive.org/web/20140710034758/http://www.casio.com:80/products/Watches/G-Shock/GAC100-1A",
+      "documented_description": "Analog chronograph; 1/20-second resolution",
+      "module": "5277",
+      "accuracy_seconds_per_month": 20,
+      "battery": "SR927SW",
+      "battery_years": 3,
+      "current_japan_support": "https://www.casio.com/jp/watches/gshock/support.GAC-100-1A/",
+      "manual_link_observed": "/content/dam/casio/global/support/manuals/watches/pdf/52/5277/qw5277_JA.pdf",
+      "caveat": "Exact archived model values only; do not copy to every GAC reference."
+    },
+    {
+      "model": "GAC-110-1A",
+      "archive_url": "https://web.archive.org/web/20150313062951/http://www.casio.com:80/products/Watches/G-Shock/GAC110-1A",
+      "documented_description": "Analog large-case G-SHOCK; 1/5-second chronograph",
+      "module": "5363",
+      "accuracy_seconds_per_month": 20,
+      "battery": "SR927SW",
+      "battery_years": 5,
+      "current_japan_support": "https://www.casio.com/jp/watches/gshock/support.GAC-110-1A/",
+      "manual_link_observed": "/content/dam/casio/global/support/manuals/watches/pdf/53/5363/qw5363_JA.pdf",
+      "caveat": "Exact archived model values only; archive calls this silver-faced watch a black primary color because band is black."
+    }
+  ],
+  "GAC_1000": {
+    "present_in_repository": false,
+    "exact_current_model_page_found": false,
+    "scope": "GAC family and1000numeric portion can be described syntactically, but exact watch identity, technical specs and module remain unverified. Three guessed exact official routes returned404; no proof of nonexistence is claimed."
+  },
+  "restrictions": [
+    "Never transfer Module5757 or CR1025/2year/29:59/2500 dimensions or bio-based materials to GAC100,GAC110 or unknown GAC1000.",
+    "Keep GAC family atomic for matching; explanatory G/A/C letters are qualified interpretations.",
+    "Preserve uncertain/OCR source categories; do not automatically correct GAC-100-BAJF or GAC-1OOGW-7AJF.",
+    "No original upload supplies an official literal GAC acronym definition. The broader analog chronograph meaning is supported by manufacturer usage across multiple series.",
+    "No unrelated prefixes, SC,GBX or verified exact model facts need changing."
+  ],
+  "purpose": "Prefix interpretation audit only. Model and module specification records and source categories are unchanged."
+}

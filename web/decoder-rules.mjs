@@ -4,7 +4,7 @@ export const decoderRules=[
  "Guide material / edition readings before the final hyphen: D steel bracelet; T titanium; L leather; B cloth / nylon or MDV bezel variant; C cloth / nylon or coloured ion plating; G gold-tone / two-tone; V Velcro / fabric; E expansion band or Lineage sapphire / slim trim; AR Arabic edition. These are contextual readings, not universal definitions.",
  "Guide colour digits: 1 black; 2 blue; 3 green; 4 red / pink; 5 brown / beige; 6 purple; 7 white / silver; 8 gray / silver; 9 gold / yellow. Following letters and digits distinguish variants; exact colours take precedence.",
  "Guide market suffixes: JF / J Japan; CR Americas; ER Europe; V / VER / DR / DF international / export. Trailing V differs from a pre-hyphen V fabric-strap modifier.",
- 'Keep the longest family prefix together, such as AE, LCW or GPW. Show its whole-prefix community reading in the model-family row; do not split it into individual letter cards.',
+ 'Keep the longest family prefix together, such as AE, LCW or GPW. Show its whole-prefix community reading in the model-family row. Documented GAC / GMC explanatory exceptions display individual letter cards while retaining the complete family key for matching.',
  'An official feature is evidence about the watch, not proof of what a letter stands for. Community readings remain labelled even when the related feature is confirmed.',
  'Keep the family, feature modifier, series number, series suffix, colour digit, additional variant/order marker and market suffix separate. A series number is not a module number or production date.',
  'Use exact-model evidence before colour heuristics. Additional letters can distinguish configurations; their precise meaning may remain unknown.',
