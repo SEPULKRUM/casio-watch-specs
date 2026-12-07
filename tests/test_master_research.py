@@ -46,9 +46,9 @@ class MasterResearchTests(unittest.TestCase):
                 for field, fact in row['specs'].items():
                     current=self.catalog[bucket][key]['specs'][field]
                     if current!=fact:
-                        history=self.catalog['report']['master_2026_corrections']['superseded_or_retained']+self.catalog['report']['rangeman3410_update']['superseded_or_retained']+self.catalog['report']['charles_darwin_update']['superseded_or_retained']
+                        history=self.catalog['report']['master_2026_corrections']['superseded_or_retained']+self.catalog['report']['rangeman3410_update']['superseded_or_retained']+self.catalog['report']['charles_darwin_update']['superseded_or_retained']+self.catalog['report']['series2500_update']['superseded_or_retained']
                         self.assertTrue(any(r['id']==key and r['field']==field and r.get('superseded_fact',{}).get('value')==fact['value'] for r in history))
-                        self.assertTrue(any(s.get('reference') in {'research/supplied-2026-master-corrections-2026-11-17.json','research/supplied-rangeman3410-2026-12-02.json','research/supplied-charles-darwin-2026-12-05.json'} for s in current['sources']))
+                        self.assertTrue(any(s.get('reference') in {'research/supplied-2026-master-corrections-2026-11-17.json','research/supplied-rangeman3410-2026-12-02.json','research/supplied-charles-darwin-2026-12-05.json','research/supplied-series2500-2026-12-07.json'} for s in current['sources']))
                     else:self.assertEqual(current,fact)
         self.assertEqual(set(self.catalog['models']) - set(self.baseline['models']), {r['id'] for r in self.records if r['kind']=='model'} - set(self.baseline['models']))
         self.assertGreaterEqual(len(self.catalog['modules']), 282)
@@ -69,7 +69,8 @@ class MasterResearchTests(unittest.TestCase):
         for code, weight in [('GWF-D1000BC-1', 181), ('GMC-2500-1A', 68), ('GMC-2500D-1A', 138), ('GW-9503KJ-2', 88)]:
             self.assertEqual(self.catalog['models'][code]['specs']['weight_g']['value'], weight)
         self.assertEqual(self.catalog['models']['GAC-2500-1A']['specs']['master_research_reference']['value']['reported_fields']['weight_g'], '47')
-        self.assertNotIn('weight_g', self.catalog['models']['GAC-2500-1A']['specs'])
+        self.assertEqual(self.catalog['models']['GAC-2500-1A']['specs']['weight_g']['value'],47)
+        self.assertTrue(any('/product.GAC-2500-1A/' in source.get('url','') for source in self.catalog['models']['GAC-2500-1A']['specs']['weight_g']['sources']))
         self.assertNotIn('dimensions_mm', intake.model_values(self.models['GWF-D1000ARR-1']))
         self.assertEqual(self.models['GW-9503KJ-2']['release_date'], '2026-11')
         self.assertEqual(self.models['GW-9503KJ-2']['release_date_precision'], 'Official Casio Japan release month')

@@ -1,7 +1,7 @@
 {
   "type": "supplied_2026_master_corrections",
   "provided_by": "SEPULKRUM",
-  "received": "2026-12-05",
+  "received": "2026-12-07",
   "source_document": {
     "filename": "Casio_2026_Worldwide_Master_2026-11-17.json",
     "sha256": "88ab2f917ac181d0bda0c0bd88eae400381a3b9d5464fb4797b00cb202b83216"
@@ -1343,86 +1343,157 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Black brass dial; Stainless steel bracelet; one-touch three-fold clasp",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
       "model_code_breakdown": [
         {
           "component": "GMC",
-          "kind": "family prefix",
-          "interpretation": "analog GMC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "D",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "interpretation": "Stainless steel bracelet in this exact configuration",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "1A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 43.8,
+        "thickness_mm": 12.9,
+        "weight_g": 138
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GMC",
-          "meaning": "G-SHOCK metal/resin full-analog GMC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "post_series_modifier": {
           "code": "D",
-          "meaning": "D = steel bracelet on GMC-2500D"
+          "meaning": "Stainless steel bracelet in this exact configuration"
         },
         "color_design_code": {
           "code": "1A",
-          "meaning": "black/dark base; preserve exact code 1A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GMC-2500D-1A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GMC-2500D-1AJF",
+      "regional_aliases": [
+        "GMC-2500D-1AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 49500,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 350,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GMC-2500D-1A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin / stainless steel",
+        "band_material": "Stainless steel bracelet; one-touch three-fold clasp",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "brass",
+        "wrist_range_mm": [
+          150,
+          205
+        ],
+        "clasp": "One-touch three-fold clasp",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GMC-2500D-1AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GMC-2500D-1A2",
@@ -1430,86 +1501,157 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Blue brass dial; Stainless steel bracelet; one-touch three-fold clasp",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
       "model_code_breakdown": [
         {
           "component": "GMC",
-          "kind": "family prefix",
-          "interpretation": "analog GMC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "D",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "interpretation": "Stainless steel bracelet in this exact configuration",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "1A2",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 1A2; Blue dial / Silver bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 43.8,
+        "thickness_mm": 12.9,
+        "weight_g": 138
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GMC",
-          "meaning": "G-SHOCK metal/resin full-analog GMC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "post_series_modifier": {
           "code": "D",
-          "meaning": "D = steel bracelet on GMC-2500D"
+          "meaning": "Stainless steel bracelet in this exact configuration"
         },
         "color_design_code": {
           "code": "1A2",
-          "meaning": "black/dark base; preserve exact code 1A2"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 1A2; Blue dial / Silver bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GMC-2500D-1A2_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GMC-2500D-1A2JF",
+      "regional_aliases": [
+        "GMC-2500D-1A2JF"
+      ],
+      "japan_msrp_jpy_tax_included": 49500,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 350,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GMC-2500D-1A2_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin / stainless steel",
+        "band_material": "Stainless steel bracelet; one-touch three-fold clasp",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "brass",
+        "wrist_range_mm": [
+          150,
+          205
+        ],
+        "clasp": "One-touch three-fold clasp",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GMC-2500D-1A2JF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GMC-2500-1A",
@@ -1517,86 +1659,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Black brass dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
       "model_code_breakdown": [
         {
           "component": "GMC",
-          "kind": "family prefix",
-          "interpretation": "analog GMC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "1A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 43.8,
+        "thickness_mm": 12.9,
+        "weight_g": 68
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GMC",
-          "meaning": "G-SHOCK metal/resin full-analog GMC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "1A",
-          "meaning": "black/dark base; preserve exact code 1A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GMC-2500-1A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GMC-2500-1AJF",
+      "regional_aliases": [
+        "GMC-2500-1AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 37400,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 280,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GMC-2500-1A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin / stainless steel",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "brass",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GMC-2500-1AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GMC-2500-1A8",
@@ -1604,86 +1808,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Silver brass dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
       "model_code_breakdown": [
         {
           "component": "GMC",
-          "kind": "family prefix",
-          "interpretation": "analog GMC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "1A8",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 1A8; Silver dial / Silver bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 43.8,
+        "thickness_mm": 12.9,
+        "weight_g": 68
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GMC",
-          "meaning": "G-SHOCK metal/resin full-analog GMC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "1A8",
-          "meaning": "black/dark base; preserve exact code 1A8"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 1A8; Silver dial / Silver bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GMC-2500-1A8_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GMC-2500-1A8JF",
+      "regional_aliases": [
+        "GMC-2500-1A8JF"
+      ],
+      "japan_msrp_jpy_tax_included": 37400,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 280,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GMC-2500-1A8_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin / stainless steel",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "brass",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GMC-2500-1A8JF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GMC-2500G-9A",
@@ -1691,86 +1957,157 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Gold brass dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
       "model_code_breakdown": [
         {
           "component": "GMC",
-          "kind": "family prefix",
-          "interpretation": "analog GMC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "G",
-          "kind": "post-series edition modifier",
-          "interpretation": "edition or physical design modifier (refer to model notes)",
-          "confidence": "model-specific"
+          "interpretation": "Gold ion-plated bezel in GMC-2500G-9A; literal G expansion inferred, not universal",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "9A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 9A; Gold dial / Gold bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 43.8,
+        "thickness_mm": 12.9,
+        "weight_g": 68
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GMC",
-          "meaning": "G-SHOCK metal/resin full-analog GMC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "post_series_modifier": {
           "code": "G",
-          "meaning": "G = gold color finish in this model series"
+          "meaning": "Gold ion-plated bezel in GMC-2500G-9A; literal G expansion inferred, not universal"
         },
         "color_design_code": {
           "code": "9A",
-          "meaning": "yellow/gold; preserve exact code 9A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 9A; Gold dial / Gold bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GMC-2500G-9A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GMC-2500G-9AJF",
+      "regional_aliases": [
+        "GMC-2500G-9AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 39600,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 300,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GMC-2500G-9A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin / stainless steel",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "brass",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GMC-2500G-9AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GAC-2500-1A",
@@ -1778,86 +2115,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Black resin dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
       "model_code_breakdown": [
         {
           "component": "GAC",
-          "kind": "family prefix",
-          "interpretation": "analog GAC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "1A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 1A; Black dial / Black bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 44.5,
+        "thickness_mm": 12.7,
+        "weight_g": 47
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GAC",
-          "meaning": "G-SHOCK resin full-analog GAC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "1A",
-          "meaning": "black/dark base; preserve exact code 1A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 1A; Black dial / Black bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GAC-2500-1A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GAC-2500-1AJF",
+      "regional_aliases": [
+        "GAC-2500-1AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 20900,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 145,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GAC-2500-1A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "resin",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GAC-2500-1AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GAC-2500-3A",
@@ -1865,86 +2264,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Green resin dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
       "model_code_breakdown": [
         {
           "component": "GAC",
-          "kind": "family prefix",
-          "interpretation": "analog GAC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "3A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 3A; Green dial / Green bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 44.5,
+        "thickness_mm": 12.7,
+        "weight_g": 47
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GAC",
-          "meaning": "G-SHOCK resin full-analog GAC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "3A",
-          "meaning": "green; preserve exact code 3A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 3A; Green dial / Green bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GAC-2500-3A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GAC-2500-3AJF",
+      "regional_aliases": [
+        "GAC-2500-3AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 20900,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 145,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GAC-2500-3A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "resin",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GAC-2500-3AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GAC-2500-7A",
@@ -1952,86 +2413,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; White resin dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
       "model_code_breakdown": [
         {
           "component": "GAC",
-          "kind": "family prefix",
-          "interpretation": "analog GAC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "7A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 7A; White dial / White bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 44.5,
+        "thickness_mm": 12.7,
+        "weight_g": 47
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GAC",
-          "meaning": "G-SHOCK resin full-analog GAC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "7A",
-          "meaning": "white/light; preserve exact code 7A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 7A; White dial / White bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GAC-2500-7A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GAC-2500-7AJF",
+      "regional_aliases": [
+        "GAC-2500-7AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 20900,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 145,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GAC-2500-7A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "resin",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GAC-2500-7AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GAC-2500-9A",
@@ -2039,86 +2562,148 @@
       "release_year": 2026,
       "release_month": "November",
       "market": "international/market unspecified",
-      "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
-      "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
-      "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+      "description": "G-SHOCK 2500 analog chronograph; Yellow resin dial; Bio-based resin band",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
       "model_code_breakdown": [
         {
           "component": "GAC",
-          "kind": "family prefix",
-          "interpretation": "analog GAC G-SHOCK",
-          "confidence": "documented usage"
-        },
-        {
-          "component": "",
-          "kind": "technology/subfamily modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "2500",
-          "kind": "series number",
-          "interpretation": "model-family identifier, not necessarily release year",
-          "confidence": "established usage"
-        },
-        {
-          "component": "",
-          "kind": "post-series edition modifier",
-          "interpretation": "none",
-          "confidence": "not applicable"
+          "interpretation": "Model family number; no further numerical etymology established",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         },
         {
           "component": "9A",
-          "kind": "color/configuration",
-          "interpretation": "full code preserved; do not treat numerical suffix as a release year",
-          "confidence": "documented reference"
-        },
-        {
-          "component": null,
-          "kind": "market code",
-          "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
-          "confidence": "not supplied"
+          "interpretation": "Full official colorway key 9A; Yellow dial / Yellow bezel. Literal A meaning unresolved.",
+          "confidence": "Exact-model configuration; letter etymology separately qualified"
         }
       ],
       "source_confidence": "casio official announcement or product listing",
-      "model_specific_measurements": {},
-      "module_number": null,
-      "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+      "model_specific_measurements": {
+        "length_mm": 46.7,
+        "width_mm": 44.5,
+        "thickness_mm": 12.7,
+        "weight_g": 47
+      },
+      "module_number": "5757",
+      "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
       "decoded_model_code": {
         "family_prefix": {
           "code": "GAC",
-          "meaning": "G-SHOCK resin full-analog GAC family"
-        },
-        "pre_series_modifier": {
-          "code": null,
-          "meaning": "No pre-series modifier"
+          "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
         },
         "series_number": {
           "code": "2500",
-          "meaning": "Series identifier, not release year"
-        },
-        "post_series_modifier": {
-          "code": null,
-          "meaning": "No extra edition code"
+          "meaning": "Model family number; no further numerical etymology established"
         },
         "color_design_code": {
           "code": "9A",
-          "meaning": "yellow/gold; preserve exact code 9A"
-        },
-        "regional_reference": {
-          "code": null,
-          "meaning": "Distribution suffix unverified or not provided"
+          "meaning": "Full official colorway key 9A; Yellow dial / Yellow bezel. Literal A meaning unresolved."
         }
       },
       "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
-      "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+      "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
       "outstanding_model_specific_verification_fields": [
-        "length_mm",
-        "width_mm",
-        "thickness_mm",
-        "weight_g",
-        "module_number"
-      ]
+        "Literal GAC/GMC acronym expansion",
+        "Independent literal meaning of color-suffix A",
+        "Complete watch assembly origin",
+        "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+      ],
+      "japan_release_month": "2026-11",
+      "japan_release_day": null,
+      "announcement_date": "2026-10-22",
+      "regional_availability": [
+        {
+          "market": "Japan",
+          "date": "2026-11",
+          "precision": "month",
+          "evidence": "Japanese catalog month",
+          "source_ids": [
+            "S3",
+            "GAC-2500-9A_japan"
+          ]
+        },
+        {
+          "market": "Europe",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "market": "Singapore",
+          "date": "2026-11-07",
+          "precision": "day",
+          "evidence": "Announced regional availability; not one worldwide launch day",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+      "japan_reference": "GAC-2500-9AJF",
+      "regional_aliases": [
+        "GAC-2500-9AJF"
+      ],
+      "japan_msrp_jpy_tax_included": 20900,
+      "us_price_evidence": {
+        "currency": "USD",
+        "amount": 145,
+        "type": "Launch MSRP",
+        "tax_status": "Not specified; do not assume tax included",
+        "source_ids": [
+          "S6",
+          "GAC-2500-9A_us"
+        ],
+        "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / bio-based resin",
+        "band_material": "Bio-based resin band",
+        "crystal": "Mineral glass",
+        "water_resistance": "200 m / 20 bar nominal rating",
+        "dial_material": "resin",
+        "wrist_range_mm": [
+          145,
+          215
+        ],
+        "clasp": null,
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+        "checked_on": "2026-12-07",
+        "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+      },
+      "source_reference": "research/supplied-series2500-2026-12-07.json",
+      "module_functions_reference": {
+        "module": "5757",
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+      },
+      "prefer_supplied_interpretations": true,
+      "regional_references_verified": [
+        {
+          "model_reference": "GAC-2500-9AJF",
+          "region": "Japan retail reference",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+          "separate_physical_watch": false
+        }
+      ],
+      "provenance": [
+        {
+          "type": "previous source retained",
+          "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+        },
+        {
+          "type": "supplied reference",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
     },
     {
       "model": "GBX-H5600-1",
@@ -22712,6 +23297,2220 @@
       "reason": "Add only the 2026 Charles Darwin Foundation CDF release; JR is a regional reference rather than another watch",
       "source_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
       "date": "2026-12-05"
+    },
+    {
+      "model": "GAC-2500-1A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GAC-2500-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "kind": "family prefix",
+            "interpretation": "analog GAC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "1A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "G-SHOCK resin full-analog GAC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "black/dark base; preserve exact code 1A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GAC-2500-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Black resin dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "1A",
+            "interpretation": "Full official colorway key 1A; Black dial / Black bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 44.5,
+          "thickness_mm": 12.7,
+          "weight_g": 47
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "Full official colorway key 1A; Black dial / Black bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GAC-2500-1A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GAC-2500-1AJF",
+        "regional_aliases": [
+          "GAC-2500-1AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 20900,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 145,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GAC-2500-1A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "resin",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GAC-2500-1AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GAC-2500-3A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GAC-2500-3A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "kind": "family prefix",
+            "interpretation": "analog GAC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "3A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "G-SHOCK resin full-analog GAC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "3A",
+            "meaning": "green; preserve exact code 3A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GAC-2500-3A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Green resin dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "3A",
+            "interpretation": "Full official colorway key 3A; Green dial / Green bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 44.5,
+          "thickness_mm": 12.7,
+          "weight_g": 47
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "3A",
+            "meaning": "Full official colorway key 3A; Green dial / Green bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GAC-2500-3A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GAC-2500-3AJF",
+        "regional_aliases": [
+          "GAC-2500-3AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 20900,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 145,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GAC-2500-3A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "resin",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GAC-2500-3AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GAC-2500-7A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GAC-2500-7A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "kind": "family prefix",
+            "interpretation": "analog GAC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "7A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "G-SHOCK resin full-analog GAC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "7A",
+            "meaning": "white/light; preserve exact code 7A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GAC-2500-7A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; White resin dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "7A",
+            "interpretation": "Full official colorway key 7A; White dial / White bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 44.5,
+          "thickness_mm": 12.7,
+          "weight_g": 47
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "7A",
+            "meaning": "Full official colorway key 7A; White dial / White bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GAC-2500-7A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GAC-2500-7AJF",
+        "regional_aliases": [
+          "GAC-2500-7AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 20900,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 145,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GAC-2500-7A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "resin",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GAC-2500-7AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GAC-2500-9A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GAC-2500-9A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "kind": "family prefix",
+            "interpretation": "analog GAC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "9A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "G-SHOCK resin full-analog GAC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "9A",
+            "meaning": "yellow/gold; preserve exact code 9A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GAC-2500-9A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Yellow resin dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+        "model_code_breakdown": [
+          {
+            "component": "GAC",
+            "interpretation": "GAC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "9A",
+            "interpretation": "Full official colorway key 9A; Yellow dial / Yellow bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 44.5,
+          "thickness_mm": 12.7,
+          "weight_g": 47
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GAC",
+            "meaning": "GAC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "9A",
+            "meaning": "Full official colorway key 9A; Yellow dial / Yellow bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GAC-2500-9A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GAC-2500-9AJF",
+        "regional_aliases": [
+          "GAC-2500-9AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 20900,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 145,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GAC-2500-9A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "resin",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GAC-2500-9AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GMC-2500-1A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GMC-2500-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "kind": "family prefix",
+            "interpretation": "analog GMC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "1A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "G-SHOCK metal/resin full-analog GMC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "black/dark base; preserve exact code 1A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GMC-2500-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Black brass dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "1A",
+            "interpretation": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 43.8,
+          "thickness_mm": 12.9,
+          "weight_g": 68
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GMC-2500-1A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GMC-2500-1AJF",
+        "regional_aliases": [
+          "GMC-2500-1AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 37400,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 280,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GMC-2500-1A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin / stainless steel",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "brass",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GMC-2500-1AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GMC-2500-1A8",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GMC-2500-1A8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "kind": "family prefix",
+            "interpretation": "analog GMC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "",
+            "kind": "post-series edition modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "1A8",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "G-SHOCK metal/resin full-analog GMC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": null,
+            "meaning": "No extra edition code"
+          },
+          "color_design_code": {
+            "code": "1A8",
+            "meaning": "black/dark base; preserve exact code 1A8"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GMC-2500-1A8",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Silver brass dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "1A8",
+            "interpretation": "Full official colorway key 1A8; Silver dial / Silver bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 43.8,
+          "thickness_mm": 12.9,
+          "weight_g": 68
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "color_design_code": {
+            "code": "1A8",
+            "meaning": "Full official colorway key 1A8; Silver dial / Silver bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GMC-2500-1A8_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GMC-2500-1A8JF",
+        "regional_aliases": [
+          "GMC-2500-1A8JF"
+        ],
+        "japan_msrp_jpy_tax_included": 37400,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 280,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GMC-2500-1A8_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin / stainless steel",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "brass",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GMC-2500-1A8JF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GMC-2500G-9A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GMC-2500G-9A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "kind": "family prefix",
+            "interpretation": "analog GMC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "G",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "9A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "G-SHOCK metal/resin full-analog GMC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "G",
+            "meaning": "G = gold color finish in this model series"
+          },
+          "color_design_code": {
+            "code": "9A",
+            "meaning": "yellow/gold; preserve exact code 9A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GMC-2500G-9A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Gold brass dial; Bio-based resin band",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "G",
+            "interpretation": "Gold ion-plated bezel in GMC-2500G-9A; literal G expansion inferred, not universal",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "9A",
+            "interpretation": "Full official colorway key 9A; Gold dial / Gold bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 43.8,
+          "thickness_mm": 12.9,
+          "weight_g": 68
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "post_series_modifier": {
+            "code": "G",
+            "meaning": "Gold ion-plated bezel in GMC-2500G-9A; literal G expansion inferred, not universal"
+          },
+          "color_design_code": {
+            "code": "9A",
+            "meaning": "Full official colorway key 9A; Gold dial / Gold bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GMC-2500G-9A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GMC-2500G-9AJF",
+        "regional_aliases": [
+          "GMC-2500G-9AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 39600,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 300,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GMC-2500G-9A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin / stainless steel",
+          "band_material": "Bio-based resin band",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "brass",
+          "wrist_range_mm": [
+            145,
+            215
+          ],
+          "clasp": null,
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GMC-2500G-9AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GMC-2500D-1A",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GMC-2500D-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "kind": "family prefix",
+            "interpretation": "analog GMC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "D",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "1A",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "G-SHOCK metal/resin full-analog GMC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "D",
+            "meaning": "D = steel bracelet on GMC-2500D"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "black/dark base; preserve exact code 1A"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GMC-2500D-1A",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Black brass dial; Stainless steel bracelet; one-touch three-fold clasp",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "D",
+            "interpretation": "Stainless steel bracelet in this exact configuration",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "1A",
+            "interpretation": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 43.8,
+          "thickness_mm": 12.9,
+          "weight_g": 138
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "post_series_modifier": {
+            "code": "D",
+            "meaning": "Stainless steel bracelet in this exact configuration"
+          },
+          "color_design_code": {
+            "code": "1A",
+            "meaning": "Full official colorway key 1A; Black dial / Silver bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GMC-2500D-1A_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GMC-2500D-1AJF",
+        "regional_aliases": [
+          "GMC-2500D-1AJF"
+        ],
+        "japan_msrp_jpy_tax_included": 49500,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 350,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GMC-2500D-1A_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin / stainless steel",
+          "band_material": "Stainless steel bracelet; one-touch three-fold clasp",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "brass",
+          "wrist_range_mm": [
+            150,
+            205
+          ],
+          "clasp": "One-touch three-fold clasp",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GMC-2500D-1AJF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+      "date": "2026-12-07"
+    },
+    {
+      "model": "GMC-2500D-1A2",
+      "field": "series2500_exact_model_record",
+      "previous_value": {
+        "model": "GMC-2500D-1A2",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "release_status_as_of_2026_11_17": "released_japan_nov7_reported",
+        "description": "Full analog G-SHOCK functional-design homage to DW-5000C; Multi-Mission Date",
+        "source_url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "kind": "family prefix",
+            "interpretation": "analog GMC G-SHOCK",
+            "confidence": "documented usage"
+          },
+          {
+            "component": "",
+            "kind": "technology/subfamily modifier",
+            "interpretation": "none",
+            "confidence": "not applicable"
+          },
+          {
+            "component": "2500",
+            "kind": "series number",
+            "interpretation": "model-family identifier, not necessarily release year",
+            "confidence": "established usage"
+          },
+          {
+            "component": "D",
+            "kind": "post-series edition modifier",
+            "interpretation": "edition or physical design modifier (refer to model notes)",
+            "confidence": "model-specific"
+          },
+          {
+            "component": "1A2",
+            "kind": "color/configuration",
+            "interpretation": "full code preserved; do not treat numerical suffix as a release year",
+            "confidence": "documented reference"
+          },
+          {
+            "component": null,
+            "kind": "market code",
+            "interpretation": "JF/JR = Japan reference when supplied; other suffix coverage not universally established",
+            "confidence": "not supplied"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {},
+        "module_number": null,
+        "family_specific_suffix_note": "Physical/edition interpretation needs individual Casio product documentation; avoid assigning universal suffix meaning.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "G-SHOCK metal/resin full-analog GMC family"
+          },
+          "pre_series_modifier": {
+            "code": null,
+            "meaning": "No pre-series modifier"
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Series identifier, not release year"
+          },
+          "post_series_modifier": {
+            "code": "D",
+            "meaning": "D = steel bracelet on GMC-2500D"
+          },
+          "color_design_code": {
+            "code": "1A2",
+            "meaning": "black/dark base; preserve exact code 1A2"
+          },
+          "regional_reference": {
+            "code": null,
+            "meaning": "Distribution suffix unverified or not provided"
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Original 2026 working record retained; not independently reverified in this pass",
+        "outstanding_model_specific_verification_fields": [
+          "length_mm",
+          "width_mm",
+          "thickness_mm",
+          "weight_g",
+          "module_number"
+        ]
+      },
+      "new_value": {
+        "model": "GMC-2500D-1A2",
+        "brand_line": "G-SHOCK",
+        "release_year": 2026,
+        "release_month": "November",
+        "market": "international/market unspecified",
+        "description": "G-SHOCK 2500 analog chronograph; Blue brass dial; Stainless steel bracelet; one-touch three-fold clasp",
+        "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+        "model_code_breakdown": [
+          {
+            "component": "GMC",
+            "interpretation": "GMC family; proposed acronym expansion is inferred, not an official definition.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "2500",
+            "interpretation": "Model family number; no further numerical etymology established",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "D",
+            "interpretation": "Stainless steel bracelet in this exact configuration",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          },
+          {
+            "component": "1A2",
+            "interpretation": "Full official colorway key 1A2; Blue dial / Silver bezel. Literal A meaning unresolved.",
+            "confidence": "Exact-model configuration; letter etymology separately qualified"
+          }
+        ],
+        "source_confidence": "casio official announcement or product listing",
+        "model_specific_measurements": {
+          "length_mm": 46.7,
+          "width_mm": 43.8,
+          "thickness_mm": 12.9,
+          "weight_g": 138
+        },
+        "module_number": "5757",
+        "family_specific_suffix_note": "GAC/GMC remain atomic family keys; D confirms the steel bracelet here. Post-series G identifies this gold-IP configuration, while its literal expansion remains inferred. GMC is metal-covered rather than a full-metal case.",
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "GMC",
+            "meaning": "GMC family; proposed acronym expansion is inferred, not an official definition."
+          },
+          "series_number": {
+            "code": "2500",
+            "meaning": "Model family number; no further numerical etymology established"
+          },
+          "post_series_modifier": {
+            "code": "D",
+            "meaning": "Stainless steel bracelet in this exact configuration"
+          },
+          "color_design_code": {
+            "code": "1A2",
+            "meaning": "Full official colorway key 1A2; Blue dial / Silver bezel. Literal A meaning unresolved."
+          }
+        },
+        "decoder_caveat": "Model-specific physical difference is more reliable than a universal expansion of individual Casio letters.",
+        "verification_audit_status": "Exact individual product specs and module assignment checked; literal acronym expansions inferred; variant A unresolved; movement manufacture does not establish watch assembly country",
+        "outstanding_model_specific_verification_fields": [
+          "Literal GAC/GMC acronym expansion",
+          "Independent literal meaning of color-suffix A",
+          "Complete watch assembly origin",
+          "Five-year seconds-sleep estimate (supplied claim pending independent corroboration)"
+        ],
+        "japan_release_month": "2026-11",
+        "japan_release_day": null,
+        "announcement_date": "2026-10-22",
+        "regional_availability": [
+          {
+            "market": "Japan",
+            "date": "2026-11",
+            "precision": "month",
+            "evidence": "Japanese catalog month",
+            "source_ids": [
+              "S3",
+              "GMC-2500D-1A2_japan"
+            ]
+          },
+          {
+            "market": "Europe",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "market": "Singapore",
+            "date": "2026-11-07",
+            "precision": "day",
+            "evidence": "Announced regional availability; not one worldwide launch day",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "release_scope_note": "Japan product catalog establishes November 2026 only; November 7 availability is separately scoped to Europe and Singapore, not assumed worldwide.",
+        "japan_reference": "GMC-2500D-1A2JF",
+        "regional_aliases": [
+          "GMC-2500D-1A2JF"
+        ],
+        "japan_msrp_jpy_tax_included": 49500,
+        "us_price_evidence": {
+          "currency": "USD",
+          "amount": 350,
+          "type": "Launch MSRP",
+          "tax_status": "Not specified; do not assume tax included",
+          "source_ids": [
+            "S6",
+            "GMC-2500D-1A2_us"
+          ],
+          "review_note": "US GMC $280/$300 split requires exact product-price confirmation before broad promotion"
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / bio-based resin / stainless steel",
+          "band_material": "Stainless steel bracelet; one-touch three-fold clasp",
+          "crystal": "Mineral glass",
+          "water_resistance": "200 m / 20 bar nominal rating",
+          "dial_material": "brass",
+          "wrist_range_mm": [
+            150,
+            205
+          ],
+          "clasp": "One-touch three-fold clasp",
+          "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+          "checked_on": "2026-12-07",
+          "verification_scope": "Exact individual manufacturer specification page; module functions remain separately scoped"
+        },
+        "source_reference": "research/supplied-series2500-2026-12-07.json",
+        "module_functions_reference": {
+          "module": "5757",
+          "source_reference": "research/supplied-series2500-2026-12-07.json",
+          "five_year_sleep_claim": "Supplied launch-press estimate; independently unverified, separate from confirmed two-year normal battery estimate"
+        },
+        "prefer_supplied_interpretations": true,
+        "regional_references_verified": [
+          {
+            "model_reference": "GMC-2500D-1A2JF",
+            "region": "Japan retail reference",
+            "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+            "separate_physical_watch": false
+          }
+        ],
+        "provenance": [
+          {
+            "type": "previous source retained",
+            "url": "https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/"
+          },
+          {
+            "type": "supplied reference",
+            "source_reference": "research/supplied-series2500-2026-12-07.json",
+            "date": "2026-12-07"
+          }
+        ],
+        "module_verification": "Exact Casio model pages embed and link Module 5757; CR1025 and normal two-year battery estimate checked against official guide."
+      },
+      "reason": "Enrich existing variant using its individual Casio page and correct Japan-versus-regional release scope; no canonical identity change",
+      "source_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+      "date": "2026-12-07"
     }
   ],
   "audit_methodology": {
@@ -22825,6 +25624,26 @@
         "GA-B2100CDF-2A"
       ],
       "historical_records_added_to_2026": 0
+    },
+    {
+      "date": "2026-12-07",
+      "type": "2500 nine-variant correction",
+      "starting_records": 206,
+      "resulting_records": 206,
+      "newly_added_models": 0,
+      "updated_models": [
+        "GAC-2500-1A",
+        "GAC-2500-3A",
+        "GAC-2500-7A",
+        "GAC-2500-9A",
+        "GMC-2500-1A",
+        "GMC-2500-1A8",
+        "GMC-2500G-9A",
+        "GMC-2500D-1A",
+        "GMC-2500D-1A2"
+      ],
+      "regional_alias_policy": "JF references, not additional physical watches",
+      "five_year_estimate": "Supplied claim pending independent corroboration"
     }
   ],
   "original_baseline": {

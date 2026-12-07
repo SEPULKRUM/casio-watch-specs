@@ -5272,54 +5272,52 @@
       "accepted": true
     },
     "GMC25001A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
       "kind": "product",
       "page_model": "GMC-2500-1A",
-      "source_references": [
-        "research/casio-master-research-2026-11-16.json",
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:03:35.266943+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
-      "sha256": "736f2e2bcbb06b5023962b296d29482a54269ad2c3a8bad462efc57ae79ea485",
-      "title": "GMC-2500-1A | CASIO",
+      "title": "GMC-2500-1AJF | CASIO",
+      "sha256": "061bf273e3666bbf588eb9b4fddf0a38d2f3aaa6b9e6af5577e26e81ec812919",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GMC2500D1A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
       "kind": "product",
       "page_model": "GMC-2500D-1A",
-      "source_references": [
-        "research/casio-master-research-2026-11-16.json",
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:03:35.564889+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
-      "sha256": "de57eb85b9522c63533d2dff9f7c556b3109399d3959950199f58cea53a9d01a",
-      "title": "GMC-2500D-1A | CASIO",
+      "title": "GMC-2500D-1AJF | CASIO",
+      "sha256": "29c6f9dffd7fa756f8113cd27eb2f3ca1baebd24207d8adc197af93ceb2e16ee",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GAC25001A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
       "kind": "product",
       "page_model": "GAC-2500-1A",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:03:35.660243+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
-      "sha256": "7f32714e496f52b11a23d09617e0e0fbd9a2c66d2d57a84e1b893cdb2d1b7d35",
-      "title": "GAC-2500-1A | CASIO",
+      "title": "GAC-2500-1AJF | CASIO",
+      "sha256": "48e20730db999e4bf3686dfa92f9a5a15db02b7cc08295e5d9e354ca4171389e",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "G2900F1V": {
       "url": "https://www.casio.com/europe/watches/casio/product.G-2900F-1V/",
@@ -13131,100 +13129,100 @@
       "accepted": true
     },
     "GMC2500G9A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
       "kind": "product",
       "page_model": "GMC-2500G-9A",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.065905+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
-      "sha256": "5251da58266912d588b7063d7bfdc28bc2b87ef852619dafe44eff999640e6d4",
-      "title": "GMC-2500G-9A | CASIO",
+      "title": "GMC-2500G-9AJF | CASIO",
+      "sha256": "643504810ccf16c88b101b77a4061d986b4d851e9fc15ef848f545f60e25decb",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GMC25001A8": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
       "kind": "product",
       "page_model": "GMC-2500-1A8",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.115890+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
-      "sha256": "77bce46184deee6d469ce5e32236e2519db7984d237a11faeaf112c2b343270e",
-      "title": "GMC-2500-1A8 | CASIO",
+      "title": "GMC-2500-1A8JF | CASIO",
+      "sha256": "8a443bd7de20f788d29a11d7b82e7cee6239b469239fcf58e812af8d7628767b",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GMC2500D1A2": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
       "kind": "product",
       "page_model": "GMC-2500D-1A2",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.165904+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
-      "sha256": "1b0aa8a75d75e512c1e40531ac23c2eb2a3aef73d2394228bdb5377dee1eaca1",
-      "title": "GMC-2500D-1A2 | CASIO",
+      "title": "GMC-2500D-1A2JF | CASIO",
+      "sha256": "27c827c7500269bdcff9f2cc97e3110a2ddb1eaeffedece5d9873b27b0f026da",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GAC25009A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
       "kind": "product",
       "page_model": "GAC-2500-9A",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.215907+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
-      "sha256": "db1192d5a190f63cb3a1578685773100def12deaa4f20899c354e5bd3a2f0b32",
-      "title": "GAC-2500-9A | CASIO",
+      "title": "GAC-2500-9AJF | CASIO",
+      "sha256": "1ed731705b3440565fdecb8f5852bcc6c015573bf71039d92b955906fadd9ac1",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GAC25007A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
       "kind": "product",
       "page_model": "GAC-2500-7A",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.336787+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
-      "sha256": "298ddb8c55330a89ef2911ee85fcd65c89d6c585832a5f54cc91da354812684b",
-      "title": "GAC-2500-7A | CASIO",
+      "title": "GAC-2500-7AJF | CASIO",
+      "sha256": "abb1fb60e84fb39f18f3519bf662e38a83cddae672741ab81b80c9d1258542d0",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "GAC25003A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
       "kind": "product",
       "page_model": "GAC-2500-3A",
-      "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
-      ],
-      "checked_at": "2026-11-18T00:04:23.386902+00:00",
+      "checked_at": "2026-12-07",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
-      "sha256": "c853f7931b7487308044df89ac126586b876ad30eb9489495950ad6ef450256d",
-      "title": "GAC-2500-3A | CASIO",
+      "title": "GAC-2500-3AJF | CASIO",
+      "sha256": "7ecd1ce5421650673ec75a021289b171676c4c7fc31d6fe5a18fd80f6158f524",
       "model_identity_confirmed": true,
       "has_specifications": true,
-      "accepted": true
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     },
     "MRGB2100D2A": {
       "url": "https://www.casio.com/intl/watches/gshock/product.MRG-B2100D-2A/",
@@ -177291,6 +177289,294 @@
       "source_references": [
         "research/supplied-charles-darwin-2026-12-05.json"
       ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+      "kind": "product",
+      "page_model": "GAC-2500-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-1A | CASIO",
+      "sha256": "a1b3e8ebd88d6dab321e863838c363430080069475ff795beb3040dcdbad3c19",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+      "kind": "product",
+      "page_model": "GAC-2500-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-1AJF | CASIO",
+      "sha256": "48e20730db999e4bf3686dfa92f9a5a15db02b7cc08295e5d9e354ca4171389e",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+      "kind": "product",
+      "page_model": "GAC-2500-3A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-3A | CASIO",
+      "sha256": "1da8f2a46ae38c1b50c3ad813246622e135996950ecf85419b0fc7a69115b2a1",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+      "kind": "product",
+      "page_model": "GAC-2500-3A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-3AJF | CASIO",
+      "sha256": "7ecd1ce5421650673ec75a021289b171676c4c7fc31d6fe5a18fd80f6158f524",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+      "kind": "product",
+      "page_model": "GAC-2500-7A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-7A | CASIO",
+      "sha256": "9ae7bdd33a98b8730f4e3c39d8b98f073d6cb0ab7558c35c381301b55b92a0a1",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+      "kind": "product",
+      "page_model": "GAC-2500-7A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-7AJF | CASIO",
+      "sha256": "abb1fb60e84fb39f18f3519bf662e38a83cddae672741ab81b80c9d1258542d0",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+      "kind": "product",
+      "page_model": "GAC-2500-9A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-9A | CASIO",
+      "sha256": "dd5c4bb0a4b060c6f1d20c72678e4f696f50e0b304b0ef670ff9462707126429",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+      "kind": "product",
+      "page_model": "GAC-2500-9A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GAC-2500-9AJF | CASIO",
+      "sha256": "1ed731705b3440565fdecb8f5852bcc6c015573bf71039d92b955906fadd9ac1",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+      "kind": "product",
+      "page_model": "GMC-2500-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500-1A | CASIO",
+      "sha256": "0e467ca438c0c799c353f0f0d605de53046d20024beacc86960834346108231e",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+      "kind": "product",
+      "page_model": "GMC-2500-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500-1AJF | CASIO",
+      "sha256": "061bf273e3666bbf588eb9b4fddf0a38d2f3aaa6b9e6af5577e26e81ec812919",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+      "kind": "product",
+      "page_model": "GMC-2500-1A8",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500-1A8 | CASIO",
+      "sha256": "ff4572043b73af3a2aa2ed4d8275a7fcf24d87f2a0ab40abec5e8780cd0c5457",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+      "kind": "product",
+      "page_model": "GMC-2500-1A8",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500-1A8JF | CASIO",
+      "sha256": "8a443bd7de20f788d29a11d7b82e7cee6239b469239fcf58e812af8d7628767b",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+      "kind": "product",
+      "page_model": "GMC-2500G-9A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500G-9A | CASIO",
+      "sha256": "6e86aa6e541f6f028bc17b0ae8c571722fd402b8e60d306b0102c352c207f7e5",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+      "kind": "product",
+      "page_model": "GMC-2500G-9A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500G-9AJF | CASIO",
+      "sha256": "643504810ccf16c88b101b77a4061d986b4d851e9fc15ef848f545f60e25decb",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+      "kind": "product",
+      "page_model": "GMC-2500D-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500D-1A | CASIO",
+      "sha256": "efb61a63916ce421db1a47695c5864ac64c9115499a26411a11c8c355a378736",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+      "kind": "product",
+      "page_model": "GMC-2500D-1A",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500D-1AJF | CASIO",
+      "sha256": "29c6f9dffd7fa756f8113cd27eb2f3ca1baebd24207d8adc197af93ceb2e16ee",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+      "kind": "product",
+      "page_model": "GMC-2500D-1A2",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500D-1A2 | CASIO",
+      "sha256": "ff24e449905e79a5b1e5200cb2c16210b0465347f9b20741969c8e4fc960ac2f",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+      "kind": "product",
+      "page_model": "GMC-2500D-1A2",
+      "checked_at": "2026-12-07",
+      "status": 200,
+      "title": "GMC-2500D-1A2JF | CASIO",
+      "sha256": "27c827c7500269bdcff9f2cc97e3110a2ddb1eaeffedece5d9873b27b0f026da",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "source_references": [
+        "research/supplied-series2500-2026-12-07.json"
+      ]
     }
   ],
   "schema_version": 1,
@@ -177501,7 +177787,7 @@
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
     "selected_groups": 5134,
-    "checked_requests": 5895,
+    "checked_requests": 5913,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked."
   },
   "selection_history": [
@@ -178867,6 +179153,674 @@
       },
       "date": "2026-12-05",
       "reason": "Exact Charles Darwin product/support identity independently checked"
+    },
+    {
+      "key": "GAC25001A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "kind": "product",
+        "page_model": "GAC-2500-1A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:03:35.660243+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "sha256": "7f32714e496f52b11a23d09617e0e0fbd9a2c66d2d57a84e1b893cdb2d1b7d35",
+        "title": "GAC-2500-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "kind": "product",
+        "page_model": "GAC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-1A | CASIO",
+        "sha256": "a1b3e8ebd88d6dab321e863838c363430080069475ff795beb3040dcdbad3c19",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25001A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-1A/",
+        "kind": "product",
+        "page_model": "GAC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-1A | CASIO",
+        "sha256": "a1b3e8ebd88d6dab321e863838c363430080069475ff795beb3040dcdbad3c19",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-1A/",
+        "kind": "product",
+        "page_model": "GAC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-1AJF | CASIO",
+        "sha256": "48e20730db999e4bf3686dfa92f9a5a15db02b7cc08295e5d9e354ca4171389e",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25003A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "kind": "product",
+        "page_model": "GAC-2500-3A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.386902+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "sha256": "c853f7931b7487308044df89ac126586b876ad30eb9489495950ad6ef450256d",
+        "title": "GAC-2500-3A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "kind": "product",
+        "page_model": "GAC-2500-3A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-3A | CASIO",
+        "sha256": "1da8f2a46ae38c1b50c3ad813246622e135996950ecf85419b0fc7a69115b2a1",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25003A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-3A/",
+        "kind": "product",
+        "page_model": "GAC-2500-3A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-3A | CASIO",
+        "sha256": "1da8f2a46ae38c1b50c3ad813246622e135996950ecf85419b0fc7a69115b2a1",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-3A/",
+        "kind": "product",
+        "page_model": "GAC-2500-3A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-3AJF | CASIO",
+        "sha256": "7ecd1ce5421650673ec75a021289b171676c4c7fc31d6fe5a18fd80f6158f524",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25007A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "kind": "product",
+        "page_model": "GAC-2500-7A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.336787+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "sha256": "298ddb8c55330a89ef2911ee85fcd65c89d6c585832a5f54cc91da354812684b",
+        "title": "GAC-2500-7A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "kind": "product",
+        "page_model": "GAC-2500-7A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-7A | CASIO",
+        "sha256": "9ae7bdd33a98b8730f4e3c39d8b98f073d6cb0ab7558c35c381301b55b92a0a1",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25007A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-7A/",
+        "kind": "product",
+        "page_model": "GAC-2500-7A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-7A | CASIO",
+        "sha256": "9ae7bdd33a98b8730f4e3c39d8b98f073d6cb0ab7558c35c381301b55b92a0a1",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-7A/",
+        "kind": "product",
+        "page_model": "GAC-2500-7A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-7AJF | CASIO",
+        "sha256": "abb1fb60e84fb39f18f3519bf662e38a83cddae672741ab81b80c9d1258542d0",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25009A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "kind": "product",
+        "page_model": "GAC-2500-9A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.215907+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "sha256": "db1192d5a190f63cb3a1578685773100def12deaa4f20899c354e5bd3a2f0b32",
+        "title": "GAC-2500-9A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "kind": "product",
+        "page_model": "GAC-2500-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-9A | CASIO",
+        "sha256": "dd5c4bb0a4b060c6f1d20c72678e4f696f50e0b304b0ef670ff9462707126429",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GAC25009A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GAC-2500-9A/",
+        "kind": "product",
+        "page_model": "GAC-2500-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-9A | CASIO",
+        "sha256": "dd5c4bb0a4b060c6f1d20c72678e4f696f50e0b304b0ef670ff9462707126429",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GAC-2500-9A/",
+        "kind": "product",
+        "page_model": "GAC-2500-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GAC-2500-9AJF | CASIO",
+        "sha256": "1ed731705b3440565fdecb8f5852bcc6c015573bf71039d92b955906fadd9ac1",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC25001A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A",
+        "source_references": [
+          "research/casio-master-research-2026-11-16.json",
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:03:35.266943+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "sha256": "736f2e2bcbb06b5023962b296d29482a54269ad2c3a8bad462efc57ae79ea485",
+        "title": "GMC-2500-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1A | CASIO",
+        "sha256": "0e467ca438c0c799c353f0f0d605de53046d20024beacc86960834346108231e",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC25001A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1A | CASIO",
+        "sha256": "0e467ca438c0c799c353f0f0d605de53046d20024beacc86960834346108231e",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1AJF | CASIO",
+        "sha256": "061bf273e3666bbf588eb9b4fddf0a38d2f3aaa6b9e6af5577e26e81ec812919",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC25001A8",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A8",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.115890+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "sha256": "77bce46184deee6d469ce5e32236e2519db7984d237a11faeaf112c2b343270e",
+        "title": "GMC-2500-1A8 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A8",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1A8 | CASIO",
+        "sha256": "ff4572043b73af3a2aa2ed4d8275a7fcf24d87f2a0ab40abec5e8780cd0c5457",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC25001A8",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500-1A8/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A8",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1A8 | CASIO",
+        "sha256": "ff4572043b73af3a2aa2ed4d8275a7fcf24d87f2a0ab40abec5e8780cd0c5457",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500-1A8/",
+        "kind": "product",
+        "page_model": "GMC-2500-1A8",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500-1A8JF | CASIO",
+        "sha256": "8a443bd7de20f788d29a11d7b82e7cee6239b469239fcf58e812af8d7628767b",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500G9A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "kind": "product",
+        "page_model": "GMC-2500G-9A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.065905+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "sha256": "5251da58266912d588b7063d7bfdc28bc2b87ef852619dafe44eff999640e6d4",
+        "title": "GMC-2500G-9A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "kind": "product",
+        "page_model": "GMC-2500G-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500G-9A | CASIO",
+        "sha256": "6e86aa6e541f6f028bc17b0ae8c571722fd402b8e60d306b0102c352c207f7e5",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500G9A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500G-9A/",
+        "kind": "product",
+        "page_model": "GMC-2500G-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500G-9A | CASIO",
+        "sha256": "6e86aa6e541f6f028bc17b0ae8c571722fd402b8e60d306b0102c352c207f7e5",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500G-9A/",
+        "kind": "product",
+        "page_model": "GMC-2500G-9A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500G-9AJF | CASIO",
+        "sha256": "643504810ccf16c88b101b77a4061d986b4d851e9fc15ef848f545f60e25decb",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500D1A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A",
+        "source_references": [
+          "research/casio-master-research-2026-11-16.json",
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:03:35.564889+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "sha256": "de57eb85b9522c63533d2dff9f7c556b3109399d3959950199f58cea53a9d01a",
+        "title": "GMC-2500D-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1A | CASIO",
+        "sha256": "efb61a63916ce421db1a47695c5864ac64c9115499a26411a11c8c355a378736",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500D1A",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1A | CASIO",
+        "sha256": "efb61a63916ce421db1a47695c5864ac64c9115499a26411a11c8c355a378736",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1AJF | CASIO",
+        "sha256": "29c6f9dffd7fa756f8113cd27eb2f3ca1baebd24207d8adc197af93ceb2e16ee",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500D1A2",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A2",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:23.165904+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "sha256": "1b0aa8a75d75e512c1e40531ac23c2eb2a3aef73d2394228bdb5377dee1eaca1",
+        "title": "GMC-2500D-1A2 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      },
+      "new": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A2",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1A2 | CASIO",
+        "sha256": "ff24e449905e79a5b1e5200cb2c16210b0465347f9b20741969c8e4fc960ac2f",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
+    },
+    {
+      "key": "GMC2500D1A2",
+      "previous": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GMC-2500D-1A2/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A2",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1A2 | CASIO",
+        "sha256": "ff24e449905e79a5b1e5200cb2c16210b0465347f9b20741969c8e4fc960ac2f",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "new": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GMC-2500D-1A2/",
+        "kind": "product",
+        "page_model": "GMC-2500D-1A2",
+        "checked_at": "2026-12-07",
+        "status": 200,
+        "title": "GMC-2500D-1A2JF | CASIO",
+        "sha256": "27c827c7500269bdcff9f2cc97e3110a2ddb1eaeffedece5d9873b27b0f026da",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-series2500-2026-12-07.json"
+        ]
+      },
+      "date": "2026-12-07",
+      "reason": "Individually checked2500product page"
     }
   ]
 }

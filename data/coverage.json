@@ -1,8 +1,8 @@
 {
-  "models": 2752,
+  "models": 2761,
   "modules": 287,
   "facts_by_status": {
-    "pending_review": 12556,
+    "pending_review": 12630,
     "verified": 33
   },
   "models_by_series": {
@@ -28,7 +28,7 @@
     "Pro Trek": 87,
     "Sea-Pathfinder": 4,
     "Sheen": 15,
-    "Unclassified": 1119,
+    "Unclassified": 1128,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -6959,7 +6959,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GAC-2500-1A": [
+    "GAC-2500-1AJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -6967,7 +6967,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GAC-2500-3A": [
+    "GAC-2500-3AJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -6975,7 +6975,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GAC-2500-7A": [
+    "GAC-2500-7AJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -6983,7 +6983,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "GAC-2500-9A": [
+    "GAC-2500-9AJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -8720,6 +8720,46 @@
       "water_resistance_rating"
     ],
     "GMA-S2200M-7AJF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GMC-2500-1A8JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GMC-2500-1AJF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GMC-2500D-1A2JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GMC-2500D-1AJF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GMC-2500G-9AJF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -20067,6 +20107,10 @@
     "GA-V01SKE-8AJF",
     "GA2100BCE-1A",
     "GA700BCE-1A",
+    "GAC-2500-1AJF",
+    "GAC-2500-3AJF",
+    "GAC-2500-7AJF",
+    "GAC-2500-9AJF",
     "GAW-100B-1A2JF",
     "GAX-100A-7AJF",
     "GAX-100B-1AJF",
@@ -20283,6 +20327,11 @@
     "GMA-S2140RX-7AJR",
     "GMA-S2200-1AJF",
     "GMA-S2200M-7AJF",
+    "GMC-2500-1A8JF",
+    "GMC-2500-1AJF",
+    "GMC-2500D-1A2JF",
+    "GMC-2500D-1AJF",
+    "GMC-2500G-9AJF",
     "GMC-B2100AD-2AJF",
     "GMC-B2100D-1AJF",
     "GMC-B2100Y-1AJF",
@@ -21405,10 +21454,6 @@
     "G-B001RG-4JR": "3519",
     "G-B001SF-7": "3519",
     "G-B001SF-7JR": "3519",
-    "GAC-2500-1A": "5757",
-    "GAC-2500-3A": "5757",
-    "GAC-2500-7A": "5757",
-    "GAC-2500-9A": "5757",
     "GBX-H5600-1": "3586",
     "GBX-H5600-2": "3586",
     "GBX-H5600KI-5": "3586",
@@ -21422,11 +21467,6 @@
     "GM-301": "222",
     "GM-40": "245",
     "GM-50": "222",
-    "GMC-2500-1A": "5757",
-    "GMC-2500-1A8": "5757",
-    "GMC-2500D-1A": "5757",
-    "GMC-2500D-1A2": "5757",
-    "GMC-2500G-9A": "5757",
     "GMW-B5000-1": "3459",
     "GMW-B5000BPC-1": "3539",
     "GMW-B5000BT-1": "3539",
@@ -22725,6 +22765,10 @@
     "GA-V01SKE-8AJF",
     "GA2100BCE-1A",
     "GA700BCE-1A",
+    "GAC-2500-1AJF",
+    "GAC-2500-3AJF",
+    "GAC-2500-7AJF",
+    "GAC-2500-9AJF",
     "GAW-100B-1A2JF",
     "GAX-100A-7AJF",
     "GAX-100B-1AJF",
@@ -22941,6 +22985,11 @@
     "GMA-S2140RX-7AJR",
     "GMA-S2200-1AJF",
     "GMA-S2200M-7AJF",
+    "GMC-2500-1A8JF",
+    "GMC-2500-1AJF",
+    "GMC-2500D-1A2JF",
+    "GMC-2500D-1AJF",
+    "GMC-2500G-9AJF",
     "GMC-B2100AD-2AJF",
     "GMC-B2100D-1AJF",
     "GMC-B2100Y-1AJF",
@@ -23840,8 +23889,8 @@
     "accuracy_condition": 104,
     "accuracy_seconds_per_month": 153,
     "alarm_count": 115,
-    "battery_cell": 35,
-    "battery_runtime": 37,
+    "battery_cell": 36,
+    "battery_runtime": 38,
     "calendar": 149,
     "catalog_1983_evidence": 29,
     "catalog_2011_associations": 48,
@@ -23861,10 +23910,11 @@
     "radio_reception": 32,
     "rangeman_3410_evidence": 1,
     "research_pdf_evidence": 3,
+    "series2500_evidence": 1,
     "series_pdf_evidence": 15,
     "snooze_alarm": 42,
     "stopwatch": 85,
-    "supplied_module_specifications": 13,
+    "supplied_module_specifications": 14,
     "thermometer": 3,
     "tide_moon": 1,
     "timer": 59,
@@ -23882,11 +23932,11 @@
     "7": 13,
     "8": 16,
     "9": 11,
-    "10": 20,
+    "10": 19,
     "11": 11,
     "12": 12,
     "13": 2,
-    "14": 2,
+    "14": 3,
     "15": 3,
     "16": 1,
     "19": 1,

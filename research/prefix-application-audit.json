@@ -289,10 +289,13 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "D",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",
@@ -308,10 +311,14 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "D",
-        "1A2"
+        "1",
+        "A",
+        "2"
       ],
       "supplied_tokens": [
         "GMC",
@@ -327,9 +334,12 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",
@@ -344,9 +354,13 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
-        "1A8"
+        "1",
+        "A",
+        "8"
       ],
       "supplied_tokens": [
         "GMC",
@@ -361,10 +375,13 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "G",
-        "9A"
+        "9",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",
@@ -380,9 +397,12 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -397,9 +417,12 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "3A"
+        "3",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -414,9 +437,12 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "7A"
+        "7",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -431,9 +457,12 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "9A"
+        "9",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -9903,9 +9932,12 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -9920,9 +9952,12 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "3A"
+        "3",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -9937,9 +9972,12 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "7A"
+        "7",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -9954,9 +9992,12 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GAC",
+        "G",
+        "A",
+        "C",
         "2500",
-        "9A"
+        "9",
+        "A"
       ],
       "supplied_tokens": [
         "GAC",
@@ -12771,9 +12812,12 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",
@@ -12788,9 +12832,13 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
-        "1A8"
+        "1",
+        "A",
+        "8"
       ],
       "supplied_tokens": [
         "GMC",
@@ -12805,10 +12853,13 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "D",
-        "1A"
+        "1",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",
@@ -12824,10 +12875,14 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "D",
-        "1A2"
+        "1",
+        "A",
+        "2"
       ],
       "supplied_tokens": [
         "GMC",
@@ -12843,10 +12898,13 @@
       "status": "superseded_by_current_master",
       "recognized": true,
       "visible_tokens": [
-        "GMC",
+        "G",
+        "M",
+        "C",
         "2500",
         "G",
-        "9A"
+        "9",
+        "A"
       ],
       "supplied_tokens": [
         "GMC",

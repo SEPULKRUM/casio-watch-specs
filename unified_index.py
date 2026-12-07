@@ -76,6 +76,10 @@ def build(root=Path('.')):
             for identifier in [row['model'],*row['aliases']]:category_resolutions[identifier]='watch'
     darwin_path=root/'research/supplied-charles-darwin-2026-12-05.json'
     if darwin_path.exists():category_resolutions.update(load(darwin_path).get('category_resolutions',dict.fromkeys(load(darwin_path)['models'],'watch')))
+    series2500_path=root/'research/supplied-series2500-2026-12-07.json'
+    if series2500_path.exists():
+        for row in load(series2500_path)['variants']:
+            for identifier in [row['model'],*row['aliases']]:category_resolutions[identifier]='watch'
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path

@@ -31,8 +31,8 @@ test('case-source and module filters retain source semantics',()=>{
  const row=searchMaster(note,'GWF-D1000BC-1').rows.find(r=>r.row.model_id==='GWF-D1000BC-1');
  assert.equal(expandMasterModel(note,row.row).weight_g,'181');
 });
-test('only the supplied GAC family is added; raw labels do not create letter meanings',()=>{
- const r=decodeModel('GAC-2500-1A',null,merged);assert.equal(r.prefix,'GAC');assert.match(r.segments[0].description,/pending independent review/);
+test('scoped 2500 evidence explains known GAC letters while raw labels do not create meanings',()=>{
+ const r=decodeModel('GAC-2500-1A',null,merged);assert.equal(r.prefix,'GAC');assert.deepEqual(r.segments.slice(0,4).map(s=>s.token),['G','A','C','2500']);assert.equal(r.segments.find(s=>s.token==='C').status,'Inferred');assert.match(r.segments.find(s=>s.token==='C').description,/not an official universal/);
  assert.equal(masterCategory(note,{model_id:'<script>1</script>'}),'unresolved');
  assert.throws(()=>validateMaster({...note,models:[...note.models,note.models[0]]}));
  const unknown=expandMasterModel(note,note.models[0]);assert.equal(unknown.weight_g,'');assert.equal(unknown.case_height_mm,'');
