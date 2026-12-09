@@ -56,7 +56,12 @@ class HistoricalCatalogTests(unittest.TestCase):
         self.assertTrue(catalog.field_value(self.data['modules']['79'],'catalog_features'))
 
     def test_csv_and_supplement_keep_historical_evidence(self):
-        rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        previous_limit=csv.field_size_limit()
+        try:
+         csv.field_size_limit(16 * 1024 * 1024)
+         rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        finally:
+         csv.field_size_limit(previous_limit)
         row=next(r for r in rows if r['model']=='GM-40')
         self.assertIn('Pyramid',row['catalog_description'])
         self.assertEqual(row['catalog_year'],'1982')

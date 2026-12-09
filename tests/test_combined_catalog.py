@@ -70,7 +70,12 @@ class CombinedCatalogTests(unittest.TestCase):
         self.assertEqual(before,lib)
         for id,scope in [('OCW-T5000','family_label_only_not_exact_variant'),('DW-290T','reported_identifier_verification_incomplete'),('GWR-B3000-1AJF','supplied_regional_or_short_alias_not_additional_variant')]:
             self.assertTrue(any(o.get('reading_scope')==scope for o in lib['models'][id]['observations']))
-        csvrows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        previous_limit=csv.field_size_limit()
+        try:
+            csv.field_size_limit(16 * 1024 * 1024)
+            csvrows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        finally:
+            csv.field_size_limit(previous_limit)
         awg=next(r for r in csvrows if r['model']=='AWG-M520UA-1EJR')
         self.assertIn('13.1',awg['reported_measurements']);self.assertIn('15.3',awg['reported_measurements'])
 

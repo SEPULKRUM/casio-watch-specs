@@ -82517,20 +82517,21 @@
       "accepted": true
     },
     "GWRB3000SC1A": {
-      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
       "status": 200,
-      "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
-      "title": "GWR-B3000SC-1AJR | CASIO",
-      "kind": "product",
-      "page_model": "GWR-B3000SC-1A",
-      "checked_at": "2026-12-01",
-      "source_references": [
-        "research/supplied-2026-master-corrections-2026-11-17.json"
-      ],
+      "final_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+      "sha256": "a868cd70504da0e473520cff40e7a2df18a07e7df6b117dc61a9478e8410c606",
+      "title": "GWR-B3000SC-1A | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
+      "checked_at": "2026-12-09",
+      "page_model": "GWR-B3000SC-1A",
+      "kind": "product",
       "accepted": true,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/"
+      ]
     },
     "GAB2100DF1A": {
       "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100DF-1A/",
@@ -82565,35 +82566,37 @@
       ]
     },
     "GWB5600CDF4": {
-      "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
       "status": 200,
-      "title": "GW-B5600CDF-4JR | CASIO",
-      "sha256": "e17059b5466127286d90d962cd1e75c88cb7cce3353c2c7a59fcb08e50573b3d",
-      "kind": "product",
-      "page_model": "GW-B5600CDF-4",
-      "checked_at": "2026-12-05",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "sha256": "7768a11bfa022448c9adfa221af96fafcc20eec42aac8de1877f3bc9a6be9a94",
+      "title": "GW-B5600CDF-4 | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GW-B5600CDF-4",
+      "kind": "product",
       "accepted": true,
       "source_references": [
-        "research/supplied-charles-darwin-2026-12-05.json"
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/"
       ]
     },
     "GAB2100CDF2A": {
-      "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
       "status": 200,
-      "title": "GA-B2100CDF-2AJR | CASIO",
-      "sha256": "6f70313550d41ffa6c7695edc99dc591e661cc608bdbfcdf575bb9bc5e2c1447",
-      "kind": "product",
-      "page_model": "GA-B2100CDF-2A",
-      "checked_at": "2026-12-05",
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "sha256": "cf18b88e3e408fd3cf758c5ad70f351440ed8a9a8a270954866945dec40102df",
+      "title": "GA-B2100CDF-2A | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GA-B2100CDF-2A",
+      "kind": "product",
       "accepted": true,
       "source_references": [
-        "research/supplied-charles-darwin-2026-12-05.json"
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/"
       ]
     },
     "AW500D2ET": {
@@ -82690,6 +82693,482 @@
       "accepted": true,
       "source_references": [
         "research/supplied-charles-darwin-2026-12-05.json"
+      ]
+    },
+    "GBM2100LXB1A2": {
+      "url": "https://www.casio.com/us/watches/gshock/product.GBM-2100LXB-1A2/",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/gshock/product.GBM-2100LXB-1A2/",
+      "sha256": "e3163e75601f18e2d14fa6ed00c4fa8c285546671cb1477c3e99b66cd65a69d4",
+      "title": "GBM2100LXB-1A2 | G-SHOCK G-STEEL Black | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GBM-2100LXB-1A2",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/us/watches/gshock/product.GBM-2100LXB-1A2/"
+      ]
+    },
+    "CRW002D1A": {
+      "url": "https://www.casio.com/us/watches/casio/product.CRW-002D-1A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.CRW-002D-1A/",
+      "sha256": "84c89fa70c1c639c2b7007011694c44811920b4ebcb05950bb36d2b9cc77c0c0",
+      "title": "CRW002D-1A | CASIO RING WATCH Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "CRW-002D-1A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/us/watches/casio/product.CRW-002D-1A/"
+      ]
+    },
+    "BGA101A": {
+      "url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-1A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-1A/",
+      "sha256": "80691f01f7b264455a3b4a709081414a013ed3fefaeee453585453a3483fefc5",
+      "title": "BGA-10-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "BGA-10-1A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/babyg/product.BGA-10-1A/"
+      ]
+    },
+    "BGA107A1": {
+      "url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-7A1/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-7A1/",
+      "sha256": "ba3cb108ea7b24b1255324dbaf364526e61ad31211858bcce0bd759835eb7002",
+      "title": "BGA-10-7A1 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "BGA-10-7A1",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/babyg/product.BGA-10-7A1/"
+      ]
+    },
+    "MTS120D1AV": {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-1AV/",
+      "sha256": "bdfcd21bce5621c0c4eae9f6092a0552f40414f50460f34dfc7622615ae9fe3d",
+      "title": "MTS-120D-1AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "MTS-120D-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/ph/watches/casio/product.MTS-120D-1AV/"
+      ]
+    },
+    "MTS120D2AV": {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-2AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-2AV/",
+      "sha256": "cfb1bb6c0d25a7f5e3c707c2fde7b28b7b912dd579396bf48c7ea32be3b8213d",
+      "title": "MTS-120D-2AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "MTS-120D-2AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/ph/watches/casio/product.MTS-120D-2AV/"
+      ]
+    },
+    "MTS120D7AV": {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-7AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-7AV/",
+      "sha256": "f10ad8e4154cd90a85506a5002659286033a2371fb2c62363f58def2bc0eb0b3",
+      "title": "MTS-120D-7AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "MTS-120D-7AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/ph/watches/casio/product.MTS-120D-7AV/"
+      ]
+    },
+    "W221HD1AV": {
+      "url": "https://www.casio.com/uk/watches/casio/product.W-221HD-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.W-221HD-1AV/",
+      "sha256": "b822440f129a63a322d227c692e8a5662b2a0b2b6643ff7f00ad63bc3b66c9c9",
+      "title": "W-221HD-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "W-221HD-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/uk/watches/casio/product.W-221HD-1AV/"
+      ]
+    },
+    "LF40W1A": {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-1A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-1A/",
+      "sha256": "46f963f147a167cb6ebac7188d2f6f43bd934396bafbee125b7839bf0739c5ee",
+      "title": "LF-40W-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "LF-40W-1A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.LF-40W-1A/"
+      ]
+    },
+    "LF40W2A": {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-2A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-2A/",
+      "sha256": "e9a09e5c1dc5e1b211c7778fb6eb556484c3bbca60777324a5d5c8b9d21f4cc7",
+      "title": "LF-40W-2A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "LF-40W-2A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.LF-40W-2A/"
+      ]
+    },
+    "LF40W8A": {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-8A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-8A/",
+      "sha256": "f6b33ad0cfb61654cfd26ade83b41043ab748620eca6548eb789710e53bc8ab3",
+      "title": "LF-40W-8A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "LF-40W-8A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.LF-40W-8A/"
+      ]
+    },
+    "AQ240E1A": {
+      "url": "https://www.casio.com/us/watches/casio/product.AQ-240E-1A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AQ-240E-1A/",
+      "sha256": "8a05c62339d28f28d9a6f1b5beb0ef63c01ea806f42c377ce4de30d48103252c",
+      "title": "AQ240E-1A | CASIO VINTAGE Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AQ-240E-1A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/us/watches/casio/product.AQ-240E-1A/"
+      ]
+    },
+    "AQ240E2A2": {
+      "url": "https://www.casio.com/us/watches/casio/product.AQ-240E-2A2/",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AQ-240E-2A2/",
+      "sha256": "005ffc9a67835f68830e7ef7ae5d4ef3999513461f62e0115e8c8c46881db685",
+      "title": "AQ240E-2A2 | CASIO VINTAGE Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AQ-240E-2A2",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/us/watches/casio/product.AQ-240E-2A2/"
+      ]
+    },
+    "GBM2100CXG9A": {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GBM-2100CXG-9A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GBM-2100CXG-9A/",
+      "sha256": "b0b17845aec511d321662e9705c4d882882f877aa1b6c96dd5cb0f3cd9b77389",
+      "title": "GBM-2100CXG-9A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GBM-2100CXG-9A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/gshock/product.GBM-2100CXG-9A/"
+      ]
+    },
+    "GM2110HDN8A": {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GM-2110HDN-8A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GM-2110HDN-8A/",
+      "sha256": "e7ee3605e27e9700b4a8ce713a685196090c5746c5ced9f4aa0f2687e8c36364",
+      "title": "GM-2110HDN-8A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GM-2110HDN-8A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/gshock/product.GM-2110HDN-8A/"
+      ]
+    },
+    "DW5600CLOT262": {
+      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600CLOT26-2/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600CLOT26-2/",
+      "sha256": "deaa3e7f99b403bb8edd60752d8080b943b940a776017927cdfaf76f5cdc507d",
+      "title": "DW-5600CLOT26-2 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "DW-5600CLOT26-2",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/gshock/product.DW-5600CLOT26-2/"
+      ]
+    },
+    "GM5600HT261": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600HT26-1/",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600HT26-1/",
+      "sha256": "00c811e1e3f4249ca24dc53ede5d7d0538e3b04285216d56d03177c60d2b1db5",
+      "title": "GM-5600HT26-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GM-5600HT26-1",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/jp/watches/gshock/product.GM-5600HT26-1/"
+      ]
+    },
+    "GM5600JB9": {
+      "url": "https://www.casio.com/us/watches/gshock/product.GM-5600JB-9/",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/gshock/product.GM-5600JB-9/",
+      "sha256": "78065ece886342ff7f0836b348e4a51aaba233b3dd0da9e55af316decfdda86d",
+      "title": "GM5600JB-9 | G-SHOCK G-STEEL Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "GM-5600JB-9",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/us/watches/gshock/product.GM-5600JB-9/"
+      ]
+    },
+    "AMW9101AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-910-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-910-1AV/",
+      "sha256": "782219b586391a4e83859e5e6cede7c4de9d07c07b8b0b1d1df0bcea076551a1",
+      "title": "AMW-910-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AMW-910-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.AMW-910-1AV/"
+      ]
+    },
+    "AMW910D1AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-910D-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-910D-1AV/",
+      "sha256": "1a7e882a8b6ced10c42f54861a538fd09b38069f147640fee1457ff7a6a619da",
+      "title": "AMW-910D-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AMW-910D-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.AMW-910D-1AV/"
+      ]
+    },
+    "AMW920D1AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-920D-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-920D-1AV/",
+      "sha256": "22f0debbfd2b6771dbb5b2eced1482d6415c8922eb9f230e92147725066b82bd",
+      "title": "AMW-920D-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AMW-920D-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.AMW-920D-1AV/"
+      ]
+    },
+    "AMW920L1AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-920L-1AV/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-920L-1AV/",
+      "sha256": "019039f8f3bfa05d484328147ca1671e928ea1fdae3c187f0492b826c1fbf556",
+      "title": "AMW-920L-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "AMW-920L-1AV",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.AMW-920L-1AV/"
+      ]
+    },
+    "A1000SG9": {
+      "url": "https://www.casio.com/intl/watches/casio/product.A1000SG-9/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.A1000SG-9/",
+      "sha256": "9eef6674fbc70b3113b22b48f0fe4698159cb153ae01855bcd02e775793c3abd",
+      "title": "A1000SG-9 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "A1000SG-9",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.A1000SG-9/"
+      ]
+    },
+    "A1000SR5": {
+      "url": "https://www.casio.com/intl/watches/casio/product.A1000SR-5/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.A1000SR-5/",
+      "sha256": "90d706444ff07c57914d93ba5c040c3b4fd259a8c7805c67d7c3fc6e4ea36ab7",
+      "title": "A1000SR-5 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "A1000SR-5",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/casio/product.A1000SR-5/"
+      ]
+    },
+    "EFR109D1A": {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-1A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-1A/",
+      "sha256": "bccbb53b57be412caa4d8e05dde5b1341af36be49ae6aa612063c21306d3dfde",
+      "title": "EFR-109D-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "EFR-109D-1A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/edifice/product.EFR-109D-1A/"
+      ]
+    },
+    "EFR109D2A": {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-2A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-2A/",
+      "sha256": "d5a20fd287f588980b15a3abce4c7b4dc14e68533b917e6037bdfc8845da91ba",
+      "title": "EFR-109D-2A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "EFR-109D-2A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/edifice/product.EFR-109D-2A/"
+      ]
+    },
+    "EFR109D3A": {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-3A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-3A/",
+      "sha256": "015d2b39e90e143b74068892898452b7e4e23cb5780423ff233ad4f75dc87e07",
+      "title": "EFR-109D-3A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "EFR-109D-3A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/edifice/product.EFR-109D-3A/"
+      ]
+    },
+    "EFR109L7A": {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/",
+      "sha256": "356c1b01b0d4dbc22e4dbd3c79ba30075db6dfe4fe8370e83d02ef363035ff9e",
+      "title": "EFR-109L-7A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "page_model": "EFR-109L-7A",
+      "kind": "product",
+      "accepted": true,
+      "source_references": [
+        "research/supplied-novdec2026-2026-12-08.json",
+        "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/"
       ]
     }
   },
@@ -177577,6 +178056,643 @@
       "source_references": [
         "research/supplied-series2500-2026-12-07.json"
       ]
+    },
+    {
+      "url": "https://www.casio.com/us/watches/gshock/product.GBM-2100LXB-1A2/",
+      "kind": "product",
+      "page_model": "GBM-2100LXB-1A2",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/gshock/product.GBM-2100LXB-1A2/",
+      "sha256": "e3163e75601f18e2d14fa6ed00c4fa8c285546671cb1477c3e99b66cd65a69d4",
+      "title": "GBM2100LXB-1A2 | G-SHOCK G-STEEL Black | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.CRW-002D-1A/",
+      "kind": "product",
+      "page_model": "CRW-002D-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.CRW-002D-1A/",
+      "sha256": "84c89fa70c1c639c2b7007011694c44811920b4ebcb05950bb36d2b9cc77c0c0",
+      "title": "CRW002D-1A | CASIO RING WATCH Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/casio/product.CRW-002D-1A/",
+      "kind": "product",
+      "page_model": "CRW-002D-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/casio/product.CRW-002D-1A/",
+      "sha256": "03bb13dffedefca7e592aa351e5fd9f63a8e5f94ecd4da7e0dc999d6cf6311e2",
+      "title": "CRW-002D-1AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-1A/",
+      "kind": "product",
+      "page_model": "BGA-10-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-1A/",
+      "sha256": "80691f01f7b264455a3b4a709081414a013ed3fefaeee453585453a3483fefc5",
+      "title": "BGA-10-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-7A1/",
+      "kind": "product",
+      "page_model": "BGA-10-7A1",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/babyg/product.BGA-10-7A1/",
+      "sha256": "ba3cb108ea7b24b1255324dbaf364526e61ad31211858bcce0bd759835eb7002",
+      "title": "BGA-10-7A1 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-1AV/",
+      "kind": "product",
+      "page_model": "MTS-120D-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-1AV/",
+      "sha256": "bdfcd21bce5621c0c4eae9f6092a0552f40414f50460f34dfc7622615ae9fe3d",
+      "title": "MTS-120D-1AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-2AV/",
+      "kind": "product",
+      "page_model": "MTS-120D-2AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-2AV/",
+      "sha256": "cfb1bb6c0d25a7f5e3c707c2fde7b28b7b912dd579396bf48c7ea32be3b8213d",
+      "title": "MTS-120D-2AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-7AV/",
+      "kind": "product",
+      "page_model": "MTS-120D-7AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/ph/watches/casio/product.MTS-120D-7AV/",
+      "sha256": "f10ad8e4154cd90a85506a5002659286033a2371fb2c62363f58def2bc0eb0b3",
+      "title": "MTS-120D-7AV | CASIO PHILIPPINES",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/casio/product.W-221HD-1AV/",
+      "kind": "product",
+      "page_model": "W-221HD-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.W-221HD-1AV/",
+      "sha256": "b822440f129a63a322d227c692e8a5662b2a0b2b6643ff7f00ad63bc3b66c9c9",
+      "title": "W-221HD-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-1A/",
+      "kind": "product",
+      "page_model": "LF-40W-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-1A/",
+      "sha256": "46f963f147a167cb6ebac7188d2f6f43bd934396bafbee125b7839bf0739c5ee",
+      "title": "LF-40W-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-2A/",
+      "kind": "product",
+      "page_model": "LF-40W-2A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-2A/",
+      "sha256": "e9a09e5c1dc5e1b211c7778fb6eb556484c3bbca60777324a5d5c8b9d21f4cc7",
+      "title": "LF-40W-2A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.LF-40W-8A/",
+      "kind": "product",
+      "page_model": "LF-40W-8A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.LF-40W-8A/",
+      "sha256": "f6b33ad0cfb61654cfd26ade83b41043ab748620eca6548eb789710e53bc8ab3",
+      "title": "LF-40W-8A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.AQ-240E-1A/",
+      "kind": "product",
+      "page_model": "AQ-240E-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AQ-240E-1A/",
+      "sha256": "8a05c62339d28f28d9a6f1b5beb0ef63c01ea806f42c377ce4de30d48103252c",
+      "title": "AQ240E-1A | CASIO VINTAGE Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/ca-en/watches/casio/product.AQ-240E-1A/",
+      "kind": "product",
+      "page_model": "AQ-240E-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/ca-en/watches/casio/product.AQ-240E-1A/",
+      "sha256": "3bacbeb9d21773f3d9038abbb9133b98700fabf0b3f04774eea2d787d1e4d590",
+      "title": "AQ-240E-1A | CASIO VINTAGE Silver | CASIO CANADA",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.AQ-240E-2A2/",
+      "kind": "product",
+      "page_model": "AQ-240E-2A2",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AQ-240E-2A2/",
+      "sha256": "005ffc9a67835f68830e7ef7ae5d4ef3999513461f62e0115e8c8c46881db685",
+      "title": "AQ240E-2A2 | CASIO VINTAGE Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/ca-en/watches/casio/product.AQ-240E-2A2/",
+      "kind": "product",
+      "page_model": "AQ-240E-2A2",
+      "status": 200,
+      "final_url": "https://www.casio.com/ca-en/watches/casio/product.AQ-240E-2A2/",
+      "sha256": "c90e1b16fb116cea3c2e10976ec7c9d01db5a24a284bb6178e9960638fddb794",
+      "title": "AQ-240E-2A2 | CASIO VINTAGE Silver | CASIO CANADA",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GBM-2100CXG-9A/",
+      "kind": "product",
+      "page_model": "GBM-2100CXG-9A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GBM-2100CXG-9A/",
+      "sha256": "b0b17845aec511d321662e9705c4d882882f877aa1b6c96dd5cb0f3cd9b77389",
+      "title": "GBM-2100CXG-9A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GBM-2100CXG-9A/",
+      "kind": "product",
+      "page_model": "GBM-2100CXG-9A",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GBM-2100CXG-9A/",
+      "sha256": "4bc1b16a42afee6e2ba409e53d2cda437bbc6c7611b4fec0e548e4facfad829e",
+      "title": "GBM-2100CXG-9AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GM-2110HDN-8A/",
+      "kind": "product",
+      "page_model": "GM-2110HDN-8A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GM-2110HDN-8A/",
+      "sha256": "e7ee3605e27e9700b4a8ce713a685196090c5746c5ced9f4aa0f2687e8c36364",
+      "title": "GM-2110HDN-8A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-2110HDN-8A/",
+      "kind": "product",
+      "page_model": "GM-2110HDN-8A",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-2110HDN-8A/",
+      "sha256": "646b33dbaf92c3376224f3cca85f5856c137854bcf36fa1a72e3cf8293863a07",
+      "title": "GM-2110HDN-8AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600CLOT26-2/",
+      "kind": "product",
+      "page_model": "DW-5600CLOT26-2",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600CLOT26-2/",
+      "sha256": "deaa3e7f99b403bb8edd60752d8080b943b940a776017927cdfaf76f5cdc507d",
+      "title": "DW-5600CLOT26-2 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GM-5600HT26-1/",
+      "kind": "support",
+      "page_model": "GM-5600HT26-1",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GM-5600HT26-1/",
+      "sha256": "74ff2fc4c8fc3ba82266e04180f696beb719bc183a0feee23a154047d30b45f9",
+      "title": "GM-5600HT26-1JRサポートページ | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/",
+      "kind": "product",
+      "page_model": "GWR-B3000SC-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/",
+      "sha256": "ffe1caa3d42900c2b55b5b13f888fae15196c1ca0c0780debebde5266800df76",
+      "title": "GWR-B3000SC-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "kind": "product",
+      "page_model": "GWR-B3000SC-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+      "sha256": "a1e0c59df1de971cb14bdbb26333295ca452998b512caa3b33dfc4722c0231e7",
+      "title": "GWR-B3000SC-1AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "kind": "product",
+      "page_model": "GW-B5600CDF-4",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GW-B5600CDF-4/",
+      "sha256": "7768a11bfa022448c9adfa221af96fafcc20eec42aac8de1877f3bc9a6be9a94",
+      "title": "GW-B5600CDF-4 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "kind": "product",
+      "page_model": "GA-B2100CDF-2A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GA-B2100CDF-2A/",
+      "sha256": "cf18b88e3e408fd3cf758c5ad70f351440ed8a9a8a270954866945dec40102df",
+      "title": "GA-B2100CDF-2A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/gshock/product.GM-5600JB-9/",
+      "kind": "product",
+      "page_model": "GM-5600JB-9",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/gshock/product.GM-5600JB-9/",
+      "sha256": "78065ece886342ff7f0836b348e4a51aaba233b3dd0da9e55af316decfdda86d",
+      "title": "GM5600JB-9 | G-SHOCK G-STEEL Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-910-1AV/",
+      "kind": "product",
+      "page_model": "AMW-910-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-910-1AV/",
+      "sha256": "782219b586391a4e83859e5e6cede7c4de9d07c07b8b0b1d1df0bcea076551a1",
+      "title": "AMW-910-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-910D-1AV/",
+      "kind": "product",
+      "page_model": "AMW-910D-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-910D-1AV/",
+      "sha256": "1a7e882a8b6ced10c42f54861a538fd09b38069f147640fee1457ff7a6a619da",
+      "title": "AMW-910D-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-920D-1AV/",
+      "kind": "product",
+      "page_model": "AMW-920D-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-920D-1AV/",
+      "sha256": "22f0debbfd2b6771dbb5b2eced1482d6415c8922eb9f230e92147725066b82bd",
+      "title": "AMW-920D-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.AMW-920L-1AV/",
+      "kind": "product",
+      "page_model": "AMW-920L-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AMW-920L-1AV/",
+      "sha256": "019039f8f3bfa05d484328147ca1671e928ea1fdae3c187f0492b826c1fbf556",
+      "title": "AMW-920L-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.A1000SG-9/",
+      "kind": "product",
+      "page_model": "A1000SG-9",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.A1000SG-9/",
+      "sha256": "9eef6674fbc70b3113b22b48f0fe4698159cb153ae01855bcd02e775793c3abd",
+      "title": "A1000SG-9 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.A1000SR-5/",
+      "kind": "product",
+      "page_model": "A1000SR-5",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.A1000SR-5/",
+      "sha256": "90d706444ff07c57914d93ba5c040c3b4fd259a8c7805c67d7c3fc6e4ea36ab7",
+      "title": "A1000SR-5 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-1A/",
+      "kind": "product",
+      "page_model": "EFR-109D-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-1A/",
+      "sha256": "bccbb53b57be412caa4d8e05dde5b1341af36be49ae6aa612063c21306d3dfde",
+      "title": "EFR-109D-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-2A/",
+      "kind": "product",
+      "page_model": "EFR-109D-2A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-2A/",
+      "sha256": "d5a20fd287f588980b15a3abce4c7b4dc14e68533b917e6037bdfc8845da91ba",
+      "title": "EFR-109D-2A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/mx/watches/edifice/product.EFR-109D-2A/",
+      "kind": "product",
+      "page_model": "EFR-109D-2A",
+      "status": 200,
+      "final_url": "https://www.casio.com/mx/watches/edifice/product.EFR-109D-2A/",
+      "sha256": "edb906b12ea03a4ece19941136ca125ec08375d237c948919f6ac9a8037bcc9c",
+      "title": "EFR-109D-2A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-3A/",
+      "kind": "product",
+      "page_model": "EFR-109D-3A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109D-3A/",
+      "sha256": "015d2b39e90e143b74068892898452b7e4e23cb5780423ff233ad4f75dc87e07",
+      "title": "EFR-109D-3A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/mx/watches/edifice/product.EFR-109D-3A/",
+      "kind": "product",
+      "page_model": "EFR-109D-3A",
+      "status": 200,
+      "final_url": "https://www.casio.com/mx/watches/edifice/product.EFR-109D-3A/",
+      "sha256": "427f440a515e538ad7f838150e6e3fe4d5de33aee6ee8d5170497e86fa1b1e9a",
+      "title": "EFR-109D-3A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/",
+      "kind": "product",
+      "page_model": "EFR-109L-7A",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/",
+      "sha256": "356c1b01b0d4dbc22e4dbd3c79ba30075db6dfe4fe8370e83d02ef363035ff9e",
+      "title": "EFR-109L-7A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GBM-2100LXB-1A2/",
+      "kind": "product",
+      "page_model": "GBM-2100LXB-1A2",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GBM-2100LXB-1A2/",
+      "sha256": "d26d4a76f020e39d2efdf3b46a437decc1fe007faa89d82e278c672385241f90",
+      "title": "GBM-2100LXB-1A2JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.MTS-120D-1AV/",
+      "kind": "product",
+      "page_model": "MTS-120D-1AV",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.MTS-120D-1AV/",
+      "sha256": "586b271449b90a4b725bd39535a3cf0619a5fd2f03aff85e10a11832084a15fe",
+      "title": "MTS120D-1AV | CASIO Silver | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.MRG-B5000SA-2/",
+      "kind": "product",
+      "page_model": "MRG-B5000SA-2",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.MRG-B5000SA-2/",
+      "sha256": "8baf1ebf9e85883828dcccb8593b38b345923f8e7fad949328e79a02be7c426d",
+      "title": "MRG-B5000SA-2JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-1A/",
+      "kind": "product",
+      "page_model": "EFR-109D-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-1A/",
+      "sha256": "d8b8c6f62222bb5368610a6fca5750c20ad73307988053dc519cd71ca9c6d010",
+      "title": "EFR109D-1A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-2A/",
+      "kind": "product",
+      "page_model": "EFR-109D-2A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-2A/",
+      "sha256": "7f7e9daae89fc292cf71843442555a0a4ca614dc18969d3d5c52c42a54447ce3",
+      "title": "EFR109D-2A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-3A/",
+      "kind": "product",
+      "page_model": "EFR-109D-3A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/edifice/product.EFR-109D-3A/",
+      "sha256": "1de9440685f7ebb0b2faaab505af02e87a4b68ba26d8f945cacff26239cf45ad",
+      "title": "EFR109D-3A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/us/watches/edifice/product.EFR-109L-7A/",
+      "kind": "product",
+      "page_model": "EFR-109L-7A",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/edifice/product.EFR-109L-7A/",
+      "sha256": "dddb22ef353c61871953aaf723dbe547807b38af42b0fb0d1893415cbbbc9edd",
+      "title": "EFR109L-7A | | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600HT26-1/",
+      "kind": "product",
+      "page_model": "GM-5600HT26-1",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600HT26-1/",
+      "sha256": "00c811e1e3f4249ca24dc53ede5d7d0538e3b04285216d56d03177c60d2b1db5",
+      "title": "GM-5600HT26-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.GM-5600JB-9/",
+      "kind": "product",
+      "page_model": "GM-5600JB-9",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.GM-5600JB-9/",
+      "sha256": "d5f85c807321ce24839e7495d5c0daa76f206dfeae508892195e9a0886647f38",
+      "title": "GM-5600JB-9 | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-08",
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+      "kind": "product",
+      "page_model": "GWR-B3000SC-1A",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/gshock/product.GWR-B3000SC-1A/",
+      "sha256": "a868cd70504da0e473520cff40e7a2df18a07e7df6b117dc61a9478e8410c606",
+      "title": "GWR-B3000SC-1A | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "checked_at": "2026-12-09",
+      "accepted": true
     }
   ],
   "schema_version": 1,
@@ -177786,9 +178902,16 @@
     "sitemaps_retrieved": 32,
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
-    "selected_groups": 5134,
-    "checked_requests": 5913,
-    "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked."
+    "selected_groups": 5162,
+    "checked_requests": 5962,
+    "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked.",
+    "novdec_2026_update": {
+      "checked_on": "2026-12-09",
+      "packet_models": 31,
+      "checked_exact_destinations": 31,
+      "UK_SC_availability": "UK InStock and Add to Bag observed December9; other markets retain separate evidence",
+      "additional_exact_checks_recorded": 49
+    }
   },
   "selection_history": [
     {
@@ -179821,6 +180944,91 @@
       },
       "date": "2026-12-07",
       "reason": "Individually checked2500product page"
+    },
+    {
+      "reference_key": "GWRB3000SC1A",
+      "checked_on": "2026-12-08",
+      "reason": "Exact-model November/December source recheck; earlier destination preserved",
+      "previous_selection": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/",
+        "status": 200,
+        "sha256": "08bf91e8d9ba7a0a2812f3b26604b7f82d2fd3275a6ba350bd882109f2a69527",
+        "title": "GWR-B3000SC-1AJR | CASIO",
+        "kind": "product",
+        "page_model": "GWR-B3000SC-1A",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GWR-B3000SC-1A/"
+      }
+    },
+    {
+      "reference_key": "GWB5600CDF4",
+      "checked_on": "2026-12-08",
+      "reason": "Exact-model November/December source recheck; earlier destination preserved",
+      "previous_selection": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GW-B5600CDF-4/",
+        "status": 200,
+        "title": "GW-B5600CDF-4JR | CASIO",
+        "sha256": "e17059b5466127286d90d962cd1e75c88cb7cce3353c2c7a59fcb08e50573b3d",
+        "kind": "product",
+        "page_model": "GW-B5600CDF-4",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      }
+    },
+    {
+      "reference_key": "GAB2100CDF2A",
+      "checked_on": "2026-12-08",
+      "reason": "Exact-model November/December source recheck; earlier destination preserved",
+      "previous_selection": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.GA-B2100CDF-2A/",
+        "status": 200,
+        "title": "GA-B2100CDF-2AJR | CASIO",
+        "sha256": "6f70313550d41ffa6c7695edc99dc591e661cc608bdbfcdf575bb9bc5e2c1447",
+        "kind": "product",
+        "page_model": "GA-B2100CDF-2A",
+        "checked_at": "2026-12-05",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true,
+        "source_references": [
+          "research/supplied-charles-darwin-2026-12-05.json"
+        ]
+      }
+    },
+    {
+      "reference_key": "GWRB3000SC1A",
+      "checked_on": "2026-12-09",
+      "reason": "User-supplied UK source confirms current retail availability; earlier regional destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/",
+        "sha256": "ffe1caa3d42900c2b55b5b13f888fae15196c1ca0c0780debebde5266800df76",
+        "title": "GWR-B3000SC-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "checked_at": "2026-12-08",
+        "page_model": "GWR-B3000SC-1A",
+        "kind": "product",
+        "accepted": true,
+        "source_references": [
+          "research/supplied-novdec2026-2026-12-08.json",
+          "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/"
+        ]
+      }
     }
   ]
 }

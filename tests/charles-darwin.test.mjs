@@ -1,3 +1,4 @@
+import {novdec2026} from '../web/novdec2026-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -35,7 +36,7 @@ test('collaboration tokens remain atomic, historical modifiers unresolved, and J
 });
 
 test('only two 2026 records enter the release master; historical and prior modern collections retain dates and unknowns',()=>{
- assert.equal(master2026.current_identifiers.length,206);
+ assert.equal(master2026.current_identifiers.length,novdec2026.reconciliation.resulting_master_records);
  const scope=new Set(charlesDarwin.variants.map(r=>r.model));assert.deepEqual(master2026.current_identifiers.filter(id=>scope.has(id)).sort(),['GA-B2100CDF-2A','GW-B5600CDF-4']);
  assert.equal(charlesDarwin.models_2026.length,2);
  for(const row of charlesDarwin.variants){assert.equal(row.release_japan.length,{year:4,month:7,day:10}[row.release_precision]);if(row.year===1999){const specs=c.models[row.model].specs;for(const field of ['dimensions_mm','weight_g','band_material','case_material','glass'])assert.equal(specs[field],undefined,row.model+' / '+field);assert.equal(row.watch_specifications.dimensions_mm,null);assert.equal(row.watch_specifications.weight_g,null);assert.notEqual(specs.module_id?.value,'5416')}

@@ -40,10 +40,15 @@ class SuppliedMappingTests(unittest.TestCase):
         self.assertEqual(view['module_link_provenance'], 'user_provided')
         self.assertEqual(view['module']['id'], '5732')
         report = catalog.coverage(self.catalog)
-        self.assertTrue(all(('catalog_year' in self.catalog['models'][key]['specs'] or 'supplied_model_details' in self.catalog['models'][key]['specs'] or 'catalog_2011_reference' in self.catalog['models'][key]['specs'] or 'catalog_source_references' in self.catalog['models'][key]['specs'] or 'master_research_reference' in self.catalog['models'][key]['specs'] or 'research_pdf_evidence' in self.catalog['models'][key]['specs'] or 'metal_square_evidence' in self.catalog['models'][key]['specs'] or 'master_2026_evidence' in self.catalog['models'][key]['specs'] or 'worldwide_evidence' in self.catalog['models'][key]['specs'] or 'series_pdf_evidence' in self.catalog['models'][key]['specs'] or 'rangeman_3410_evidence' in self.catalog['models'][key]['specs'] or 'charles_darwin_evidence' in self.catalog['models'][key]['specs'] or 'series2500_evidence' in self.catalog['models'][key]['specs']) for key in report['models_without_any_module_reference']))
+        self.assertTrue(all(('catalog_year' in self.catalog['models'][key]['specs'] or 'supplied_model_details' in self.catalog['models'][key]['specs'] or 'catalog_2011_reference' in self.catalog['models'][key]['specs'] or 'catalog_source_references' in self.catalog['models'][key]['specs'] or 'master_research_reference' in self.catalog['models'][key]['specs'] or 'research_pdf_evidence' in self.catalog['models'][key]['specs'] or 'metal_square_evidence' in self.catalog['models'][key]['specs'] or 'master_2026_evidence' in self.catalog['models'][key]['specs'] or 'worldwide_evidence' in self.catalog['models'][key]['specs'] or 'series_pdf_evidence' in self.catalog['models'][key]['specs'] or 'rangeman_3410_evidence' in self.catalog['models'][key]['specs'] or 'charles_darwin_evidence' in self.catalog['models'][key]['specs'] or 'series2500_evidence' in self.catalog['models'][key]['specs'] or 'novdec2026_evidence' in self.catalog['models'][key]['specs']) for key in report['models_without_any_module_reference']))
         self.assertGreaterEqual(len(report['user_provided_module_references']), 17)
         self.assertGreaterEqual(len(report['models_with_ambiguous_manual']), 17)
-        rows = list(csv.DictReader(io.StringIO(catalog.export_csv(self.catalog))))
+        previous_limit=csv.field_size_limit()
+        try:
+         csv.field_size_limit(16 * 1024 * 1024)
+         rows = list(csv.DictReader(io.StringIO(catalog.export_csv(self.catalog))))
+        finally:
+         csv.field_size_limit(previous_limit)
         row = next(r for r in rows if r['model'] == 'A168WA-1W')
         self.assertEqual(row['module'], '3298')
         self.assertEqual(row['module_link_provenance'], 'user_provided')

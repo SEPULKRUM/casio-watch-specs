@@ -68,7 +68,12 @@ class Catalog2011Tests(unittest.TestCase):
         supp=json.loads((ROOT/'research/reference-supplements/catalog-index-2011-2026-11-15.json').read_text())
         reference_import.add_supplement(lib,supp);self.assertEqual(before,lib)
         self.assertTrue(any(o.get('reading_scope')=='clock_index_reference_only' for o in lib['models']['DQ-735']['observations']))
-        rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        previous_limit=csv.field_size_limit()
+        try:
+         csv.field_size_limit(16 * 1024 * 1024)
+         rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        finally:
+         csv.field_size_limit(previous_limit)
         sdb=next(r for r in rows if r['model']=='SDB-100J')
         self.assertIn('28.2',sdb['catalog_2011_reference']);self.assertIn('27.5',sdb['catalog_2011_reference'])
         self.assertEqual(sdb['weight_g'],'')

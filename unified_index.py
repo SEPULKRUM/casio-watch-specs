@@ -80,6 +80,10 @@ def build(root=Path('.')):
     if series2500_path.exists():
         for row in load(series2500_path)['variants']:
             for identifier in [row['model'],*row['aliases']]:category_resolutions[identifier]='watch'
+    novdec_path=root/'research/supplied-novdec2026-2026-12-08.json'
+    if novdec_path.exists():
+        for row in load(novdec_path)['variants']:
+            for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path
@@ -191,9 +195,16 @@ def build(root=Path('.')):
             else:walk(data,name,hint='uncertain' if 'watchnavi' in name else 'watch')
         elif path.suffix=='.csv':
             method='csv_model_identifier_columns'
-            for i,row in enumerate(csv.DictReader(io.StringIO(path.read_text())),2):
-                for key in ['model','model_id','model_number']:
-                    if row.get(key):add(row[key],name,f'CSV row {i} / {key}',catalog_hint(row[key]),'csv_identifier')
+            # Evidence columns include retained source snapshots and can exceed
+            # the csv module's 128 KiB default without changing watch identity.
+            prior_limit=csv.field_size_limit()
+            try:
+                csv.field_size_limit(max(prior_limit,16*1024*1024))
+                for i,row in enumerate(csv.DictReader(io.StringIO(path.read_text())),2):
+                    for key in ['model','model_id','model_number']:
+                        if row.get(key):add(row[key],name,f'CSV row {i} / {key}',catalog_hint(row[key]),'csv_identifier')
+            finally:
+                csv.field_size_limit(prior_limit)
         elif path.suffix=='.txt':
             method='declared_product_url_identifiers'
             for i,line in enumerate(path.read_text().splitlines(),1):

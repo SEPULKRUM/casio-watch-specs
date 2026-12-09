@@ -1,14 +1,15 @@
 {
-  "models": 2761,
-  "modules": 287,
+  "models": 2796,
+  "modules": 294,
   "facts_by_status": {
-    "pending_review": 12630,
+    "pending_review": 12960,
     "verified": 33
   },
   "models_by_series": {
     "2011 Clock Index": 109,
     "2011 Watch Index": 310,
-    "Baby-G": 46,
+    "Baby-G": 48,
+    "CASIO RING WATCH": 1,
     "Casio Beside": 4,
     "Casio Databank": 3,
     "Casio Dress": 1,
@@ -18,8 +19,8 @@
     "Casio Standard": 16,
     "Casio Vintage": 3,
     "Clocks": 5,
-    "Edifice": 20,
-    "G-SHOCK": 565,
+    "Edifice": 24,
+    "G-SHOCK": 574,
     "LINEAGE": 11,
     "Lineage": 22,
     "OVERLAND": 2,
@@ -28,7 +29,8 @@
     "Pro Trek": 87,
     "Sea-Pathfinder": 4,
     "Sheen": 15,
-    "Unclassified": 1128,
+    "Standard / Vintage": 15,
+    "Unclassified": 1132,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -2507,6 +2509,17 @@
       "water_resistance_rating"
     ],
     "CL-301": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "CRW-002D-1A": [
+      "band_material"
+    ],
+    "CRW-002D-1AJR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -7281,6 +7294,22 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GBM-2100CXG-9AJR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GBM-2100LXB-1A2JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GBM-2100RH-1AJR": [
       "dimensions_mm",
       "weight_g",
@@ -7875,6 +7904,14 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GM-2110HDN-8AJR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GM-2140GEM": [
       "case_material",
       "band_material",
@@ -7922,6 +7959,14 @@
       "water_resistance_rating"
     ],
     "GM-5600G-9JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GM-5600HT26-1JR": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -11681,6 +11726,14 @@
       "glass",
       "water_resistance_rating"
     ],
+    "GWR-B3000SC-1AER": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "GWX-5600": [
       "dimensions_mm",
       "weight_g",
@@ -14737,6 +14790,14 @@
       "water_resistance_rating"
     ],
     "MRG-B5000R": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "MRG-B5000SA-2": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19657,6 +19718,7 @@
     "CMK-100TD-1A",
     "CMK-100TL-1A",
     "CRW-001JB-9JR",
+    "CRW-002D-1AJR",
     "CRW-002G-9A",
     "DA-101",
     "DA-106",
@@ -20149,6 +20211,8 @@
     "GBM-2100A-2BJF",
     "GBM-2100A-4BJF",
     "GBM-2100A-8BJF",
+    "GBM-2100CXG-9AJR",
+    "GBM-2100LXB-1A2JF",
     "GBM-2100RH-1AJR",
     "GBX-100-2",
     "GBX-100-7",
@@ -20221,9 +20285,11 @@
     "GM-2100YMG-9AJF",
     "GM-2110D-2AJF",
     "GM-2110D-2BJF",
+    "GM-2110HDN-8AJR",
     "GM-2140GEM",
     "GM-5600-1JF",
     "GM-5600G-9JF",
+    "GM-5600HT26-1JR",
     "GM-5600RH-1JR",
     "GM-5600RW-1JF",
     "GM-5600YM-8JF",
@@ -20515,6 +20581,7 @@
     "GWN-1000H-9AJF",
     "GWR-B1000HJ",
     "GWR-B3000SC-1A",
+    "GWR-B3000SC-1AER",
     "GWX-5600-1JF",
     "GWX-5700CS-1JF",
     "GWX-8900C-3",
@@ -20732,6 +20799,7 @@
     "MRG-B5000D",
     "MRG-B5000HT-1JR",
     "MRG-B5000R",
+    "MRG-B5000SA-2",
     "MRG-B5000SA-2JR",
     "MRG-BF1000E",
     "MRG-BF1000EB-1AJR",
@@ -21239,7 +21307,7 @@
     "WVA-M650D-2AJF",
     "WVQ-M410DE-1A2JF"
   ],
-  "models_with_single_module_reference": 929,
+  "models_with_single_module_reference": 957,
   "user_provided_module_references": {
     "29CS-49B-1": "29",
     "56CS-528-2": "56",
@@ -21656,7 +21724,6 @@
     "GWR-B3000A-2AJF": "5756",
     "GWR-B3000B-8A": "5756",
     "GWR-B3000B-8AJF": "5756",
-    "GWR-B3000SC-1AJR": "5756",
     "GWX-5600": "3220",
     "GXW-56": "3220",
     "GXW-56GB": "3220",
@@ -22321,6 +22388,7 @@
     "CMK-100TD-1A",
     "CMK-100TL-1A",
     "CRW-001JB-9JR",
+    "CRW-002D-1AJR",
     "CRW-002G-9A",
     "DA-101",
     "DA-106",
@@ -22807,6 +22875,8 @@
     "GBM-2100A-2BJF",
     "GBM-2100A-4BJF",
     "GBM-2100A-8BJF",
+    "GBM-2100CXG-9AJR",
+    "GBM-2100LXB-1A2JF",
     "GBM-2100RH-1AJR",
     "GBX-100-2",
     "GBX-100-7",
@@ -22879,9 +22949,11 @@
     "GM-2100YMG-9AJF",
     "GM-2110D-2AJF",
     "GM-2110D-2BJF",
+    "GM-2110HDN-8AJR",
     "GM-2140GEM",
     "GM-5600-1JF",
     "GM-5600G-9JF",
+    "GM-5600HT26-1JR",
     "GM-5600RH-1JR",
     "GM-5600RW-1JF",
     "GM-5600YM-8JF",
@@ -23172,6 +23244,7 @@
     "GWN-1000H-9AJF",
     "GWR-B1000HJ",
     "GWR-B3000SC-1A",
+    "GWR-B3000SC-1AER",
     "GWX-5600-1JF",
     "GWX-5700CS-1JF",
     "GWX-8900C-3",
@@ -23381,6 +23454,7 @@
     "MRG-B5000D",
     "MRG-B5000HT-1JR",
     "MRG-B5000R",
+    "MRG-B5000SA-2",
     "MRG-B5000SA-2JR",
     "MRG-BF1000E",
     "MRG-BF1000EB-1AJR",
@@ -23902,10 +23976,11 @@
     "display_polarity": 2,
     "dive_log": 1,
     "illumination": 62,
-    "master_2026_evidence": 2,
+    "master_2026_evidence": 15,
     "master_module_reference": 18,
     "metal_square_evidence": 4,
     "module_comparison_evidence": 2,
+    "novdec2026_evidence": 15,
     "power_supply": 107,
     "radio_reception": 32,
     "rangeman_3410_evidence": 1,
@@ -23923,24 +23998,24 @@
     "worldwide_evidence": 3
   },
   "module_profiles_by_fact_count": {
-    "1": 112,
-    "2": 18,
-    "3": 13,
-    "4": 13,
-    "5": 18,
-    "6": 20,
+    "1": 110,
+    "2": 26,
+    "3": 14,
+    "4": 12,
+    "5": 17,
+    "6": 21,
     "7": 13,
-    "8": 16,
-    "9": 11,
-    "10": 19,
-    "11": 11,
+    "8": 15,
+    "9": 13,
+    "10": 18,
+    "11": 12,
     "12": 12,
     "13": 2,
-    "14": 3,
+    "14": 2,
     "15": 3,
-    "16": 1,
+    "16": 2,
     "19": 1,
-    "20": 1
+    "21": 1
   },
   "modules_with_sparse_profiles": [
     "110",
@@ -24008,6 +24083,9 @@
     "3534",
     "3576",
     "3584",
+    "3585",
+    "3595",
+    "3597",
     "3716",
     "3721",
     "376",
@@ -24051,9 +24129,11 @@
     "5214",
     "5227",
     "526",
+    "5340",
     "540",
     "5463",
     "548",
+    "5574",
     "56",
     "563",
     "5644",
@@ -24063,6 +24143,8 @@
     "5672",
     "5701",
     "5713",
+    "5729",
+    "5738",
     "5755",
     "5766",
     "587",

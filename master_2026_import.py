@@ -36,18 +36,22 @@ def payload(root):
    canonical_ids.add(id);regional.append(id)
    evidence={'current_record':{'model':id,'related_canonical_model':row['model'],**alias,'status':'Documented regional reference; physical specifications are linked to the canonical watch, not copied.'},'dated_changes':[],'status':n['status']}
    records.append({'kind':'model','id':id,'specs':{'master_2026_evidence':fact(n,id,'master_2026_evidence',evidence)}})
- existing_modules={r['id'] for path in (root/'imports').glob('*.json') if not path.as_posix().endswith(IMPORT) for r in specs.load(path) if r['kind']=='module'}
+ # Browser addenda must carry every associated module even when a later import
+ # happens to define it in the source repository. External import discovery would
+ # make older deployed base snapshots lose association-only module profiles.
+ supplemental_modules={str(row['module']) for row in n.get('module_updates',[])}
  module_models={}
  for u in updates:
-  if u['field']=='module_id' and u['fact']['value'] not in existing_modules:module_models.setdefault(u['fact']['value'],[]).append(u['id'])
+  if u['field']=='module_id':module_models.setdefault(u['fact']['value'],[]).append(u['id'])
  for module,ids in module_models.items():
+  if module in supplemental_modules:continue
   evidence={'associated_watch_identifiers':ids,'status':'Explicit model-specific module association; functional specifications not transcribed in this update.'}
   records.append({'kind':'module','id':module,'specs':{'master_2026_evidence':fact(n,module,'master_2026_evidence',evidence)}})
  # Explicit module supplements contain movement functions only, never watch exteriors.
  for supplement in n.get('module_updates',[]):
   module=supplement['module'];fields=supplement['specifications']
   if not set(fields)<=specs.MODULE_FIELDS:raise ValueError('Unsupported module supplement field')
-  evidence={'current_record':supplement,'dated_changes':[],'status':'Current official movement documentation checked; source scope retained'}
+  evidence={'current_record':supplement,'associated_watch_identifiers':module_models.get(str(module),[]),'dated_changes':[],'status':'Current official movement documentation checked; source scope retained'}
   records.append({'kind':'module','id':module,'specs':{'master_2026_evidence':fact(n,module,'master_2026_evidence',evidence)}})
   updates.extend({'kind':'module','id':module,'field':field,'fact':fact(n,module,field,value)} for field,value in fields.items())
  data={'schema_version':1,'source_reference':REFERENCE,'source_sha256':n['_checksum'],'source_file_sha256':hashlib.sha256((root/REFERENCE).read_bytes()).hexdigest(),'received':n['received'],'current_identifiers':[r['model'] for r in n['models']],'watch_identifiers':[r['model'] for r in n['models'] if not r['model'].startswith(('LOV-','GSET-'))]+regional,'regional_identifiers':regional,'clock_identifiers':[],'package_identifiers':[r['model'] for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))],'category_resolutions':{r['model']:'package' for r in n['models'] if r['model'].startswith(('LOV-','GSET-'))},'identifier_occurrences':[r['model'] for r in n['models']]+regional,'records':[{'kind':r['kind'],'id':r['id'],'specs':{k:f['value'] for k,f in r['specs'].items()}} for r in records],'updates':updates,'reference_aliases':reference_aliases,'aliases':{'GMA-S110XG-4':'GMA-S110XG-4A'},'merged_record_archive':n['merged_record_archive'],'dated_field_changes':n['dated_field_changes'],'audit_methodology':n['audit_methodology']}

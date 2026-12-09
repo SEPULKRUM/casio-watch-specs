@@ -37,7 +37,7 @@ class CharlesDarwinImportTests(unittest.TestCase):
 
  def test_only_two_2026_rows_and_guarded_corrections_preserve_verified_values(self):
   n=specs.load(ROOT/'research/supplied-2026-master-corrections-2026-11-17.json');records,data=importer.payload(ROOT);scope=set(data['watch_identifiers'])
-  self.assertEqual(len(n['models']),206);self.assertEqual({r['model'] for r in n['models'] if r['model'] in scope},{'GW-B5600CDF-4','GA-B2100CDF-2A'})
+  self.assertEqual(len(n['models']),specs.load(ROOT/'research/supplied-novdec2026-2026-12-08.json')['reconciliation']['resulting_master_records']);self.assertEqual({r['model'] for r in n['models'] if r['model'] in scope},{'GW-B5600CDF-4','GA-B2100CDF-2A'})
   c={'models':{},'modules':{},'report':{}}
   for record in records:c['modules' if record['kind']=='module' else 'models'][record['id']]={'id':record['id'],'specs':{k:{**copy.deepcopy(f),'status':'pending_review'} for k,f in record['specs'].items()}}
   sentinel={'value':777,'status':'verified','sources':[]};c['models']['GW-B5600CDF-4']['specs']['weight_g']=copy.deepcopy(sentinel)

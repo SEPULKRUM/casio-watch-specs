@@ -14,8 +14,13 @@ class LabeledThicknessTests(unittest.TestCase):
         self.assertEqual(catalog.field_value(record, 'promotional_thickness_mm'), 11.5)
         self.assertEqual(catalog.field_value(record, 'technical_table_thickness_mm'), 11.3)
         self.assertNotIn('dimensions_mm', record['specs'])
-        row = next(r for r in csv.DictReader(io.StringIO(catalog.export_csv(data)))
-                   if r['model'] == 'PAW2000-1')
+        previous_limit=csv.field_size_limit()
+        try:
+            csv.field_size_limit(16 * 1024 * 1024)
+            row = next(r for r in csv.DictReader(io.StringIO(catalog.export_csv(data)))
+                       if r['model'] == 'PAW2000-1')
+        finally:
+            csv.field_size_limit(previous_limit)
         self.assertEqual(row['promotional_thickness_mm'], '11.5')
         self.assertEqual(row['technical_table_thickness_mm'], '11.3')
         self.assertEqual(row['thickness_mm'], '')

@@ -60,7 +60,12 @@ class CatalogTests(unittest.TestCase):
     def test_search_and_csv_have_provenance(self):
         results = catalog.search(self.catalog, series='oceanus')
         self.assertGreaterEqual(len(results), 4)
-        rows = list(csv.DictReader(io.StringIO(catalog.export_csv(self.catalog))))
+        previous_limit=csv.field_size_limit()
+        try:
+         csv.field_size_limit(16 * 1024 * 1024)
+         rows = list(csv.DictReader(io.StringIO(catalog.export_csv(self.catalog))))
+        finally:
+         csv.field_size_limit(previous_limit)
         self.assertEqual(len(rows), len(self.catalog['models']))
         self.assertTrue(all(row['source_urls'].startswith('https://') or row['source_references'].startswith('research/') for row in rows))
         self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 4)

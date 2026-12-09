@@ -76,7 +76,12 @@ class ProTrekCatalogTests(unittest.TestCase):
         supp=json.loads((ROOT/'research/reference-supplements/protrek-combined-specifications-2026-11-15.json').read_text())
         reference_import.add_supplement(lib,supp);self.assertEqual(before,lib)
         self.assertTrue(any(o.get('reading_scope')=='family_label_only_not_exact_variant' for o in lib['models']['PRW-7000']['observations']))
-        rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        previous_limit=csv.field_size_limit()
+        try:
+         csv.field_size_limit(16 * 1024 * 1024)
+         rows=list(csv.DictReader(io.StringIO(catalog.export_csv(self.data))))
+        finally:
+         csv.field_size_limit(previous_limit)
         model=next(r for r in rows if r['model']=='SPF-100-1V')
         self.assertIn('80.0',model['protrek_source_reference']);self.assertIn('60.0',model['reported_measurements'])
         self.assertIn('SPF-IMAGE',model['protrek_source_reference'])

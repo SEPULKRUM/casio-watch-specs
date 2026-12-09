@@ -1,3 +1,4 @@
+import {novdec2026} from '../web/novdec2026-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -12,7 +13,7 @@ const expected=[['GAC-2500-1A',47,145,20900],['GAC-2500-3A',47,145,20900],['GAC-
 const codes=expected.map(([id])=>id);
 
 test('nine existing canonical variants, nine JF references and known US/compact spellings stay searchable as nine physical groups',()=>{
- assert.equal(series2500.variants.length,9);assert.equal(master2026.current_identifiers.length,206);assert.deepEqual(series2500.variants.map(r=>r.model).sort(),codes.slice().sort());
+ assert.equal(series2500.variants.length,9);assert.equal(master2026.current_identifiers.length,novdec2026.reconciliation.resulting_master_records);assert.deepEqual(series2500.variants.map(r=>r.model).sort(),codes.slice().sort());
  const groups=new Set();for(const [id]of expected){const row=series2500Record(id);assert.equal(row.family_key,id.split('-')[0]);assert.equal(c.models[id].specs.module_id.value,'5757');assert.ok(master2026.current_identifiers.includes(id));
   for(const q of [id,id+'JF',id.replace(/^([A-Z]+)-/,'$1'),id.replaceAll('-',''),(id+'JF').replaceAll('-','')]){assert.equal(canonicalSeries2500Reference(q),id);const found=searchUnified(i,c,{query:q,groupRegional:true});assert.ok(found.records.some(r=>r.regional_ids.includes(id)),q);assert.equal(decodeModel(q,c).moduleAssociation.module_id,'5757')}
   const base=regionalGroupFor(i,c,id),jp=regionalGroupFor(i,c,id+'JF');assert.equal(base.key,jp.key);groups.add(base.key);

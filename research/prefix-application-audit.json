@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Application audit of supplied model segmentations, whole-prefix community readings, guide examples and heritage mappings. It verifies coverage and source scope, not unpublished official acronym expansions.",
-  "source_cases": 1391,
+  "source_cases": 1419,
   "counts": {
-    "applied": 446,
+    "applied": 474,
     "syntax_corrected": 105,
     "superseded_by_current_master": 203,
     "partial_or_unverified_source_grouping": 483,
@@ -4264,8 +4264,7 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "G",
-        "W",
+        "GW",
         "B",
         "5600",
         "CDF",
@@ -4286,13 +4285,11 @@
       "status": "applied",
       "recognized": true,
       "visible_tokens": [
-        "G",
-        "A",
+        "GA",
         "B",
         "2100",
         "CDF",
-        "2",
-        "A"
+        "2A"
       ],
       "supplied_tokens": [
         "GA",
@@ -4300,6 +4297,532 @@
         "2100",
         "CDF",
         "2A"
+      ]
+    },
+    {
+      "identifier": "GBM-2100LXB-1A2",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GBM",
+        "2100",
+        "LXB",
+        "1A2"
+      ],
+      "supplied_tokens": [
+        "GBM",
+        "2100",
+        "LXB",
+        "1A2"
+      ]
+    },
+    {
+      "identifier": "CRW-002D-1A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "CRW",
+        "002",
+        "D",
+        "1A"
+      ],
+      "supplied_tokens": [
+        "CRW",
+        "002",
+        "D",
+        "1A"
+      ]
+    },
+    {
+      "identifier": "BGA-10-1A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "BGA",
+        "10",
+        "1A"
+      ],
+      "supplied_tokens": [
+        "BGA",
+        "10",
+        "1A"
+      ]
+    },
+    {
+      "identifier": "BGA-10-7A1",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "BGA",
+        "10",
+        "7A1"
+      ],
+      "supplied_tokens": [
+        "BGA",
+        "10",
+        "7A1"
+      ]
+    },
+    {
+      "identifier": "MTS-120D-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "MTS-120D-2AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "2AV"
+      ],
+      "supplied_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "2AV"
+      ]
+    },
+    {
+      "identifier": "MTS-120D-7AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "7AV"
+      ],
+      "supplied_tokens": [
+        "MTS",
+        "120",
+        "D",
+        "7AV"
+      ]
+    },
+    {
+      "identifier": "W-221HD-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "W",
+        "221",
+        "HD",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "W",
+        "221",
+        "HD",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "LF-40W-1A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "LF",
+        "40",
+        "W",
+        "1A"
+      ],
+      "supplied_tokens": [
+        "LF",
+        "40",
+        "W",
+        "1A"
+      ]
+    },
+    {
+      "identifier": "LF-40W-2A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "LF",
+        "40",
+        "W",
+        "2A"
+      ],
+      "supplied_tokens": [
+        "LF",
+        "40",
+        "W",
+        "2A"
+      ]
+    },
+    {
+      "identifier": "LF-40W-8A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "LF",
+        "40",
+        "W",
+        "8A"
+      ],
+      "supplied_tokens": [
+        "LF",
+        "40",
+        "W",
+        "8A"
+      ]
+    },
+    {
+      "identifier": "AQ-240E-1A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AQ",
+        "240",
+        "E",
+        "1A"
+      ],
+      "supplied_tokens": [
+        "AQ",
+        "240",
+        "E",
+        "1A"
+      ]
+    },
+    {
+      "identifier": "AQ-240E-2A2",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AQ",
+        "240",
+        "E",
+        "2A2"
+      ],
+      "supplied_tokens": [
+        "AQ",
+        "240",
+        "E",
+        "2A2"
+      ]
+    },
+    {
+      "identifier": "GBM-2100CXG-9A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GBM",
+        "2100",
+        "CXG",
+        "9A"
+      ],
+      "supplied_tokens": [
+        "GBM",
+        "2100",
+        "CXG",
+        "9A"
+      ]
+    },
+    {
+      "identifier": "GM-2110HDN-8A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GM",
+        "2110",
+        "HDN",
+        "8A"
+      ],
+      "supplied_tokens": [
+        "GM",
+        "2110",
+        "HDN",
+        "8A"
+      ]
+    },
+    {
+      "identifier": "DW-5600CLOT26-2",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "DW",
+        "5600",
+        "CLOT26",
+        "2"
+      ],
+      "supplied_tokens": [
+        "DW",
+        "5600",
+        "CLOT26",
+        "2"
+      ]
+    },
+    {
+      "identifier": "GM-5600HT26-1",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GM",
+        "5600",
+        "HT26",
+        "1"
+      ],
+      "supplied_tokens": [
+        "GM",
+        "5600",
+        "HT26",
+        "1"
+      ]
+    },
+    {
+      "identifier": "GM-5600JB-9",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "GM",
+        "5600",
+        "JB",
+        "9"
+      ],
+      "supplied_tokens": [
+        "GM",
+        "5600",
+        "JB",
+        "9"
+      ]
+    },
+    {
+      "identifier": "AMW-910-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AMW",
+        "910",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "AMW",
+        "910",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "AMW-910D-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AMW",
+        "910",
+        "D",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "AMW",
+        "910",
+        "D",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "AMW-920D-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AMW",
+        "920",
+        "D",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "AMW",
+        "920",
+        "D",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "AMW-920L-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "AMW",
+        "920",
+        "L",
+        "1AV"
+      ],
+      "supplied_tokens": [
+        "AMW",
+        "920",
+        "L",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "A1000SG-9",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "A",
+        "1000",
+        "SG",
+        "9"
+      ],
+      "supplied_tokens": [
+        "A",
+        "1000",
+        "SG",
+        "9"
+      ]
+    },
+    {
+      "identifier": "A1000SR-5",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "A",
+        "1000",
+        "SR",
+        "5"
+      ],
+      "supplied_tokens": [
+        "A",
+        "1000",
+        "SR",
+        "5"
+      ]
+    },
+    {
+      "identifier": "EFR-109D-1A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "1A"
+      ],
+      "supplied_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "1A"
+      ]
+    },
+    {
+      "identifier": "EFR-109D-2A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "2A"
+      ],
+      "supplied_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "2A"
+      ]
+    },
+    {
+      "identifier": "EFR-109D-3A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "3A"
+      ],
+      "supplied_tokens": [
+        "EFR",
+        "109",
+        "D",
+        "3A"
+      ]
+    },
+    {
+      "identifier": "EFR-109L-7A",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "EFR",
+        "109",
+        "L",
+        "7A"
+      ],
+      "supplied_tokens": [
+        "EFR",
+        "109",
+        "L",
+        "7A"
       ]
     },
     {

@@ -17,5 +17,10 @@ class SeriesPDFImportTest(unittest.TestCase):
  def test_csv_evidence_columns_match_headers(self):
   import csv,io
   root=Path(__file__).resolve().parents[1];data=specs.load(root/'data/catalog.json')
-  row=next(r for r in csv.DictReader(io.StringIO(catalog.export_csv(data))) if r['model']=='PRW-69YT-7JF')
+  previous_limit=csv.field_size_limit()
+  try:
+   csv.field_size_limit(16 * 1024 * 1024)
+   row=next(r for r in csv.DictReader(io.StringIO(catalog.export_csv(data))) if r['model']=='PRW-69YT-7JF')
+  finally:
+   csv.field_size_limit(previous_limit)
   self.assertIn('117',row['series_pdf_evidence']);self.assertEqual(row['special_variant_evidence'],'')

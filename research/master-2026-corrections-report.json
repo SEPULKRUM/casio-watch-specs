@@ -1,12 +1,12 @@
 {
-  "current_records": 206,
-  "individual_watch_references": 205,
-  "additional_regional_references": 21,
+  "current_records": 234,
+  "individual_watch_references": 233,
+  "additional_regional_references": 22,
   "retail_packages": 1,
   "documented_merges": 2,
   "audited_models": 36,
-  "dated_field_changes": 97,
-  "scalar_updates": 350,
+  "dated_field_changes": 131,
+  "scalar_updates": 550,
   "corrected_aliases": {
     "GMA-S110XG-4": "GMA-S110XG-4A"
   },
