@@ -27,3 +27,9 @@
 .official-casio-row{display:block;margin:.3rem 0 .4rem 2.9rem;font-size:.82rem;line-height:1.4}
 
 .regional-query-note{display:block;max-width:60em;margin-top:6px;font-size:13px;line-height:1.5;color:#bfc1c9}
+
+/* Keep specifications and model actions ahead of optional source research. */
+.prefix-source-notes,.detail-source-notes{margin-top:1.25rem;padding:.9rem 1rem;border:1px solid #393c45;border-radius:8px;overflow-wrap:anywhere}
+.prefix-source-notes>summary,.detail-source-notes>summary{cursor:pointer;font-size:1rem;font-weight:650;line-height:1.5}
+.prefix-source-notes .guide-context:first-of-type{border-top:0;padding-top:.65rem}
+.detail-source-notes .detail-section{margin-top:1rem}
