@@ -1,5 +1,65 @@
 [
   {
+    "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610U-1BJF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
+    "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610U-1CJF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
+    "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610U-2JF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
+    "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610UBC-1JF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
+    "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-5000HS-1JF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
+    "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-07",
+    "evidence_reference": "research/priority-square-archive-source-checks-2026-12-07.json",
+    "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-5000HS-7JF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
+    "evidence_sha256": "9718581d80ae4e3e77c925bf73f38cb28930f2b7e43310a58a1912dbfc14eeb7"
+  },
+  {
     "candidate_sha256": "2cb57f30b5ad7e967eb21dc31046deab5dc6eb2cf95c63ecc2cb102ff98a62b7",
     "reviewed_by": "Codex automated source cross-check",
     "method": "automated_source_cross_check",

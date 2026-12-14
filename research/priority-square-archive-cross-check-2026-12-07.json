@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "type": "exact_model_archived_product_cross_check",
+  "accessed": "2026-12-07",
+  "method": "Automated field-by-field comparison of each archived Casio Japan product heading and its own physical-specification table. Japanese labels were normalized to concise English. Module 3495 is recorded only where the exact page links its manual. No specification was inherited from a sibling or family page.",
+  "products": [
+    {
+      "id": "GW-M5610U-1B",
+      "displayed_model": "GW-M5610U-1BJF",
+      "source": {
+        "url": "https://web.archive.org/web/20210929020214/https://www.casio.com/jp/watches/gshock/product.GW-M5610U-1B/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610U-1B/",
+        "archive_timestamp": "20210929020214",
+        "snapshot_sha256": "eeb3e6c273fb4baf50cd0e5d3597be9c15b0bc9842849bac6c9b523dcce333e9"
+      },
+      "specifications": {"dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7}, "weight_g": 52, "case_material": "Resin", "band_material": "Resin Band", "glass": "Mineral Glass", "water_resistance_rating": "200-metre water resistance", "water_resistance_bar": 20, "module_id": "3495"}
+    },
+    {
+      "id": "GW-M5610U-1C",
+      "displayed_model": "GW-M5610U-1CJF",
+      "source": {
+        "url": "https://web.archive.org/web/20211019213631/https://www.casio.com/jp/watches/gshock/product.GW-M5610U-1C/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610U-1C/",
+        "archive_timestamp": "20211019213631",
+        "snapshot_sha256": "7edcfdc8dd947d36faa2d47d33f00887ac573832f9b4cc5a0c1737cf64107fd1"
+      },
+      "specifications": {"dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7}, "weight_g": 52, "case_material": "Resin", "band_material": "Resin", "glass": "Mineral glass", "water_resistance_rating": "20 bar", "water_resistance_bar": 20, "module_id": "3495"}
+    },
+    {
+      "id": "GW-M5610U-2",
+      "displayed_model": "GW-M5610U-2JF",
+      "source": {
+        "url": "https://web.archive.org/web/20211019223435/https://www.casio.com/jp/watches/gshock/product.GW-M5610U-2/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610U-2/",
+        "archive_timestamp": "20211019223435",
+        "snapshot_sha256": "e097d90e4afc336836921ffc45342c7421ad5412fd407c45fa0d3a63485c4394"
+      },
+      "specifications": {"dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7}, "weight_g": 52, "case_material": "Resin", "band_material": "Resin", "glass": "Mineral glass", "water_resistance_rating": "20 bar", "water_resistance_bar": 20, "module_id": "3495"}
+    },
+    {
+      "id": "GW-M5610UBC-1",
+      "displayed_model": "GW-M5610UBC-1JF",
+      "source": {
+        "url": "https://web.archive.org/web/20210929023013/https://www.casio.com/jp/watches/gshock/product.GW-M5610UBC-1/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610UBC-1/",
+        "archive_timestamp": "20210929023013",
+        "snapshot_sha256": "55fcaa01dcd4ab3b051e952cbd2aaff619a10831c928622cefd9d592eae31552"
+      },
+      "specifications": {"dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7}, "weight_g": 102, "case_material": "Resin", "band_material": "Composite band (metal/resin)", "glass": "Mineral glass", "water_resistance_rating": "20 bar", "water_resistance_bar": 20, "module_id": "3495"}
+    },
+    {
+      "id": "GW-5000HS-1",
+      "displayed_model": "GW-5000HS-1JF",
+      "source": {
+        "url": "https://web.archive.org/web/20250307085343/https://www.casio.com/jp/watches/gshock/product.GW-5000HS-1/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-5000HS-1/",
+        "archive_timestamp": "20250307085343",
+        "snapshot_sha256": "687acd28d63a8b59ff9f58954adb8322d5bfe1cfeabf6ef1aa4386f5855e62b8"
+      },
+      "specifications": {"dimensions_mm": {"length": 48.9, "width": 42.8, "thickness": 13.5}, "weight_g": 74, "case_material": "Stainless steel / resin (biomass plastic)", "band_material": "Resin (biomass plastic)", "glass": "Mineral glass", "water_resistance_rating": "20 bar", "water_resistance_bar": 20, "module_id": "3495"}
+    },
+    {
+      "id": "GW-5000HS-7",
+      "displayed_model": "GW-5000HS-7JF",
+      "source": {
+        "url": "https://web.archive.org/web/20250307083025/https://www.casio.com/jp/watches/gshock/product.GW-5000HS-7/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-5000HS-7/",
+        "archive_timestamp": "20250307083025",
+        "snapshot_sha256": "1a67e027418e9a0d341ab8e00f2cfbb1b3b6c41beba4e05236ab0fa54b3c5302"
+      },
+      "specifications": {"dimensions_mm": {"length": 48.9, "width": 42.8, "thickness": 13.5}, "weight_g": 74, "case_material": "Stainless steel / resin (biomass plastic)", "band_material": "Resin (biomass plastic)", "glass": "Mineral glass", "water_resistance_rating": "20 bar", "water_resistance_bar": 20, "module_id": "3495"}
+    }
+  ],
+  "excluded_claims": [
+    "No release date or exact release day inferred from an archive capture timestamp",
+    "No Color or display polarity inferred from a photograph or suffix",
+    "No module functions copied into physical watch specifications",
+    "No regional identifiers generated beyond the exact JF identifier displayed by each archived page"
+  ]
+}

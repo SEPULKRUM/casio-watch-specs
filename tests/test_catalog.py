@@ -68,7 +68,7 @@ class CatalogTests(unittest.TestCase):
          csv.field_size_limit(previous_limit)
         self.assertEqual(len(rows), len(self.catalog['models']))
         self.assertTrue(all(row['source_urls'].startswith('https://') or row['source_references'].startswith('research/') for row in rows))
-        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 4)
+        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 10)
 
     def test_verified_only_results_hide_pending_values(self):
         data = copy.deepcopy(self.catalog)

@@ -44,7 +44,7 @@ test('pagination clamps after filtering and family counts agree with mode totals
  const result=searchUnified(index,catalog,{query:'GW-9503KJ-2',page:999});assert.equal(result.page,1);assert.equal(result.pageCount,1);
  assert.equal(searchUnified(index,catalog,{page:-4}).page,1);assert.equal(searchUnified(index,catalog,{pageSize:100}).records.length,100);
  assert.equal(Object.values(unifiedFamilyCounts(index)).reduce((a,b)=>a+b,0),searchUnified(index,catalog).total);
- assert.equal(searchUnified(index,catalog,{verified:true}).total,4);
+ assert.equal(searchUnified(index,catalog,{verified:true}).total,10);
 });
 test('truncated indexes or broken category counts fail validation rather than hiding models',()=>{
  const bad=structuredClone(index);bad.records.pop();assert.throws(()=>validateSearchIndex(bad,catalog));

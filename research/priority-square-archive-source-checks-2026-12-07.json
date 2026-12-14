@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "method": "automated_source_cross_check",
+  "checked_on": "2026-12-07",
+  "scope": "Exact archived page identity and selected exact-model fields only; no sibling inheritance or human audit.",
+  "models": [
+    {
+      "id": "GW-M5610U-1B",
+      "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": 52
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": "Resin Band"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": "Mineral Glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": "200-metre water resistance"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "8d165b25fd07e72da54da27d4ef7570954bb86ece3687d0fa5e9764eb6683d7b",
+          "catalog_value": "3495"
+        }
+      ]
+    },
+    {
+      "id": "GW-M5610U-1C",
+      "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": 52
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": "Mineral glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": "20 bar"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "67d7a1cd619e6a3a9c813a0f0b6d57b18a585ba546780e9a3e82ce26bdea2f9b",
+          "catalog_value": "3495"
+        }
+      ]
+    },
+    {
+      "id": "GW-M5610U-2",
+      "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": 52
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": "Mineral glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": "20 bar"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "4b4882fe2ae9d04a38b904c97601c60bea8cd3bac9661f98ebd2eca8ce4e86f4",
+          "catalog_value": "3495"
+        }
+      ]
+    },
+    {
+      "id": "GW-M5610UBC-1",
+      "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": 102
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": "Resin"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": "Composite band (metal/resin)"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": "Mineral glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": "20 bar"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "d1bd28f63e62d3068cf4301a740fd40da889a28f06c8a87cac0a3a81ded190fb",
+          "catalog_value": "3495"
+        }
+      ]
+    },
+    {
+      "id": "GW-5000HS-1",
+      "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": {
+            "length": 48.9,
+            "width": 42.8,
+            "thickness": 13.5
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": 74
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": "Stainless steel / resin (biomass plastic)"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": "Resin (biomass plastic)"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": "Mineral glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": "20 bar"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "28a379467af30fd9203690870d2818d33ea1a81727cab47b0f48a11f7e0f0eb7",
+          "catalog_value": "3495"
+        }
+      ]
+    },
+    {
+      "id": "GW-5000HS-7",
+      "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+      "field_checks": [
+        {
+          "field": "dimensions_mm",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": {
+            "length": 48.9,
+            "width": 42.8,
+            "thickness": 13.5
+          }
+        },
+        {
+          "field": "weight_g",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": 74
+        },
+        {
+          "field": "case_material",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": "Stainless steel / resin (biomass plastic)"
+        },
+        {
+          "field": "band_material",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": "Resin (biomass plastic)"
+        },
+        {
+          "field": "glass",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": "Mineral glass"
+        },
+        {
+          "field": "water_resistance_rating",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": "20 bar"
+        },
+        {
+          "field": "water_resistance_bar",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": 20
+        },
+        {
+          "field": "module_id",
+          "result": "matched",
+          "candidate_sha256": "d67275b8484e391724ca5ed4e02e6c420a088caed5d407c72eadb9b103f0e382",
+          "catalog_value": "3495"
+        }
+      ]
+    }
+  ]
+}

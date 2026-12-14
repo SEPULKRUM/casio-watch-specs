@@ -27,14 +27,22 @@ class SourceReviewTests(unittest.TestCase):
         changed=copy.deepcopy(reviews);changed[0]['fields'].append('release_date')
         with self.assertRaises(ValueError):catalog.validate_source_reviews(root,records,changed)
 
-    def test_first_pass_has_33_checked_fields_but_not_checked_modules_or_days(self):
+    def test_scoped_reviews_have_81_checked_fields_but_not_module_functions_or_days(self):
         data=specs.load('data/catalog.json');checked=[]
         for bucket in ['models','modules']:
             for key,row in data[bucket].items():
                 checked.extend((bucket,key,field) for field,fact in row['specs'].items() if fact['status']=='verified')
-        self.assertEqual(len(checked),33)
-        self.assertEqual({key for _,key,_ in checked},{'GW-M5610-1','GW-M5610U-1','GW-5000-1','GW-5000U-1'})
-        self.assertFalse(any(bucket=='modules' or field in ['module_id','release_date','color'] for bucket,_,field in checked))
+        self.assertEqual(len(checked),81)
+        self.assertEqual({key for _,key,_ in checked},{
+            'GW-M5610-1','GW-M5610U-1','GW-5000-1','GW-5000U-1',
+            'GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1',
+            'GW-5000HS-1','GW-5000HS-7'
+        })
+        self.assertFalse(any(bucket=='modules' or field in ['release_date','color'] for bucket,_,field in checked))
+        self.assertEqual(
+            {key for bucket,key,field in checked if field == 'module_id'},
+            {'GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1','GW-5000HS-1','GW-5000HS-7'}
+        )
 
     def test_magazine_discoveries_are_not_specification_or_prefix_expansion_claims(self):
         leads=specs.load('research/publication-discoveries-2026-11-16.json');library=specs.load('data/model-references.json');data=specs.load('data/catalog.json')
