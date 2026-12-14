@@ -1,0 +1,49 @@
+name: One-time archived square rebuild
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'imports/**'
+      - 'research/**'
+      - 'reviews.json'
+      - 'priority_square_archive_import.py'
+      - 'tests/**'
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: archived-square-rebuild
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild exact-model datasets
+        run: |
+          python priority_square_archive_import.py
+          python catalog.py build
+          python catalog.py build --check
+      - name: Run validation suites
+        run: |
+          python -m unittest discover -s tests
+          node --test tests/*.test.mjs
+      - name: Commit deterministic generated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/coverage.json data/reconciliation-report.json data/search-index.json data/unified-models.csv data/watches.csv
+          if git diff --cached --quiet; then
+            echo "No generated changes"
+          else
+            git commit -m "Rebuild datasets for archived priority square evidence"
+            git push origin HEAD:main
+          fi
