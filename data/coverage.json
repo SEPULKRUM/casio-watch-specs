@@ -1,8 +1,8 @@
 {
-  "models": 2796,
+  "models": 2815,
   "modules": 294,
   "facts_by_status": {
-    "pending_review": 12912,
+    "pending_review": 13057,
     "verified": 81
   },
   "models_by_series": {
@@ -30,7 +30,7 @@
     "Sea-Pathfinder": 4,
     "Sheen": 15,
     "Standard / Vintage": 15,
-    "Unclassified": 1132,
+    "Unclassified": 1151,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -3328,6 +3328,22 @@
     "DW-5600AKA-4JR": [
       "glass"
     ],
+    "DW-5600BCE-1": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "DW-5600BCE-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "DW-5600BEP-9": [
       "dimensions_mm",
       "weight_g",
@@ -3418,7 +3434,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW-5600MNC-1JF": [
+    "DW-5600MNC-1": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -3482,6 +3498,14 @@
       "glass",
       "water_resistance_rating"
     ],
+    "DW-5600RGM-1JR": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "DW-5600RI22-1JR": [
       "dimensions_mm",
       "weight_g",
@@ -3506,6 +3530,14 @@
       "glass",
       "water_resistance_rating"
     ],
+    "DW-5600RW-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "DW-5600SHB-1JR": [
       "dimensions_mm",
       "weight_g",
@@ -3523,6 +3555,22 @@
       "water_resistance_rating"
     ],
     "DW-5600TGA-9": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "DW-5600UBB-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "DW-5600UE-1JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -3586,7 +3634,7 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW-5610UU-8JF": [
+    "DW-5610UU-8": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -3602,6 +3650,14 @@
       "glass"
     ],
     "DW-5750E-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "DW-5750UE-1JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -4571,14 +4627,6 @@
       "glass",
       "water_resistance_rating"
     ],
-    "DW5600BCE-1": [
-      "dimensions_mm",
-      "weight_g",
-      "case_material",
-      "band_material",
-      "glass",
-      "water_resistance_rating"
-    ],
     "DW6900AB26-9": [
       "dimensions_mm",
       "weight_g",
@@ -4664,6 +4712,14 @@
       "water_resistance_rating"
     ],
     "DWE-5657RE": [
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "DWE-5657RE-1JR": [
+      "dimensions_mm",
+      "weight_g",
       "case_material",
       "band_material",
       "glass",
@@ -7983,6 +8039,22 @@
       "water_resistance_rating"
     ],
     "GM-5600RW-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GM-5600U-1JF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "GM-5600UB-1JF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19777,6 +19849,8 @@
     "DW-5040RX",
     "DW-5040RX-7JR",
     "DW-5600AKA-4JR",
+    "DW-5600BCE-1",
+    "DW-5600BCE-1JF",
     "DW-5600BEP-9",
     "DW-5600DN-7",
     "DW-5600E",
@@ -19787,21 +19861,24 @@
     "DW-5600KT24-1JR",
     "DW-5600LS-2",
     "DW-5600LS-7",
-    "DW-5600MNC-1JF",
+    "DW-5600MNC-1",
     "DW-5600MNC-7A8JF",
     "DW-5600MNC-8A2JF",
-    "DW-5600MTM-8",
     "DW-5600MTM-8JF",
     "DW-5600PK-1JR",
     "DW-5600RB-2JF",
     "DW-5600RB-3JF",
     "DW-5600RBG-1JR",
+    "DW-5600RGM-1JR",
     "DW-5600RI22-1JR",
     "DW-5600RL-1JF",
     "DW-5600RS-8JF",
+    "DW-5600RW-1JF",
     "DW-5600SHB-1JR",
     "DW-5600SSH-4",
     "DW-5600TGA-9",
+    "DW-5600UBB-1JF",
+    "DW-5600UE-1JF",
     "DW-5600V-1",
     "DW-5600WB-7JF",
     "DW-5610DN-9",
@@ -19809,8 +19886,9 @@
     "DW-5610SU-8",
     "DW-5610SUS-5",
     "DW-5610UU-3JF",
-    "DW-5610UU-8JF",
+    "DW-5610UU-8",
     "DW-5750E-1JF",
+    "DW-5750UE-1JF",
     "DW-5900-1JF",
     "DW-5900DN-1",
     "DW-5900DN-3",
@@ -19915,7 +19993,6 @@
     "DW-H5600MB-1JR",
     "DW-H5600MB-8A9JR",
     "DW5600BAIT26-9",
-    "DW5600BCE-1",
     "DW6900AB26-9",
     "DW6900JT26-3",
     "DW6900MO26-4",
@@ -19923,12 +20000,12 @@
     "DWE-5600CC",
     "DWE-5600JB-1A9JR",
     "DWE-5600KS",
-    "DWE-5600MTM-8",
     "DWE-5600MTM-8JF",
     "DWE-5600R-9JR",
     "DWE-5640RX",
     "DWE-5640RX-7JR",
     "DWE-5657RE",
+    "DWE-5657RE-1JR",
     "DWG-100J-1",
     "DWG-100J-9",
     "DWM-100M-8T",
@@ -20292,6 +20369,8 @@
     "GM-5600HT26-1JR",
     "GM-5600RH-1JR",
     "GM-5600RW-1JF",
+    "GM-5600U-1JF",
+    "GM-5600UB-1JF",
     "GM-5600YM-8JF",
     "GM-5600YMG-9JF",
     "GM-5640GEM",
@@ -21307,7 +21386,7 @@
     "WVA-M650D-2AJF",
     "WVQ-M410DE-1A2JF"
   ],
-  "models_with_single_module_reference": 957,
+  "models_with_single_module_reference": 969,
   "user_provided_module_references": {
     "29CS-49B-1": "29",
     "56CS-528-2": "56",
@@ -22445,6 +22524,8 @@
     "DW-5040RX",
     "DW-5040RX-7JR",
     "DW-5600AKA-4JR",
+    "DW-5600BCE-1",
+    "DW-5600BCE-1JF",
     "DW-5600BEP-9",
     "DW-5600DN-7",
     "DW-5600E",
@@ -22455,21 +22536,24 @@
     "DW-5600KT24-1JR",
     "DW-5600LS-2",
     "DW-5600LS-7",
-    "DW-5600MNC-1JF",
+    "DW-5600MNC-1",
     "DW-5600MNC-7A8JF",
     "DW-5600MNC-8A2JF",
-    "DW-5600MTM-8",
     "DW-5600MTM-8JF",
     "DW-5600PK-1JR",
     "DW-5600RB-2JF",
     "DW-5600RB-3JF",
     "DW-5600RBG-1JR",
+    "DW-5600RGM-1JR",
     "DW-5600RI22-1JR",
     "DW-5600RL-1JF",
     "DW-5600RS-8JF",
+    "DW-5600RW-1JF",
     "DW-5600SHB-1JR",
     "DW-5600SSH-4",
     "DW-5600TGA-9",
+    "DW-5600UBB-1JF",
+    "DW-5600UE-1JF",
     "DW-5600V-1",
     "DW-5600WB-7JF",
     "DW-5610DN-9",
@@ -22477,8 +22561,9 @@
     "DW-5610SU-8",
     "DW-5610SUS-5",
     "DW-5610UU-3JF",
-    "DW-5610UU-8JF",
+    "DW-5610UU-8",
     "DW-5750E-1JF",
+    "DW-5750UE-1JF",
     "DW-5900-1JF",
     "DW-5900DN-1",
     "DW-5900DN-3",
@@ -22583,7 +22668,6 @@
     "DW-H5600MB-1JR",
     "DW-H5600MB-8A9JR",
     "DW5600BAIT26-9",
-    "DW5600BCE-1",
     "DW6900AB26-9",
     "DW6900JT26-3",
     "DW6900MO26-4",
@@ -22591,12 +22675,12 @@
     "DWE-5600CC",
     "DWE-5600JB-1A9JR",
     "DWE-5600KS",
-    "DWE-5600MTM-8",
     "DWE-5600MTM-8JF",
     "DWE-5600R-9JR",
     "DWE-5640RX",
     "DWE-5640RX-7JR",
     "DWE-5657RE",
+    "DWE-5657RE-1JR",
     "DWG-100J-1",
     "DWG-100J-9",
     "DWM-100M-8T",
@@ -22956,6 +23040,8 @@
     "GM-5600HT26-1JR",
     "GM-5600RH-1JR",
     "GM-5600RW-1JF",
+    "GM-5600U-1JF",
+    "GM-5600UB-1JF",
     "GM-5600YM-8JF",
     "GM-5600YMG-9JF",
     "GM-5640GEM",
@@ -23962,9 +24048,9 @@
   "module_field_coverage": {
     "accuracy_condition": 104,
     "accuracy_seconds_per_month": 153,
-    "alarm_count": 115,
-    "battery_cell": 36,
-    "battery_runtime": 38,
+    "alarm_count": 116,
+    "battery_cell": 37,
+    "battery_runtime": 39,
     "calendar": 149,
     "catalog_1983_evidence": 29,
     "catalog_2011_associations": 48,
@@ -23975,10 +24061,11 @@
     "digital_compass": 2,
     "display_polarity": 2,
     "dive_log": 1,
-    "illumination": 62,
+    "illumination": 63,
     "master_2026_evidence": 15,
     "master_module_reference": 18,
     "metal_square_evidence": 4,
+    "module_3525_evidence": 1,
     "module_comparison_evidence": 2,
     "novdec2026_evidence": 15,
     "power_supply": 107,
@@ -23988,11 +24075,11 @@
     "series2500_evidence": 1,
     "series_pdf_evidence": 15,
     "snooze_alarm": 42,
-    "stopwatch": 85,
-    "supplied_module_specifications": 14,
+    "stopwatch": 86,
+    "supplied_module_specifications": 15,
     "thermometer": 3,
     "tide_moon": 1,
-    "timer": 59,
+    "timer": 60,
     "world_time_cities": 75,
     "world_time_zones": 74,
     "worldwide_evidence": 3
@@ -24003,7 +24090,7 @@
     "3": 14,
     "4": 12,
     "5": 17,
-    "6": 21,
+    "6": 20,
     "7": 13,
     "8": 15,
     "9": 13,
@@ -24011,7 +24098,7 @@
     "11": 12,
     "12": 12,
     "13": 2,
-    "14": 2,
+    "14": 3,
     "15": 3,
     "16": 2,
     "19": 1,

@@ -11,7 +11,8 @@
     "DW-5400C-9A": "DW-5400C-9",
     "DW-5500C-1A": "DW-5500C-1",
     "GMA-S110XG-4": "GMA-S110XG-4A",
-    "G2300B-1V": "G-2300B-1V"
+    "G2300B-1V": "G-2300B-1V",
+    "DW-5600BCE-1": "DW5600BCE-1"
   },
   "scope": "Search presentation only. The owner identifies the black/red DW-5200 spellings as the same watch and requests the same duplicate correction across models. Related reference-only original-family A spellings are consolidated against the seven canonical vintage references in the supplied heritage inventory. Preserve every original identifier and source-specific fact. Do not generalize A removal or missing C correction to other model families.",
   "base_reference_rule": "A clean base code with indexed color-specific child references is family context, not an additional variant row. Link its measurements and research to the related rows without assigning family observations to individual variants. Preserve base-only records when no indexed child exists.",
@@ -62,6 +63,12 @@
       "canonical_model": "G-2300B-1V",
       "status": "Same exact watch; typographic hyphenation only",
       "source_reference": "research/supplied-worldwide-2020-2026-2026-11-17.json"
+    },
+    {
+      "model": "DW-5600BCE-1",
+      "canonical_model": "DW5600BCE-1",
+      "status": "Same exact Casio watch: source-bound hyphenation normalization only; Japanese reference retained as alias",
+      "source_reference": "research/supplied-module3525-2026-12-10.json"
     }
   ]
 }

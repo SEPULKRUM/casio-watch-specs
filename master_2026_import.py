@@ -61,13 +61,14 @@ def apply_to_catalog(catalog,root):
  _,data=payload(root);history=[]
  for update in data['updates']:
   model=catalog['modules' if update.get('kind')=='module' else 'models'][update['id']];field=update['field'];current=model['specs'].get(field);incoming=update['fact']
+  if field=='module_id' and (model['specs'].get('module_candidates') or (model.get('module') is not None and str(model['module'])!=str(incoming['value']))):
+   history.append({'id':model['id'],'field':field,'retained_ambiguous':True,'incoming':copy.deepcopy(incoming)});continue
   if current and current.get('status')=='verified':
    if current['value']!=incoming['value']:history.append({'id':model['id'],'field':field,'retained_source_checked':True,'current_value':current['value'],'new_supplied_value':incoming['value']})
    continue
   if current and current['value']==incoming['value']:continue
   if current:history.append({'id':model['id'],'field':field,'superseded_fact':copy.deepcopy(current)})
   model['specs'][field]={**copy.deepcopy(incoming),'status':'pending_review'}
-  if field=='module_id':model['specs'].pop('module_candidates',None)
  catalog['report']['master_2026_corrections']={'audit_records':sum(bool(r['specs'].get('master_2026_evidence',{}).get('current_record',{}).get('official_model_specifications')) for r in data['records']),'dated_field_events':len(data['dated_field_changes']),'field_updates':len(data['updates']),'superseded_or_retained':history}
  return catalog
 

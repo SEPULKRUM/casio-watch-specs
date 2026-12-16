@@ -84,6 +84,10 @@ def build(root=Path('.')):
     if novdec_path.exists():
         for row in load(novdec_path)['variants']:
             for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
+    module3525_path=root/'research/supplied-module3525-2026-12-10.json'
+    if module3525_path.exists():
+        for row in load(module3525_path)['variants']:
+            for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path
@@ -94,7 +98,7 @@ def build(root=Path('.')):
         if not isinstance(raw,str) or not raw.strip():return
         raw=raw.strip()
         if raw.startswith(('http:','https:','research/')):return
-        if raw.isdigit():ignored['numeric_module_or_nonmodel_identifier']+=1;return
+        if raw.isdigit() or re.fullmatch(r'module:\d+',raw,re.I):ignored['numeric_module_or_nonmodel_identifier']+=1;return
         if not any(c.isdigit() for c in raw):ignored['nonmodel_label']+=1;return
         if len(raw)>150 or not re.match(r'^(?:[A-Za-z]|[0-9]{1,5}[A-Za-z])',raw):ignored['prose_not_identifier']+=1;return
         if hint not in CATEGORIES:raise ValueError(hint)

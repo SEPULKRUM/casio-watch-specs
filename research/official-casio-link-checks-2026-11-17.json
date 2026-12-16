@@ -864,17 +864,16 @@
     },
     "DW5600MTM8": {
       "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
-      "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
-      "title": "DW-5600MTM-8JF | CASIO",
-      "sha256": "4ef114b1c5b1ae6e4aeadfe7ff14a4e677879174dacfd965ed19b49085ed2f19",
       "kind": "product",
       "page_model": "DW-5600MTM-8",
-      "checked_at": "2026-12-01",
       "source_references": [
-        "research/supplied-2026-master-corrections-2026-11-17.json",
-        "https://gshock.casio.com/intl/products/digital/monotone-mix/"
+        "research/supplied-module3525-2026-12-10.json"
       ],
+      "checked_at": "2026-12-10T19:34:14.260610+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+      "sha256": "1dab0a5e5beb5b44fce320b9dd1c54b93d635d6d41633b0e1121c5beac72eec4",
+      "title": "DW-5600MTM-8JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -1330,17 +1329,16 @@
     },
     "DWE5600MTM8": {
       "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
-      "status": 200,
-      "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
-      "title": "DWE-5600MTM-8JF | CASIO",
-      "sha256": "a9a98b38c8f564a43f863e72c97f69bfe7b1c371b81c69f3fd26fb114deb55d5",
       "kind": "product",
       "page_model": "DWE-5600MTM-8",
-      "checked_at": "2026-12-01",
       "source_references": [
-        "research/supplied-2026-master-corrections-2026-11-17.json",
-        "https://gshock.casio.com/intl/products/digital/monotone-mix/"
+        "research/supplied-module3525-2026-12-10.json"
       ],
+      "checked_at": "2026-12-10T19:34:13.784385+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+      "sha256": "b29ac4d0d39e8a2e53fcf0a5719b4167871c383ac31cf065bd2e1e38e5046d85",
+      "title": "DWE-5600MTM-8JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -2817,19 +2815,17 @@
       "accepted": true
     },
     "DW5600UE1": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600UE-1/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UE-1/",
       "kind": "product",
       "page_model": "DW-5600UE-1",
       "source_references": [
-        "research/products-2026-11-14.json",
-        "imports/official-products-2026-11-14.json",
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-module3525-2026-12-10.json"
       ],
-      "checked_at": "2026-11-18T00:03:13.727218+00:00",
+      "checked_at": "2026-12-10T19:34:13.837202+00:00",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600UE-1/",
-      "sha256": "7c21efac2eb40c5fbc6a80a7aaa73506d586cb58bab32944355fbec8a6065d16",
-      "title": "DW-5600UE-1 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UE-1/",
+      "sha256": "9d644bf718a6590c8acf4ef05dd63c4b0f79a6764c5fa4b80a6c53d9b4394e29",
+      "title": "DW-5600UE-1JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -12103,17 +12099,17 @@
       "accepted": true
     },
     "DW5610UU8": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5610UU-8/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5610UU-8/",
       "kind": "product",
       "page_model": "DW-5610UU-8",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-module3525-2026-12-10.json"
       ],
-      "checked_at": "2026-11-18T00:04:17.070929+00:00",
+      "checked_at": "2026-12-10T19:34:15.880478+00:00",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5610UU-8/",
-      "sha256": "85560b53802d933f5bfe23609901296f082f79132ba8b18018baaf22cf6a6e2a",
-      "title": "DW-5610UU-8 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5610UU-8/",
+      "sha256": "97c9ae8b4231b505da3cca5253bb4f38d20746439c52875714bd6f54c451b698",
+      "title": "DW-5610UU-8JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -12727,17 +12723,17 @@
       "accepted": true
     },
     "DW5600MNC1": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNC-1/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNC-1/",
       "kind": "product",
       "page_model": "DW-5600MNC-1",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-module3525-2026-12-10.json"
       ],
-      "checked_at": "2026-11-18T00:04:20.993366+00:00",
+      "checked_at": "2026-12-10T19:34:14.895961+00:00",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNC-1/",
-      "sha256": "cf251cb92aa6fa79d31b916d267d3f0f839b214109d65abf40864d9404051279",
-      "title": "DW-5600MNC-1 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNC-1/",
+      "sha256": "e4c993bf57242130f8e2a53ef2c71ad1062d176d9c0053be35358009ac02fd48",
+      "title": "DW-5600MNC-1JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -18153,17 +18149,17 @@
       "accepted": true
     },
     "DW5600BCE1": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600BCE-1/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600BCE-1/",
       "kind": "product",
       "page_model": "DW-5600BCE-1",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-module3525-2026-12-10.json"
       ],
-      "checked_at": "2026-11-18T00:04:53.597678+00:00",
+      "checked_at": "2026-12-10T19:34:14.141797+00:00",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600BCE-1/",
-      "sha256": "4d86d31766ebb535a9561bdb45cb494ede70498bca07bfd1d8d30e4bad0c12d8",
-      "title": "DW-5600BCE-1 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600BCE-1/",
+      "sha256": "838dc65f671c53aac0e5b09b009fb545d5bd61d495e2d552ce2b46693f3c8909",
+      "title": "DW-5600BCE-1JF | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -18601,17 +18597,17 @@
       "accepted": true
     },
     "DWE5657RE1": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DWE-5657RE-1/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5657RE-1/",
       "kind": "product",
       "page_model": "DWE-5657RE-1",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-module3525-2026-12-10.json"
       ],
-      "checked_at": "2026-11-18T00:04:56.780751+00:00",
+      "checked_at": "2026-12-10T19:34:16.987805+00:00",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DWE-5657RE-1/",
-      "sha256": "dae0b36a617b8021558c42f20b62b55a0e4a11a6fa9d484912094d524acd9898",
-      "title": "DWE-5657RE-1 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5657RE-1/",
+      "sha256": "e675ba8c0edb5c5a190851842af7057852202afcf8b21fdc1601f276d1cccd23",
+      "title": "DWE-5657RE-1JR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -83170,6 +83166,102 @@
         "research/supplied-novdec2026-2026-12-08.json",
         "https://www.casio.com/intl/watches/edifice/product.EFR-109L-7A/"
       ]
+    },
+    "DW5600UBB1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UBB-1/",
+      "kind": "product",
+      "page_model": "DW-5600UBB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.787726+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UBB-1/",
+      "sha256": "d708e380cce25f754a6614f55b9ff4379eb17012d160080cdd5a1e6411dd59cd",
+      "title": "DW-5600UBB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    "DW5600RW1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RW-1/",
+      "kind": "product",
+      "page_model": "DW-5600RW-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.115009+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RW-1/",
+      "sha256": "dfede95b5ac04309cee6e79a825f1743270c769b5c4ec309c9aad34183f08bbc",
+      "title": "DW-5600RW-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    "DW5600RGM1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RGM-1/",
+      "kind": "product",
+      "page_model": "DW-5600RGM-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.407622+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RGM-1/",
+      "sha256": "48f4b66d375e6a91ccd18bf2e7c869de8656fa99fd3b8d41ffa86c404baf85a0",
+      "title": "DW-5600RGM-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    "DW5750UE1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5750UE-1/",
+      "kind": "product",
+      "page_model": "DW-5750UE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.122947+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5750UE-1/",
+      "sha256": "701b292dc73cb3c47542f9760529b67bf887b561402b30d248b57cd8b83e2173",
+      "title": "DW-5750UE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    "GM5600U1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600U-1/",
+      "kind": "product",
+      "page_model": "GM-5600U-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.824585+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600U-1/",
+      "sha256": "4ffb1c06772f5b88620c460c538b47c7b0bb6c4487e5bc015a540ea4f36efb3d",
+      "title": "GM-5600U-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    "GM5600UB1": {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600UB-1/",
+      "kind": "product",
+      "page_model": "GM-5600UB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.022597+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600UB-1/",
+      "sha256": "0d4d5a5814bd47106b7b5afc6cf8245fab8333dc248f68c1996c34b8fe60fcb7",
+      "title": "GM-5600UB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
     }
   },
   "checks": [
@@ -178693,6 +178785,422 @@
       "has_specifications": true,
       "checked_at": "2026-12-09",
       "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UE-1/",
+      "kind": "product",
+      "page_model": "DW-5600UE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.837202+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UE-1/",
+      "sha256": "9d644bf718a6590c8acf4ef05dd63c4b0f79a6764c5fa4b80a6c53d9b4394e29",
+      "title": "DW-5600UE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600UE-1/",
+      "kind": "support",
+      "page_model": "DW-5600UE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:11.591104+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600UE-1/",
+      "sha256": "dba007008986b6e4a261604caf131b70143256580b4f429f8b6ebfd81f292926",
+      "title": "DW-5600UE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+      "kind": "product",
+      "page_model": "DW-5600MTM-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:14.260610+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+      "sha256": "1dab0a5e5beb5b44fce320b9dd1c54b93d635d6d41633b0e1121c5beac72eec4",
+      "title": "DW-5600MTM-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600MTM-8/",
+      "kind": "support",
+      "page_model": "DW-5600MTM-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.043756+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600MTM-8/",
+      "sha256": "73e9a884cc71cc3a218e1303207b77246237eb096cd99f903a9f3b1d5b2aa0a2",
+      "title": "DW-5600MTM-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+      "kind": "product",
+      "page_model": "DWE-5600MTM-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.784385+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+      "sha256": "b29ac4d0d39e8a2e53fcf0a5719b4167871c383ac31cf065bd2e1e38e5046d85",
+      "title": "DWE-5600MTM-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DWE-5600MTM-8/",
+      "kind": "support",
+      "page_model": "DWE-5600MTM-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.380386+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DWE-5600MTM-8/",
+      "sha256": "2b5c24e846c73ce2d21971b533c792f6543b103ad26f2262c61ffc9bf019955b",
+      "title": "DWE-5600MTM-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UBB-1/",
+      "kind": "product",
+      "page_model": "DW-5600UBB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.787726+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600UBB-1/",
+      "sha256": "d708e380cce25f754a6614f55b9ff4379eb17012d160080cdd5a1e6411dd59cd",
+      "title": "DW-5600UBB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600UBB-1/",
+      "kind": "support",
+      "page_model": "DW-5600UBB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:13.527762+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600UBB-1/",
+      "sha256": "38f9e8c1f2e56f12fad359843a2c1ef68a04f1813c75be2f441c961c9b86c990",
+      "title": "DW-5600UBB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600BCE-1/",
+      "kind": "product",
+      "page_model": "DW-5600BCE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:14.141797+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600BCE-1/",
+      "sha256": "838dc65f671c53aac0e5b09b009fb545d5bd61d495e2d552ce2b46693f3c8909",
+      "title": "DW-5600BCE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600BCE-1/",
+      "kind": "support",
+      "page_model": "DW-5600BCE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:14.847911+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600BCE-1/",
+      "sha256": "c6e6e46c7d9427c80e2eb6006df154c39e528ef8b3cd6f09fe925878874a3ced",
+      "title": "DW-5600BCE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RW-1/",
+      "kind": "product",
+      "page_model": "DW-5600RW-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.115009+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RW-1/",
+      "sha256": "dfede95b5ac04309cee6e79a825f1743270c769b5c4ec309c9aad34183f08bbc",
+      "title": "DW-5600RW-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600RW-1/",
+      "kind": "support",
+      "page_model": "DW-5600RW-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:14.721933+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600RW-1/",
+      "sha256": "074ecdb7040688d25dbfb0d2f1351bdfc0eaf2b80333b18e2bb85ce22a32583b",
+      "title": "DW-5600RW-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RGM-1/",
+      "kind": "product",
+      "page_model": "DW-5600RGM-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.407622+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600RGM-1/",
+      "sha256": "48f4b66d375e6a91ccd18bf2e7c869de8656fa99fd3b8d41ffa86c404baf85a0",
+      "title": "DW-5600RGM-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600RGM-1/",
+      "kind": "support",
+      "page_model": "DW-5600RGM-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.403810+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600RGM-1/",
+      "sha256": "f5cf7f14645568716b35ca91669fb82250cb8a0a33a2d3827f5f311f04c465d3",
+      "title": "DW-5600RGM-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNC-1/",
+      "kind": "product",
+      "page_model": "DW-5600MNC-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:14.895961+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNC-1/",
+      "sha256": "e4c993bf57242130f8e2a53ef2c71ad1062d176d9c0053be35358009ac02fd48",
+      "title": "DW-5600MNC-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5600MNC-1/",
+      "kind": "support",
+      "page_model": "DW-5600MNC-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.440884+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5600MNC-1/",
+      "sha256": "33d22cdb34cc7dd4fb4aa0407dfc9b7537bec25cd1352747f76ad4688277dbd3",
+      "title": "DW-5600MNC-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5610UU-8/",
+      "kind": "product",
+      "page_model": "DW-5610UU-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.880478+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5610UU-8/",
+      "sha256": "97c9ae8b4231b505da3cca5253bb4f38d20746439c52875714bd6f54c451b698",
+      "title": "DW-5610UU-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5610UU-8/",
+      "kind": "support",
+      "page_model": "DW-5610UU-8",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.416225+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5610UU-8/",
+      "sha256": "ab925a59b23db0cdb9878d70c8ed57fd17e378f821ed4b963af16472d21eb75c",
+      "title": "DW-5610UU-8JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5750UE-1/",
+      "kind": "product",
+      "page_model": "DW-5750UE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.122947+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5750UE-1/",
+      "sha256": "701b292dc73cb3c47542f9760529b67bf887b561402b30d248b57cd8b83e2173",
+      "title": "DW-5750UE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DW-5750UE-1/",
+      "kind": "support",
+      "page_model": "DW-5750UE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.908945+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DW-5750UE-1/",
+      "sha256": "04cf6237a2d8b07648caec44407ba5deef3e8e0cb951aac1fb7894837e833688",
+      "title": "DW-5750UE-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600U-1/",
+      "kind": "product",
+      "page_model": "GM-5600U-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:15.824585+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600U-1/",
+      "sha256": "4ffb1c06772f5b88620c460c538b47c7b0bb6c4487e5bc015a540ea4f36efb3d",
+      "title": "GM-5600U-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GM-5600U-1/",
+      "kind": "support",
+      "page_model": "GM-5600U-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.039627+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GM-5600U-1/",
+      "sha256": "51c55396ad8d953a438cd50f16a7d951b8e49747eb6d74acae5376b9e458dcb6",
+      "title": "GM-5600U-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.GM-5600UB-1/",
+      "kind": "product",
+      "page_model": "GM-5600UB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.022597+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.GM-5600UB-1/",
+      "sha256": "0d4d5a5814bd47106b7b5afc6cf8245fab8333dc248f68c1996c34b8fe60fcb7",
+      "title": "GM-5600UB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.GM-5600UB-1/",
+      "kind": "support",
+      "page_model": "GM-5600UB-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.457472+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.GM-5600UB-1/",
+      "sha256": "c88c2c6546680ec07240a56412b23d9878f1533edc3bc9b0960caa196d992815",
+      "title": "GM-5600UB-1JF | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5657RE-1/",
+      "kind": "product",
+      "page_model": "DWE-5657RE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.987805+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5657RE-1/",
+      "sha256": "e675ba8c0edb5c5a190851842af7057852202afcf8b21fdc1601f276d1cccd23",
+      "title": "DWE-5657RE-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/support.DWE-5657RE-1/",
+      "kind": "support",
+      "page_model": "DWE-5657RE-1",
+      "source_references": [
+        "research/supplied-module3525-2026-12-10.json"
+      ],
+      "checked_at": "2026-12-10T19:34:16.325410+00:00",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/support.DWE-5657RE-1/",
+      "sha256": "85f3414079b8c76a720fb6630f4a0755d7503b80bf9597d830a28b5196943b24",
+      "title": "DWE-5657RE-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": false,
+      "accepted": true
     }
   ],
   "schema_version": 1,
@@ -178902,8 +179410,8 @@
     "sitemaps_retrieved": 32,
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
-    "selected_groups": 5162,
-    "checked_requests": 5962,
+    "selected_groups": 5168,
+    "checked_requests": 5988,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked.",
     "novdec_2026_update": {
       "checked_on": "2026-12-09",
@@ -178911,6 +179419,12 @@
       "checked_exact_destinations": 31,
       "UK_SC_availability": "UK InStock and Add to Bag observed December9; other markets retain separate evidence",
       "additional_exact_checks_recorded": 49
+    },
+    "module3525_update": {
+      "checked_on": "2026-12-10",
+      "physical_models": 13,
+      "checked_exact_product_support_pages": 26,
+      "added_checks": 26
     }
   },
   "selection_history": [
@@ -181028,6 +181542,157 @@
           "research/supplied-novdec2026-2026-12-08.json",
           "https://www.casio.com/intl/watches/gshock/product.GWR-B3000SC-1A/"
         ]
+      }
+    },
+    {
+      "reference_key": "DW5600UE1",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600UE-1/",
+        "kind": "product",
+        "page_model": "DW-5600UE-1",
+        "source_references": [
+          "research/products-2026-11-14.json",
+          "imports/official-products-2026-11-14.json",
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:03:13.727218+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600UE-1/",
+        "sha256": "7c21efac2eb40c5fbc6a80a7aaa73506d586cb58bab32944355fbec8a6065d16",
+        "title": "DW-5600UE-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5600MTM8",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MTM-8/",
+        "title": "DW-5600MTM-8JF | CASIO",
+        "sha256": "4ef114b1c5b1ae6e4aeadfe7ff14a4e677879174dacfd965ed19b49085ed2f19",
+        "kind": "product",
+        "page_model": "DW-5600MTM-8",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json",
+          "https://gshock.casio.com/intl/products/digital/monotone-mix/"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DWE5600MTM8",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "status": 200,
+        "final_url": "https://www.casio.com/jp/watches/gshock/product.DWE-5600MTM-8/",
+        "title": "DWE-5600MTM-8JF | CASIO",
+        "sha256": "a9a98b38c8f564a43f863e72c97f69bfe7b1c371b81c69f3fd26fb114deb55d5",
+        "kind": "product",
+        "page_model": "DWE-5600MTM-8",
+        "checked_at": "2026-12-01",
+        "source_references": [
+          "research/supplied-2026-master-corrections-2026-11-17.json",
+          "https://gshock.casio.com/intl/products/digital/monotone-mix/"
+        ],
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5600BCE1",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600BCE-1/",
+        "kind": "product",
+        "page_model": "DW-5600BCE-1",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:53.597678+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600BCE-1/",
+        "sha256": "4d86d31766ebb535a9561bdb45cb494ede70498bca07bfd1d8d30e4bad0c12d8",
+        "title": "DW-5600BCE-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5600MNC1",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNC-1/",
+        "kind": "product",
+        "page_model": "DW-5600MNC-1",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:20.993366+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNC-1/",
+        "sha256": "cf251cb92aa6fa79d31b916d267d3f0f839b214109d65abf40864d9404051279",
+        "title": "DW-5600MNC-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5610UU8",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5610UU-8/",
+        "kind": "product",
+        "page_model": "DW-5610UU-8",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:17.070929+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5610UU-8/",
+        "sha256": "85560b53802d933f5bfe23609901296f082f79132ba8b18018baaf22cf6a6e2a",
+        "title": "DW-5610UU-8 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DWE5657RE1",
+      "checked_on": "2026-12-10",
+      "reason": "Exact-model Module3525 source recheck; prior destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DWE-5657RE-1/",
+        "kind": "product",
+        "page_model": "DWE-5657RE-1",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:56.780751+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DWE-5657RE-1/",
+        "sha256": "dae0b36a617b8021558c42f20b62b55a0e4a11a6fa9d484912094d524acd9898",
+        "title": "DWE-5657RE-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
       }
     }
   ]

@@ -1,3 +1,4 @@
+import {normalizeModule3525Input} from './module3525.mjs';
 import {normalizeNovDec2026Input} from './novdec2026.mjs';
 import {normalizeSeries2500Input} from './series2500.mjs';
 import {displaySuppliedRecord} from './scoped-breakdown.mjs';
@@ -55,7 +56,7 @@ export function indexedModel(index,id){return index?identities(index).byId.get(i
 export function exactIndexedModels(index,input){if(!index)return [];const literal=String(input).trim().toUpperCase(),key=compact(input),maps=identities(index),exact=maps.byId.get(literal);return exact?[exact]:maps.byCompact.get(key)||[]}
 export function fitmentContext(index,id){return (index.fitment_resolutions||[]).filter(r=>r.model_id===id||r.related_models.includes(id))}
 export function searchUnified(index,catalog,{query='',family='',verified=false,mode='models',page=1,pageSize=50,groupRegional=false}={},master=null){
- const q=normalizeNovDec2026Input(normalizeSeries2500Input(String(query).trim().toUpperCase())),terms=q.split(/\s+/).filter(Boolean),key=compact(q);
+ const q=normalizeModule3525Input(normalizeNovDec2026Input(normalizeSeries2500Input(String(query).trim().toUpperCase()))),terms=q.split(/\s+/).filter(Boolean),key=compact(q);
  const explicitMembers=new Set((index.fitment_resolutions||[]).filter(r=>key&&compact(r.model_id)===key).flatMap(r=>r.related_models));
  const size=[25,50,100].includes(Number(pageSize))?Number(pageSize):50;
  const saved=prepared(index,catalog,master),identifierQuery=terms.length===1&&/[A-Z]/.test(q)&&/[0-9]/.test(q)&&saved.rows.some(item=>item.key.startsWith(key)||item.row.id.toUpperCase()===q);

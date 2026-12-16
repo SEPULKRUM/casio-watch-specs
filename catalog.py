@@ -112,7 +112,7 @@ def export_csv(catalog):
                'weight_g', 'water_resistance_rating', 'water_resistance_m', 'water_resistance_bar',
                      'case_material', 'case_finish', 'band_material', 'glass',
                      'catalog_year', 'catalog_description', 'catalog_material_finish',
-                     'supplied_model_details', 'supplied_family_specifications', 'reported_measurements', 'module_chronology', 'supplied_aliases', 'reported_module_claim', 'protrek_source_reference', 'reference_scope', 'catalog_2011_reference', 'indexed_dimensions_mm', 'indexed_weight_g', 'catalog_source_references', 'master_research_reference', 'catalog_1983_evidence', 'research_pdf_evidence', 'module_comparison_evidence', 'metal_square_evidence', 'special_variant_evidence', 'series_pdf_evidence', 'worldwide_evidence', 'master_2026_evidence', 'rangeman_3410_evidence', 'charles_darwin_evidence', 'series2500_evidence', 'novdec2026_evidence',
+                     'supplied_model_details', 'supplied_family_specifications', 'reported_measurements', 'module_chronology', 'supplied_aliases', 'reported_module_claim', 'protrek_source_reference', 'reference_scope', 'catalog_2011_reference', 'indexed_dimensions_mm', 'indexed_weight_g', 'catalog_source_references', 'master_research_reference', 'catalog_1983_evidence', 'research_pdf_evidence', 'module_comparison_evidence', 'metal_square_evidence', 'special_variant_evidence', 'series_pdf_evidence', 'worldwide_evidence', 'master_2026_evidence', 'rangeman_3410_evidence', 'charles_darwin_evidence', 'series2500_evidence', 'novdec2026_evidence', 'module_3525_evidence',
                      'verified_facts', 'pending_facts', 'source_urls', 'source_references'])
     for record in search(catalog):
         value = lambda name: field_value(record, name)
@@ -128,7 +128,7 @@ def export_csv(catalog):
                value('water_resistance_rating'), value('water_resistance_m'), value('water_resistance_bar'),
                value('case_material'), value('case_finish'), value('band_material'), value('glass'),
                value('catalog_year'), value('catalog_description'), value('catalog_material_finish'),
-               *[json.dumps(value(field), ensure_ascii=False) if value(field) is not None else '' for field in ('supplied_model_details', 'supplied_family_specifications', 'reported_measurements', 'module_chronology', 'supplied_aliases', 'reported_module_claim', 'protrek_source_reference', 'reference_scope', 'catalog_2011_reference', 'indexed_dimensions_mm', 'indexed_weight_g', 'catalog_source_references', 'master_research_reference', 'catalog_1983_evidence', 'research_pdf_evidence', 'module_comparison_evidence', 'metal_square_evidence', 'special_variant_evidence', 'series_pdf_evidence', 'worldwide_evidence', 'master_2026_evidence', 'rangeman_3410_evidence', 'charles_darwin_evidence', 'series2500_evidence', 'novdec2026_evidence')],
+               *[json.dumps(value(field), ensure_ascii=False) if value(field) is not None else '' for field in ('supplied_model_details', 'supplied_family_specifications', 'reported_measurements', 'module_chronology', 'supplied_aliases', 'reported_module_claim', 'protrek_source_reference', 'reference_scope', 'catalog_2011_reference', 'indexed_dimensions_mm', 'indexed_weight_g', 'catalog_source_references', 'master_research_reference', 'catalog_1983_evidence', 'research_pdf_evidence', 'module_comparison_evidence', 'metal_square_evidence', 'special_variant_evidence', 'series_pdf_evidence', 'worldwide_evidence', 'master_2026_evidence', 'rangeman_3410_evidence', 'charles_darwin_evidence', 'series2500_evidence', 'novdec2026_evidence', 'module_3525_evidence')],
                sum(f['status'] == 'verified' for f in facts),
                sum(f['status'] == 'pending_review' for f in facts), ' | '.join(urls), ' | '.join(references)]
         writer.writerow(['' if v is None else spreadsheet_safe(v) for v in row])
@@ -157,6 +157,14 @@ def validate_user_evidence(root, records):
                                and row.get('field') == field and row.get('value') == fact['value']
                                for row in note.get('claims', [])):
                         raise ValueError('User citation does not contain this exact specification')
+                elif note.get('type') == 'supplied_module3525_research':
+                    from module3525_import import payload
+                    key = (reference, 'module3525_claims')
+                    if key not in cache:
+                        cache[key] = {(r['kind'], r['id']): r for r in payload(root)[0]}
+                    candidate = cache[key].get((record['kind'], record['id']), {}).get('specs', {}).get(field)
+                    if not candidate or candidate['value'] != fact['value']:
+                        raise ValueError('Module 3525 citation does not contain this exact specification')
                 elif note.get('type') == 'supplied_2026_master_corrections':
                     from master_2026_import import payload
                     key=(reference,'master_2026_claims')
@@ -234,6 +242,8 @@ def build_catalog(root=Path('.')):
     result=apply_series2500(result,root)
     from novdec2026_import import apply_to_catalog as apply_novdec2026
     result=apply_novdec2026(result,root)
+    from module3525_import import apply_to_catalog as apply_module3525
+    result=apply_module3525(result,root)
     prior = root / 'data/catalog.json'
     if prior.exists():
         preserve_verified(specs.load(prior), result)
