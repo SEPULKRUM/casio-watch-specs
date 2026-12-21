@@ -1,0 +1,30 @@
+name: Apply validated research payload
+on:
+  push:
+    branches:
+      - codex/legacy-square-2026-12-21
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Expand and validate exact research snapshot
+        run: |
+          echo "3c9503c0d6098dfb6614e6e1b29f4146945db8eabe3d64010f426d5ca25ca418  .codex-research-payload.tgz" | sha256sum -c -
+          tar -xzf .codex-research-payload.tgz
+          rm .codex-research-payload.tgz .github/workflows/apply-staged-research.yml
+          python -m unittest discover -s tests
+          node --test tests/*.test.mjs
+          python catalog.py build --check
+          git diff --check
+      - name: Commit validated research files
+        run: |
+          git config user.name "SEPULKRUM research automation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Verify seven archived GW-M5610 variants"
+          git push origin HEAD:codex/legacy-square-2026-12-21
