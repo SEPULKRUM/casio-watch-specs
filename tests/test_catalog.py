@@ -68,7 +68,20 @@ class CatalogTests(unittest.TestCase):
          csv.field_size_limit(previous_limit)
         self.assertEqual(len(rows), len(self.catalog['models']))
         self.assertTrue(all(row['source_urls'].startswith('https://') or row['source_references'].startswith('research/') for row in rows))
-        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 10)
+        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 17)
+
+    def test_archived_legacy_square_review_preserves_exact_variant_differences(self):
+        resin = self.catalog['models']['GW-M5610-1B']['specs']
+        composite = self.catalog['models']['GW-M5610BC-1']['specs']
+        self.assertEqual(resin['weight_g']['value'], 51.7)
+        self.assertEqual(resin['band_material']['value'], 'Resin')
+        self.assertEqual(composite['weight_g']['value'], 101.3)
+        self.assertEqual(composite['band_material']['value'], 'Composite band (metal/resin)')
+        for specs_by_field in (resin, composite):
+            for field in ('dimensions_mm', 'weight_g', 'case_material', 'band_material',
+                          'glass', 'water_resistance_rating', 'water_resistance_bar', 'module_id'):
+                self.assertEqual(specs_by_field[field]['status'], 'verified')
+                self.assertEqual(specs_by_field[field]['review']['method'], 'automated_source_cross_check')
 
     def test_verified_only_results_hide_pending_values(self):
         data = copy.deepcopy(self.catalog)

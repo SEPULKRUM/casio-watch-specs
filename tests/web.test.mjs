@@ -4,7 +4,7 @@ test('all models and exact family totals are available',()=>{const s=stats(data)
 test('model search ignores punctuation and can search linked module facts',()=>{assert.ok(findModels(data,{query:'g-9000ms'}).some(m=>m.id==='G9000MS-1'));assert.ok(findModels(data,{query:'solar'}).length>0);assert.equal(findModels(data,{query:'does-not-exist-anywhere-9182'}).length,0)});
 test('shared references stay separate and LCD polarity is preserved',()=>{assert.deepEqual(moduleIds(data.models['G-9300-1']),['3261','3281']);assert.equal(value(data.modules['3261'],'display_polarity'),'positive');assert.equal(value(data.modules['3281'],'display_polarity'),'negative')});
 test('both thickness claims survive without selected dimensions',()=>{const m=data.models['PAW2000-1'];assert.equal(value(m,'promotional_thickness_mm'),11.5);assert.equal(value(m,'technical_table_thickness_mm'),11.3);assert.equal(value(m,'dimensions_mm'),null);assert.equal(display(value(m,'technical_table_thickness_mm'),'technical_table_thickness_mm'),'11.3 mm')});
-test('verified filter does not present pending research as verified',()=>{assert.deepEqual(findModels(data,{verified:true}).map(m=>m.id).sort(),['GW-5000-1','GW-5000HS-1','GW-5000HS-7','GW-5000U-1','GW-M5610-1','GW-M5610U-1','GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1']);const copy=structuredClone(data),m=copy.models['G9000MS-1'];m.specs.weight_g.status='verified';assert.ok(findModels(copy,{verified:true}).some(r=>r.id===m.id));assert.equal(findModels(copy,{verified:true,query:'matte'}).length,0)});
+test('verified filter does not present pending research as verified',()=>{assert.deepEqual(findModels(data,{verified:true}).map(m=>m.id).sort(),['GW-5000-1','GW-5000HS-1','GW-5000HS-7','GW-5000U-1','GW-M5610-1','GW-M5610-1B','GW-M5610BA-1','GW-M5610BC-1','GW-M5610MD-7','GW-M5610NV-2','GW-M5610R-1','GW-M5610RB-4','GW-M5610U-1','GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1']);const copy=structuredClone(data),m=copy.models['G9000MS-1'];m.specs.weight_g.status='verified';assert.ok(findModels(copy,{verified:true}).some(r=>r.id===m.id));assert.equal(findModels(copy,{verified:true,query:'matte'}).length,0)});
 test('unsafe source links and invalid catalogs are rejected',()=>{for(const u of ['javascript:alert(1)','data:text/html,hi','http://example.org','https://name:secret@example.org'])assert.equal(safeUrl(u),null);assert.equal(safeUrl('https://www.casio.com/'),'https://www.casio.com/');assert.throws(()=>validateData({schema_version:1,models:{},modules:{}}));assert.equal(validateData(data),data)});
 const {decodeModel}=await import('../web/decoder.mjs');
 test('GWG prefix decodes with and without a separator outside catalog coverage',()=>{for(const s of ['gwg-b1000','gwgb1000']){const r=decodeModel(s,data);assert.equal(r.prefix,'GWG');assert.equal(r.exact,undefined);assert.deepEqual(r.segments.map(s=>s.token),['GWG','B','1000']);assert.match(r.segments[1].description,/Bluetooth/)} });
@@ -251,6 +251,9 @@ test('automated source checks are field-scoped and never imply a human or module
   assert.equal(model.specs.module_id.status,'pending_review');assert.equal(model.specs.release_date.status,'pending_review');
   assert.notEqual(recordEvidenceLabel(model),'Verified');
  }
- assert.equal(findModels(data,{verified:true,query:'3159'}).length,0);
+ assert.deepEqual(
+  findModels(data,{verified:true,query:'3159'}).map(model=>model.id).sort(),
+  ['GW-M5610-1B','GW-M5610BA-1','GW-M5610BC-1','GW-M5610MD-7','GW-M5610NV-2','GW-M5610R-1','GW-M5610RB-4']
+ );
  assert.equal(findModels(data,{verified:true,query:'black'}).length,0);
 });

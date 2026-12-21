@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "title": "Exact archived Casio Japan GW-M5610 physical specification cross-check",
+  "accessed": "2026-12-21",
+  "review_scope": "Automated exact-page comparison only. Original Japanese labels and values are retained beside normalized English fields. No human audit, sibling inheritance, Color inference, release-date inference or module-function promotion is asserted.",
+  "products": [
+    {
+      "id": "GW-M5610-1B",
+      "displayed_model": "GW-M5610-1BJF",
+      "source": {
+        "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+        "archive_timestamp": "20211109160859",
+        "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "51.7 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 51.7,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610BA-1",
+      "displayed_model": "GW-M5610BA-1JF",
+      "source": {
+        "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+        "archive_timestamp": "20210929025527",
+        "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "51.7 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 51.7,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610BC-1",
+      "displayed_model": "GW-M5610BC-1JF",
+      "source": {
+        "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+        "archive_timestamp": "20210922104021",
+        "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "101.3 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "無垢バンド / コンポジットバンド（メタル/樹脂） / ワンプッシュ三つ折れ式中留",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 101.3,
+        "case_material": "Resin",
+        "band_material": "Composite band (metal/resin)",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610MD-7",
+      "displayed_model": "GW-M5610MD-7JF",
+      "source": {
+        "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+        "archive_timestamp": "20210929015701",
+        "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "52 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 52,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610NV-2",
+      "displayed_model": "GW-M5610NV-2JF",
+      "source": {
+        "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+        "archive_timestamp": "20211020104600",
+        "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "51.7 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 51.7,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610R-1",
+      "displayed_model": "GW-M5610R-1JF",
+      "source": {
+        "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+        "archive_timestamp": "20211020104640",
+        "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "51.7 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 51.7,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    },
+    {
+      "id": "GW-M5610RB-4",
+      "displayed_model": "GW-M5610RB-4JF",
+      "source": {
+        "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+        "archive_timestamp": "20211019100031",
+        "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b"
+      },
+      "original_table": {
+        "ケースサイズ（縦×横×厚さ）": "46.7 × 43.2 × 12.7 mm",
+        "質量": "52 g",
+        "ケース・ベゼル材質": "樹脂",
+        "バンド": "樹脂バンド",
+        "防水性": "20気圧防水",
+        "ガラス": "無機ガラス",
+        "取扱説明書リンク": "https://support.casio.jp/manualsearch.php?cid=002&MODULE=3159"
+      },
+      "specifications": {
+        "dimensions_mm": {"length": 46.7, "width": 43.2, "thickness": 12.7},
+        "weight_g": 52,
+        "case_material": "Resin",
+        "band_material": "Resin",
+        "glass": "Mineral glass",
+        "water_resistance_rating": "20 bar",
+        "water_resistance_bar": 20,
+        "module_id": "3159"
+      }
+    }
+  ]
+}

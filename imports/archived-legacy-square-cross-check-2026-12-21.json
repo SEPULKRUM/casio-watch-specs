@@ -1,0 +1,1136 @@
+[
+  {
+    "kind": "model",
+    "id": "GW-M5610-1B",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 51.7,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211109160859/https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610-1B/",
+            "archive_timestamp": "20211109160859",
+            "snapshot_sha256": "ea7647b1a862161672d3725cf1d9aed2dd42c60cfcb9bfff0b25202e6041e847",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610-1BJF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610-1BJF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610-1BJF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610BA-1",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 51.7,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929025527/https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BA-1/",
+            "archive_timestamp": "20210929025527",
+            "snapshot_sha256": "db0f921560e6921dbf7d3c3730454c2afd004b323f71309d1e18c10313ce5f20",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BA-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BA-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BA-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610BC-1",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 101.3,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Composite band (metal/resin)",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210922104021/https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610BC-1/",
+            "archive_timestamp": "20210922104021",
+            "snapshot_sha256": "d38194f22272c6017384637bb6855355b0e0b1e6e9f4edcb7ab188f3f192b41c",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610BC-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610BC-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610BC-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610MD-7",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 52,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20210929015701/https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610MD-7/",
+            "archive_timestamp": "20210929015701",
+            "snapshot_sha256": "2dd9ec0f2e426dc3210b022aed614678904e6d85a558d27bc459b4fc55eee9f5",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610MD-7JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610MD-7JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610MD-7JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610NV-2",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 51.7,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104600/https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610NV-2/",
+            "archive_timestamp": "20211020104600",
+            "snapshot_sha256": "fcaf18e4e31d68d87f6e683d2fed4b03d0c4d907b83e23caf92172a682f3e6c7",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610NV-2JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610NV-2JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610NV-2JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610R-1",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 51.7,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211020104640/https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610R-1/",
+            "archive_timestamp": "20211020104640",
+            "snapshot_sha256": "85282da5e4df3c847cdff228f2339b331443adfe6d5e71d75ff37f8a1d0b56dc",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610R-1JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610R-1JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610R-1JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610RB-4",
+    "specs": {
+      "dimensions_mm": {
+        "value": {
+          "length": 46.7,
+          "width": 43.2,
+          "thickness": 12.7
+        },
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "weight_g": {
+        "value": 52,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "case_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "band_material": {
+        "value": "Resin",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "glass": {
+        "value": "Mineral glass",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_rating": {
+        "value": "20 bar",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "water_resistance_bar": {
+        "value": 20,
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      },
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact-page source cross-check; no human audit is claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20211019100031/https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.GW-M5610RB-4/",
+            "archive_timestamp": "20211019100031",
+            "snapshot_sha256": "8e03a174c123b338203e705a9d79c97271301c35313a66234d2e007f4510523b",
+            "kind": "web",
+            "accessed": "2026-12-21",
+            "permission": "official_public_reference",
+            "locator": "Archived product heading GW-M5610RB-4JF and Basic information / Exterior table",
+            "evidence": "Exact archived page for GW-M5610RB-4JF; selected fields transcribed and Japanese labels normalized to English",
+            "displayed_model": "GW-M5610RB-4JF",
+            "scope_note": "Exact Japanese JF product page. Values are not inherited by another variant or regional identifier."
+          }
+        ]
+      }
+    }
+  }
+]
