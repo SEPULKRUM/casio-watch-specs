@@ -10531,17 +10531,17 @@
       "accepted": true
     },
     "DW5600MNT1": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
       "kind": "product",
       "page_model": "DW-5600MNT-1",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-mnt-2026-12-24.json"
       ],
-      "checked_at": "2026-11-18T00:04:05.907398+00:00",
+      "checked_at": "2026-12-24",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
-      "sha256": "6b2433bedfebb287b31f13ee256ba1d5ca51cf4d4b097b359294e859b28e960e",
-      "title": "DW-5600MNT-1 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+      "sha256": "6bf8b5edb3ee757570dd0c62781af899d70c05f69fd7865ac86ded3cbd4ff932",
+      "title": "DW-5600MNT-1JR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -10611,17 +10611,17 @@
       "accepted": true
     },
     "DW5600MNT8": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
       "kind": "product",
       "page_model": "DW-5600MNT-8",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-mnt-2026-12-24.json"
       ],
-      "checked_at": "2026-11-18T00:04:06.277984+00:00",
+      "checked_at": "2026-12-24",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
-      "sha256": "6ff78670701d8f316f4f52d8a5ce27f277f84787f7142f924f353618aa363990",
-      "title": "DW-5600MNT-8 | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+      "sha256": "41651bd1314c944f4b0437e184160ac3f3949f6770d87dcbc890f881912aa81a",
+      "title": "DW-5600MNT-8JR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -32565,33 +32565,33 @@
       "accepted": true
     },
     "AW500MNT8A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
       "kind": "product",
       "page_model": "AW-500MNT-8A",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-mnt-2026-12-24.json"
       ],
-      "checked_at": "2026-11-18T00:06:25.922921+00:00",
+      "checked_at": "2026-12-24",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
-      "sha256": "c8ad2c1dd8276d726c10a92e69908931eda961d6661197cd36658d265942741b",
-      "title": "AW-500MNT-8A | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+      "sha256": "eff14097b63189e3e6f944de66613d792fca347477329e8ef167bb4225a98e93",
+      "title": "AW-500MNT-8AJR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
     },
     "AW500MNT1A": {
-      "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+      "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
       "kind": "product",
       "page_model": "AW-500MNT-1A",
       "source_references": [
-        "https://www.casio.com/intl/sitemap.xml"
+        "research/supplied-mnt-2026-12-24.json"
       ],
-      "checked_at": "2026-11-18T00:06:25.972958+00:00",
+      "checked_at": "2026-12-24",
       "status": 200,
-      "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
-      "sha256": "b6bbb304061da2cc1af958da41dbf1cd241da6a82d80e3c7ac2787a356212579",
-      "title": "AW-500MNT-1A | CASIO",
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+      "sha256": "17e59dc2c25439092522cf1be895157dd9c0adce8fb9913a16fe97144e5d3b9f",
+      "title": "AW-500MNT-1AJR | CASIO",
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
@@ -179201,6 +179201,134 @@
       "model_identity_confirmed": true,
       "has_specifications": false,
       "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+      "kind": "product",
+      "page_model": "DW-5600MNT-1",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+      "sha256": "6bf8b5edb3ee757570dd0c62781af899d70c05f69fd7865ac86ded3cbd4ff932",
+      "title": "DW-5600MNT-1JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+      "kind": "product",
+      "page_model": "DW-5600MNT-1",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+      "sha256": "79a1a42b8454e3a1d14af897115cd729e892bbc944549a28ddf5669a56a81329",
+      "title": "DW-5600MNT-1DR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+      "kind": "product",
+      "page_model": "DW-5600MNT-8",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+      "sha256": "41651bd1314c944f4b0437e184160ac3f3949f6770d87dcbc890f881912aa81a",
+      "title": "DW-5600MNT-8JR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+      "kind": "product",
+      "page_model": "DW-5600MNT-8",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+      "sha256": "2e0ecf1c999d8fd4846b41bb1c1f92d39f34bf6c16a8502e6da6a89dd3d5d38e",
+      "title": "DW-5600MNT-8DR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+      "kind": "product",
+      "page_model": "AW-500MNT-1A",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+      "sha256": "17e59dc2c25439092522cf1be895157dd9c0adce8fb9913a16fe97144e5d3b9f",
+      "title": "AW-500MNT-1AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+      "kind": "product",
+      "page_model": "AW-500MNT-1A",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+      "sha256": "6917aa8a26deb4ba1d7e17a2fe23941fea5542dae12c068755579ec4f03a0c5f",
+      "title": "AW-500MNT-1ADR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+      "kind": "product",
+      "page_model": "AW-500MNT-8A",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+      "sha256": "eff14097b63189e3e6f944de66613d792fca347477329e8ef167bb4225a98e93",
+      "title": "AW-500MNT-8AJR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+      "kind": "product",
+      "page_model": "AW-500MNT-8A",
+      "source_references": [
+        "research/supplied-mnt-2026-12-24.json"
+      ],
+      "checked_at": "2026-12-24",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+      "sha256": "96aafb5c48fa6a59d2976a376b67f38141068be4d590541caee97b23e81f1646",
+      "title": "AW-500MNT-8ADR | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true
     }
   ],
   "schema_version": 1,
@@ -179411,7 +179539,7 @@
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
     "selected_groups": 5168,
-    "checked_requests": 5988,
+    "checked_requests": 5996,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked.",
     "novdec_2026_update": {
       "checked_on": "2026-12-09",
@@ -179425,6 +179553,13 @@
       "physical_models": 13,
       "checked_exact_product_support_pages": 26,
       "added_checks": 26
+    },
+    "mnt_update": {
+      "checked_on": "2026-12-24",
+      "physical_configurations": 4,
+      "regional_aliases": 4,
+      "new_live_checks": 8,
+      "source_reference": "research/supplied-mnt-2026-12-24.json"
     }
   },
   "selection_history": [
@@ -181690,6 +181825,90 @@
         "final_url": "https://www.casio.com/intl/watches/gshock/product.DWE-5657RE-1/",
         "sha256": "dae0b36a617b8021558c42f20b62b55a0e4a11a6fa9d484912094d524acd9898",
         "title": "DWE-5657RE-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5600MNT1",
+      "checked_on": "2026-12-24",
+      "reason": "Exact Music Night Tokyo product-page recheck; earlier destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+        "kind": "product",
+        "page_model": "DW-5600MNT-1",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:05.907398+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+        "sha256": "6b2433bedfebb287b31f13ee256ba1d5ca51cf4d4b097b359294e859b28e960e",
+        "title": "DW-5600MNT-1 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "DW5600MNT8",
+      "checked_on": "2026-12-24",
+      "reason": "Exact Music Night Tokyo product-page recheck; earlier destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+        "kind": "product",
+        "page_model": "DW-5600MNT-8",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:04:06.277984+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+        "sha256": "6ff78670701d8f316f4f52d8a5ce27f277f84787f7142f924f353618aa363990",
+        "title": "DW-5600MNT-8 | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "AW500MNT1A",
+      "checked_on": "2026-12-24",
+      "reason": "Exact Music Night Tokyo product-page recheck; earlier destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+        "kind": "product",
+        "page_model": "AW-500MNT-1A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:06:25.972958+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+        "sha256": "b6bbb304061da2cc1af958da41dbf1cd241da6a82d80e3c7ac2787a356212579",
+        "title": "AW-500MNT-1A | CASIO",
+        "model_identity_confirmed": true,
+        "has_specifications": true,
+        "accepted": true
+      }
+    },
+    {
+      "reference_key": "AW500MNT8A",
+      "checked_on": "2026-12-24",
+      "reason": "Exact Music Night Tokyo product-page recheck; earlier destination retained",
+      "previous_selection": {
+        "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+        "kind": "product",
+        "page_model": "AW-500MNT-8A",
+        "source_references": [
+          "https://www.casio.com/intl/sitemap.xml"
+        ],
+        "checked_at": "2026-11-18T00:06:25.922921+00:00",
+        "status": 200,
+        "final_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+        "sha256": "c8ad2c1dd8276d726c10a92e69908931eda961d6661197cd36658d265942741b",
+        "title": "AW-500MNT-8A | CASIO",
         "model_identity_confirmed": true,
         "has_specifications": true,
         "accepted": true

@@ -1,3 +1,4 @@
+import {normalizeMntInput} from './mnt.mjs';
 import {normalizeModule3525Input} from './module3525.mjs';
 import {normalizeNovDec2026Input} from './novdec2026.mjs';
 import {normalizeSeries2500Input} from './series2500.mjs';
@@ -43,7 +44,7 @@ function prepared(index,catalog,master){
    const ownFacts=model?Object.fromEntries(Object.entries(model.specs).filter(([k])=>!model.specs.master_2026_evidence||!['worldwide_evidence','master_research_reference'].includes(k)).map(([k,f])=>[k,k==='master_2026_evidence'?Object.fromEntries(Object.entries(displaySuppliedRecord(f.value.current_record)).filter(([field])=>field!=='historical_field_values')):f.value])):{};
    const checkedFacts=model?Object.fromEntries(Object.entries(model.specs).filter(([,f])=>f.status==='verified').map(([k,f])=>[k,f.value])):{};
    const candidate=master&&row.master_row!==undefined?master.models[row.master_row]:null;const raw=candidate?.model_id===row.id?candidate:null;
-   const modules=row.module_ids.map(id=>catalog.modules[id]?.specs).filter(Boolean);
+   const modules=row.module_ids.map(id=>catalog.modules[id]?.specs).filter(Boolean).map(specs=>Object.fromEntries(Object.entries(specs).filter(([field])=>!field.endsWith('_evidence')).map(([field,fact])=>[field,fact.value])));
    const item={row,key,text:englishText(row.id+' '+row.family+' '+row.module_ids.join(' ')+' '+JSON.stringify(ownFacts)+' '+JSON.stringify(model?.specs.master_2026_evidence?{}:raw||{})+' '+JSON.stringify(modules)).toUpperCase(),checkedText:englishText(row.id+' '+JSON.stringify(checkedFacts)).toUpperCase()};
    if(row.category==='watch'){const root=compact(regionalReferenceRoot(row.id));if(!regionalRoots.has(root))regionalRoots.set(root,[]);regionalRoots.get(root).push(row)}
    byId.set(row.id,row);if(!exact.has(key))exact.set(key,[]);exact.get(key).push(row);return item;
@@ -56,7 +57,7 @@ export function indexedModel(index,id){return index?identities(index).byId.get(i
 export function exactIndexedModels(index,input){if(!index)return [];const literal=String(input).trim().toUpperCase(),key=compact(input),maps=identities(index),exact=maps.byId.get(literal);return exact?[exact]:maps.byCompact.get(key)||[]}
 export function fitmentContext(index,id){return (index.fitment_resolutions||[]).filter(r=>r.model_id===id||r.related_models.includes(id))}
 export function searchUnified(index,catalog,{query='',family='',verified=false,mode='models',page=1,pageSize=50,groupRegional=false}={},master=null){
- const q=normalizeModule3525Input(normalizeNovDec2026Input(normalizeSeries2500Input(String(query).trim().toUpperCase()))),terms=q.split(/\s+/).filter(Boolean),key=compact(q);
+ const q=normalizeMntInput(normalizeModule3525Input(normalizeNovDec2026Input(normalizeSeries2500Input(String(query).trim().toUpperCase())))),terms=q.split(/\s+/).filter(Boolean),key=compact(q);
  const explicitMembers=new Set((index.fitment_resolutions||[]).filter(r=>key&&compact(r.model_id)===key).flatMap(r=>r.related_models));
  const size=[25,50,100].includes(Number(pageSize))?Number(pageSize):50;
  const saved=prepared(index,catalog,master),identifierQuery=terms.length===1&&/[A-Z]/.test(q)&&/[0-9]/.test(q)&&saved.rows.some(item=>item.key.startsWith(key)||item.row.id.toUpperCase()===q);

@@ -88,6 +88,10 @@ def build(root=Path('.')):
     if module3525_path.exists():
         for row in load(module3525_path)['variants']:
             for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
+    mnt_path=root/'research/supplied-mnt-2026-12-24.json'
+    if mnt_path.exists():
+        for row in load(mnt_path)['variants']:
+            for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path

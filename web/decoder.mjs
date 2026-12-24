@@ -1,3 +1,4 @@
+import {decodeMnt} from './mnt.mjs';
 import {decodeModule3525} from './module3525.mjs';
 import {decodeNovDec2026} from './novdec2026.mjs';
 import {decodeSeries2500} from './series2500.mjs';
@@ -27,6 +28,7 @@ function decodeModelParts(input,data,references){
  if(!/^[A-Z0-9-]+$/.test(cleaned))return {recognized:false,reason:'Enter a Casio model or prefix using letters, numbers and hyphens.',segments:[]};
  const key=compact(cleaned),exact=data?(Object.values(data.models).find(m=>compact(m.id)===key)||Object.values(data.models).find(m=>(m.specs?.supplied_aliases?.value||[]).some(alias=>compact(alias)===key))):null;
  const matches=exactReferences(references,cleaned);
+ const mntResult=decodeMnt(cleaned,data,matches);if(mntResult)return mntResult;
  const module3525Result=decodeModule3525(cleaned,data,matches);if(module3525Result)return module3525Result;
  const monthly=decodeNovDec2026(cleaned,data,matches);if(monthly)return monthly;
  const analog2500=decodeSeries2500(cleaned,data,matches);if(analog2500)return analog2500;

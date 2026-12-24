@@ -1,0 +1,2994 @@
+[
+  {
+    "kind": "model",
+    "id": "DW-5600MNT-1",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "DW-5600MNT-1",
+          "model_base": "DW-5600MNT-1",
+          "japan_reference": "DW-5600MNT-1JR",
+          "aliases": [
+            "DW-5600MNT-1JR"
+          ],
+          "family": "DW-5600",
+          "brand_line": "G-SHOCK",
+          "collection": "MUSIC NIGHT TOKYO",
+          "collaborator": "YOSHIROTTEN",
+          "description": "Dark-gray face, green text/lettering and orange laser-beam graphics across the LCD.",
+          "display": "digital",
+          "model_color": "Dark gray",
+          "model_code_breakdown": [
+            {
+              "component": "DW",
+              "type": "prefix",
+              "meaning": "Digital + Water Resistant (200 m / 20 bar)",
+              "confidence": "SEPULKRUM interpretive decoding; product display and 200 m WR are manufacturer confirmed"
+            },
+            {
+              "component": "5600",
+              "type": "series",
+              "meaning": "G-SHOCK square 5600 family",
+              "confidence": "manufacturer-confirmed family"
+            },
+            {
+              "component": "MNT",
+              "type": "edition",
+              "meaning": "Music Night Tokyo (M = Music, N = Night, T = Tokyo)",
+              "confidence": "strong interpretation directly matching manufacturer-confirmed collection name; not a published letter-by-letter official decoder"
+            },
+            {
+              "component": "1",
+              "type": "color",
+              "meaning": "Dark/black-gray configuration; verified for this model.",
+              "confidence": "manufacturer model-specific design"
+            },
+            {
+              "component": "JR",
+              "type": "region",
+              "meaning": "Japan-market reference ending",
+              "confidence": "official Japanese product reference"
+            }
+          ],
+          "release_classification": "historical_japan_2021",
+          "japan_market_release_month": "2021-06",
+          "first_japan_release_month": "2021-06",
+          "release_date_scope": "June 2021 Japan historical release; no exact Japan day or first worldwide launch day inferred; never a 2026 new release.",
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "3229",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "DW-5600MNT-1_japan_product_archive",
+              "DW-5600MNT-1_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "support_source_id": "DW-5600MNT-1_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 3229. The combined support-linked 3229/3421/3489 guide alone does not identify one fitted module. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "uploaded_module_number": null,
+          "uploaded_module_note": "Casio model-specific support links a combined Operation Guide 3229/3421/3489; third-party CasioVault identifies 3229 for DW-5600MNT-1, but manufacturer model-to-single-module association is not established by the linked combined manual.",
+          "supplied_functions": [
+            "Stopwatch 1/100 s during first hour, 1 s after; 24 h capacity",
+            "24-hour countdown timer with auto repeat",
+            "Multifunction alarm and hourly signal",
+            "Flash alert",
+            "Blue-green EL backlight with afterglow",
+            "Full auto-calendar; 12/24 h; ±15 s/month"
+          ],
+          "module_functions_reference": "3229",
+          "checked_fields": {
+            "weight_g": 53,
+            "case_material": "Resin",
+            "band_material": "Resin",
+            "glass": "Mineral glass",
+            "color": "Dark gray",
+            "display": "digital",
+            "construction": "Shock resistant",
+            "msrp_jpy_tax_included": 13750,
+            "band_fit_mm": [
+              145,
+              205
+            ],
+            "dimensions_mm": {
+              "length": 48.9,
+              "width": 42.8,
+              "thickness": 13.4
+            },
+            "water_resistance_rating": "200 m / 20 bar",
+            "water_resistance_m": 200,
+            "water_resistance_bar": 20,
+            "display_polarity": null,
+            "first_japan_release_month": "2021-06"
+          },
+          "field_evidence": {
+            "weight_g": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "case_material": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_material": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "glass": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "color": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "construction": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "msrp_jpy_tax_included": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_fit_mm": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "dimensions_mm": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_rating": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_m": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_bar": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display_polarity": {
+              "status": "unverified",
+              "source_ids": [],
+              "scope": "No independent textual manufacturer statement of LCD polarity was established."
+            },
+            "first_japan_release_month": {
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_japan_product_archive"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Individual Japan product release specification establishes June 2021 only; no exact day or worldwide first release is inferred."
+            }
+          },
+          "identity_source_ids": [
+            "DW-5600MNT-1_japan_product",
+            "DW-5600MNT-1_japan_product_archive"
+          ],
+          "source_ids": [
+            "DW-5600MNT-1_japan_product",
+            "DW-5600MNT-1_japan_product_archive",
+            "DW-5600MNT-1_international_product",
+            "DW-5600MNT-1_international_product_archive",
+            "DW-5600MNT-1_regional_support",
+            "manual_3229",
+            "collection",
+            "collection_archive"
+          ],
+          "pending_verification_fields": [
+            "display_polarity",
+            "first_worldwide_release_date"
+          ],
+          "interpretation_status": "MNT = MUSIC NIGHT TOKYO is a strong collection-name expansion grounded in Casio text, but a Casio-issued letter-by-letter dictionary is not documented.",
+          "source_scope_notes": [
+            "Metadata releaseDate contains a day, but the visible Japanese release specification establishes only June 2021 for publication.",
+            "Manufacturer color tags and design face colors are different fields: preserve face design wording instead of substituting metadata category tags."
+          ],
+          "source_history": [
+            {
+              "date": "2026-12-24",
+              "kind": "supplied_observation",
+              "module_number": null,
+              "module_note": "Casio model-specific support links a combined Operation Guide 3229/3421/3489; third-party CasioVault identifies 3229 for DW-5600MNT-1, but manufacturer model-to-single-module association is not established by the linked combined manual.",
+              "source_document_sha256": "09a0f881985b062c7af5227438b299f45aac5aa739b46e8c167145f022335dcc"
+            },
+            {
+              "date": "2026-12-24",
+              "kind": "independent_official_observation",
+              "module_number": "3229",
+              "proof_source_ids": [
+                "DW-5600MNT-1_japan_product_archive",
+                "DW-5600MNT-1_international_product_archive"
+              ],
+              "reason": "The exact model-specific live and archived Casio product HTML independently embed moduleNumber 3229. The support-linked Operation Guide 3229/3421/3489 is retained as a combined guide and is not used alone to infer the fitted module."
+            }
+          ],
+          "exact_watch_module_observations": {
+            "battery": {
+              "value": "CR2016",
+              "source_ids": [
+                "DW-5600MNT-1_international_product",
+                "manual_3229"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            },
+            "battery_life_years_approx": {
+              "value": 2,
+              "source_ids": [
+                "DW-5600MNT-1_japan_product",
+                "DW-5600MNT-1_international_product",
+                "manual_3229"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            }
+          },
+          "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+          "official_international_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+          "official_support_url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-1/"
+        },
+        "uncertainty": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "6bf8b5edb3ee757570dd0c62781af899d70c05f69fd7865ac86ded3cbd4ff932"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230513234628/https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "28a7b47393f675b72756494edd5adbaf8280127111b36a3a42a46cbc2c6bd192",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "archive_timestamp": "20230513234628"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "79a1a42b8454e3a1d14af897115cd729e892bbc944549a28ddf5669a56a81329"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230320130006/https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "f072cf1d6c0b234cf155afd4d5a9c0aad09d25307430775a89f586ba0edf03bd",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "archive_timestamp": "20230320130006"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "5e5002907767c85adb839e06c3866993302456ed7537b99e08ac73e751f514c1"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "DW-5600MNT-1JR",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "DW-5600MNT-1JR",
+          "canonical_model": "DW-5600MNT-1",
+          "model_base": "DW-5600MNT-1",
+          "japan_reference": "DW-5600MNT-1JR",
+          "separate_physical_watch": false,
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "3229",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "DW-5600MNT-1_japan_product_archive",
+              "DW-5600MNT-1_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "support_source_id": "DW-5600MNT-1_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 3229. The combined support-linked 3229/3421/3489 guide alone does not identify one fitted module. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "scope": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+        },
+        "uncertainty": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "6bf8b5edb3ee757570dd0c62781af899d70c05f69fd7865ac86ded3cbd4ff932"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230513234628/https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "28a7b47393f675b72756494edd5adbaf8280127111b36a3a42a46cbc2c6bd192",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-1/",
+            "archive_timestamp": "20230513234628"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "79a1a42b8454e3a1d14af897115cd729e892bbc944549a28ddf5669a56a81329"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230320130006/https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "f072cf1d6c0b234cf155afd4d5a9c0aad09d25307430775a89f586ba0edf03bd",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-1/",
+            "archive_timestamp": "20230320130006"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-1/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "5e5002907767c85adb839e06c3866993302456ed7537b99e08ac73e751f514c1"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-1JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "DW-5600MNT-8",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "DW-5600MNT-8",
+          "model_base": "DW-5600MNT-8",
+          "japan_reference": "DW-5600MNT-8JR",
+          "aliases": [
+            "DW-5600MNT-8JR"
+          ],
+          "family": "DW-5600",
+          "brand_line": "G-SHOCK",
+          "collection": "MUSIC NIGHT TOKYO",
+          "collaborator": "YOSHIROTTEN",
+          "description": "Light-gray face, orange lettering and green laser-beam graphics across the LCD.",
+          "display": "digital",
+          "model_color": "Light gray",
+          "model_code_breakdown": [
+            {
+              "component": "DW",
+              "type": "prefix",
+              "meaning": "Digital + Water Resistant (200 m / 20 bar)",
+              "confidence": "SEPULKRUM interpretive decoding; product display and 200 m WR are manufacturer confirmed"
+            },
+            {
+              "component": "5600",
+              "type": "series",
+              "meaning": "G-SHOCK square 5600 family",
+              "confidence": "manufacturer-confirmed family"
+            },
+            {
+              "component": "MNT",
+              "type": "edition",
+              "meaning": "Music Night Tokyo (M = Music, N = Night, T = Tokyo)",
+              "confidence": "strong interpretation directly matching manufacturer-confirmed collection name; not a published letter-by-letter official decoder"
+            },
+            {
+              "component": "8",
+              "type": "color",
+              "meaning": "Light gray configuration; verified for this model.",
+              "confidence": "manufacturer model-specific design"
+            },
+            {
+              "component": "JR",
+              "type": "region",
+              "meaning": "Japan-market reference ending",
+              "confidence": "official Japanese product reference"
+            }
+          ],
+          "release_classification": "historical_japan_2021",
+          "japan_market_release_month": "2021-06",
+          "first_japan_release_month": "2021-06",
+          "release_date_scope": "June 2021 Japan historical release; no exact Japan day or first worldwide launch day inferred; never a 2026 new release.",
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "3229",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "DW-5600MNT-8_japan_product_archive",
+              "DW-5600MNT-8_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "support_source_id": "DW-5600MNT-8_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 3229. The combined support-linked 3229/3421/3489 guide alone does not identify one fitted module. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "uploaded_module_number": null,
+          "uploaded_module_note": "Casio model-specific support links combined Operation Guide 3229/3421/3489. Do not assign a single factory module with official certainty without direct independent Casio proof.",
+          "supplied_functions": [
+            "Stopwatch 1/100 s during first hour, 1 s after; 24 h capacity",
+            "24-hour countdown timer with auto repeat",
+            "Multifunction alarm and hourly signal",
+            "Flash alert",
+            "Blue-green EL backlight with afterglow",
+            "Full auto-calendar; 12/24 h; ±15 s/month"
+          ],
+          "module_functions_reference": "3229",
+          "checked_fields": {
+            "weight_g": 53,
+            "case_material": "Resin",
+            "band_material": "Resin",
+            "glass": "Mineral glass",
+            "color": "Light gray",
+            "display": "digital",
+            "construction": "Shock resistant",
+            "msrp_jpy_tax_included": 13750,
+            "band_fit_mm": [
+              145,
+              205
+            ],
+            "dimensions_mm": {
+              "length": 48.9,
+              "width": 42.8,
+              "thickness": 13.4
+            },
+            "water_resistance_rating": "200 m / 20 bar",
+            "water_resistance_m": 200,
+            "water_resistance_bar": 20,
+            "display_polarity": null,
+            "first_japan_release_month": "2021-06"
+          },
+          "field_evidence": {
+            "weight_g": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "case_material": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_material": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "glass": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "color": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "construction": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "msrp_jpy_tax_included": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_fit_mm": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "dimensions_mm": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_rating": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_m": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_bar": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display_polarity": {
+              "status": "unverified",
+              "source_ids": [],
+              "scope": "No independent textual manufacturer statement of LCD polarity was established."
+            },
+            "first_japan_release_month": {
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_japan_product_archive"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Individual Japan product release specification establishes June 2021 only; no exact day or worldwide first release is inferred."
+            }
+          },
+          "identity_source_ids": [
+            "DW-5600MNT-8_japan_product",
+            "DW-5600MNT-8_japan_product_archive"
+          ],
+          "source_ids": [
+            "DW-5600MNT-8_japan_product",
+            "DW-5600MNT-8_japan_product_archive",
+            "DW-5600MNT-8_international_product",
+            "DW-5600MNT-8_international_product_archive",
+            "DW-5600MNT-8_regional_support",
+            "manual_3229",
+            "collection",
+            "collection_archive"
+          ],
+          "pending_verification_fields": [
+            "display_polarity",
+            "first_worldwide_release_date"
+          ],
+          "interpretation_status": "MNT = MUSIC NIGHT TOKYO is a strong collection-name expansion grounded in Casio text, but a Casio-issued letter-by-letter dictionary is not documented.",
+          "source_scope_notes": [
+            "Metadata releaseDate contains a day, but the visible Japanese release specification establishes only June 2021 for publication.",
+            "Manufacturer color tags and design face colors are different fields: preserve face design wording instead of substituting metadata category tags."
+          ],
+          "source_history": [
+            {
+              "date": "2026-12-24",
+              "kind": "supplied_observation",
+              "module_number": null,
+              "module_note": "Casio model-specific support links combined Operation Guide 3229/3421/3489. Do not assign a single factory module with official certainty without direct independent Casio proof.",
+              "source_document_sha256": "09a0f881985b062c7af5227438b299f45aac5aa739b46e8c167145f022335dcc"
+            },
+            {
+              "date": "2026-12-24",
+              "kind": "independent_official_observation",
+              "module_number": "3229",
+              "proof_source_ids": [
+                "DW-5600MNT-8_japan_product_archive",
+                "DW-5600MNT-8_international_product_archive"
+              ],
+              "reason": "The exact model-specific live and archived Casio product HTML independently embed moduleNumber 3229. The support-linked Operation Guide 3229/3421/3489 is retained as a combined guide and is not used alone to infer the fitted module."
+            }
+          ],
+          "exact_watch_module_observations": {
+            "battery": {
+              "value": "CR2016",
+              "source_ids": [
+                "DW-5600MNT-8_international_product",
+                "manual_3229"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            },
+            "battery_life_years_approx": {
+              "value": 2,
+              "source_ids": [
+                "DW-5600MNT-8_japan_product",
+                "DW-5600MNT-8_international_product",
+                "manual_3229"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            }
+          },
+          "official_product_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+          "official_international_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+          "official_support_url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-8/"
+        },
+        "uncertainty": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "41651bd1314c944f4b0437e184160ac3f3949f6770d87dcbc890f881912aa81a"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230513234628/https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "169f4e62f2adcd89f7df6617b9ae31c0e5f6f322ce8ecb7ec9bd74af7b19fa18",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "archive_timestamp": "20230513234628"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "2e0ecf1c999d8fd4846b41bb1c1f92d39f34bf6c16a8502e6da6a89dd3d5d38e"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230326061512/https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "90a5207cf593a4f13a77e7e396300c31c4a8f9e5e107b5287322d52b6b3d6434",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "archive_timestamp": "20230326061512"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "9fdb7c4af6716f4800c8f5459299e0e29a6bddac6e007b085b2b5b33ff6311e7"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8 / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "DW-5600MNT-8JR",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "DW-5600MNT-8JR",
+          "canonical_model": "DW-5600MNT-8",
+          "model_base": "DW-5600MNT-8",
+          "japan_reference": "DW-5600MNT-8JR",
+          "separate_physical_watch": false,
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "3229",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "DW-5600MNT-8_japan_product_archive",
+              "DW-5600MNT-8_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "guide_modules": [
+              "3229",
+              "3421",
+              "3489"
+            ],
+            "support_source_id": "DW-5600MNT-8_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 3229. The combined support-linked 3229/3421/3489 guide alone does not identify one fitted module. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "scope": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+        },
+        "uncertainty": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "41651bd1314c944f4b0437e184160ac3f3949f6770d87dcbc890f881912aa81a"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230513234628/https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "169f4e62f2adcd89f7df6617b9ae31c0e5f6f322ce8ecb7ec9bd74af7b19fa18",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.DW-5600MNT-8/",
+            "archive_timestamp": "20230513234628"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "2e0ecf1c999d8fd4846b41bb1c1f92d39f34bf6c16a8502e6da6a89dd3d5d38e"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230326061512/https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "90a5207cf593a4f13a77e7e396300c31c4a8f9e5e107b5287322d52b6b3d6434",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.DW-5600MNT-8/",
+            "archive_timestamp": "20230326061512"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.DW-5600MNT-8/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "9fdb7c4af6716f4800c8f5459299e0e29a6bddac6e007b085b2b5b33ff6311e7"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "DW-5600MNT-8JR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "AW-500MNT-1A",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "AW-500MNT-1A",
+          "model_base": "AW-500MNT-1A",
+          "japan_reference": "AW-500MNT-1AJR",
+          "aliases": [
+            "AW-500MNT-1AJR"
+          ],
+          "family": "AW-500",
+          "brand_line": "G-SHOCK",
+          "collection": "MUSIC NIGHT TOKYO",
+          "collaborator": "YOSHIROTTEN",
+          "description": "Dark-gray analog face with orange laser-dot design.",
+          "display": "analog-digital",
+          "model_color": "Dark gray",
+          "model_code_breakdown": [
+            {
+              "component": "AW",
+              "type": "prefix",
+              "meaning": "Analog-digital + Water Resistant (200 m / 20 bar)",
+              "confidence": "SEPULKRUM interpretive decoding; product display and 200 m WR are manufacturer confirmed"
+            },
+            {
+              "component": "500",
+              "type": "series",
+              "meaning": "G-SHOCK original analog-digital AW-500 series",
+              "confidence": "manufacturer-confirmed family"
+            },
+            {
+              "component": "MNT",
+              "type": "edition",
+              "meaning": "Music Night Tokyo (M = Music, N = Night, T = Tokyo)",
+              "confidence": "strong interpretation directly matching manufacturer-confirmed collection name; not a published letter-by-letter official decoder"
+            },
+            {
+              "component": "1A",
+              "type": "color",
+              "meaning": "Dark/black-gray dial configuration; preserve complete 1A.",
+              "confidence": "manufacturer model-specific design"
+            },
+            {
+              "component": "JR",
+              "type": "region",
+              "meaning": "Japan-market reference ending",
+              "confidence": "official Japanese product reference"
+            }
+          ],
+          "release_classification": "historical_japan_2021",
+          "japan_market_release_month": "2021-06",
+          "first_japan_release_month": "2021-06",
+          "release_date_scope": "June 2021 Japan historical release; no exact Japan day or first worldwide launch day inferred; never a 2026 new release.",
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "5416",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "AW-500MNT-1A_japan_product_archive",
+              "AW-500MNT-1A_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [],
+            "guide_modules": [
+              "5416"
+            ],
+            "support_source_id": "AW-500MNT-1A_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 5416; its individual Casio support page separately links Operation Guide 5416. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "uploaded_module_number": "5416",
+          "uploaded_module_note": "Casio model-specific support links the official Operation Guide 5416.",
+          "supplied_functions": [
+            "Analog hour/minute hands plus digital readout",
+            "Dual time",
+            "Stopwatch 1/100 s during first hour, 1 s after; 24 h capacity",
+            "Daily alarm",
+            "Blue-green EL backlight with afterglow",
+            "Neobrite luminous marking",
+            "Full auto-calendar; 12/24 h; ±15 s/month"
+          ],
+          "module_functions_reference": "5416",
+          "checked_fields": {
+            "weight_g": 58,
+            "case_material": "Resin",
+            "band_material": "Resin",
+            "glass": "Mineral glass",
+            "color": "Dark gray",
+            "display": "analog-digital",
+            "construction": "Shock resistant",
+            "msrp_jpy_tax_included": 15950,
+            "band_fit_mm": [
+              145,
+              215
+            ],
+            "neobrite": {
+              "present": true,
+              "scope": "Watch exterior/luminous dial markings; not a generic module function."
+            },
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 47.7,
+              "thickness": 14.7
+            },
+            "water_resistance_rating": "200 m / 20 bar",
+            "water_resistance_m": 200,
+            "water_resistance_bar": 20,
+            "display_polarity": null,
+            "first_japan_release_month": "2021-06"
+          },
+          "field_evidence": {
+            "weight_g": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "case_material": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_material": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "glass": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "color": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "construction": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "msrp_jpy_tax_included": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_fit_mm": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "neobrite": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "dimensions_mm": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_rating": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_m": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_bar": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display_polarity": {
+              "status": "unverified",
+              "source_ids": [],
+              "scope": "No independent textual manufacturer statement of LCD polarity was established."
+            },
+            "first_japan_release_month": {
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_japan_product_archive"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Individual Japan product release specification establishes June 2021 only; no exact day or worldwide first release is inferred."
+            }
+          },
+          "identity_source_ids": [
+            "AW-500MNT-1A_japan_product",
+            "AW-500MNT-1A_japan_product_archive"
+          ],
+          "source_ids": [
+            "AW-500MNT-1A_japan_product",
+            "AW-500MNT-1A_japan_product_archive",
+            "AW-500MNT-1A_international_product",
+            "AW-500MNT-1A_international_product_archive",
+            "AW-500MNT-1A_regional_support",
+            "manual_5416",
+            "collection",
+            "collection_archive"
+          ],
+          "pending_verification_fields": [
+            "display_polarity",
+            "first_worldwide_release_date"
+          ],
+          "interpretation_status": "MNT = MUSIC NIGHT TOKYO is a strong collection-name expansion grounded in Casio text, but a Casio-issued letter-by-letter dictionary is not documented.",
+          "source_scope_notes": [
+            "Metadata releaseDate contains a day, but the visible Japanese release specification establishes only June 2021 for publication.",
+            "Manufacturer color tags and design face colors are different fields: preserve face design wording instead of substituting metadata category tags."
+          ],
+          "source_history": [
+            {
+              "date": "2026-12-24",
+              "kind": "supplied_observation",
+              "module_number": "5416",
+              "module_note": "Casio model-specific support links the official Operation Guide 5416.",
+              "source_document_sha256": "09a0f881985b062c7af5227438b299f45aac5aa739b46e8c167145f022335dcc"
+            },
+            {
+              "date": "2026-12-24",
+              "kind": "independent_official_observation",
+              "module_number": "5416",
+              "proof_source_ids": [
+                "AW-500MNT-1A_japan_product_archive",
+                "AW-500MNT-1A_international_product_archive"
+              ],
+              "reason": "Exact live and archived Casio product HTML embed moduleNumber 5416. Exact Singapore support page links Operation Guide 5416."
+            }
+          ],
+          "exact_watch_module_observations": {
+            "battery": {
+              "value": "CR2016",
+              "source_ids": [
+                "AW-500MNT-1A_international_product",
+                "manual_5416"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            },
+            "battery_life_years_approx": {
+              "value": 7,
+              "source_ids": [
+                "AW-500MNT-1A_japan_product",
+                "AW-500MNT-1A_international_product",
+                "manual_5416"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            }
+          },
+          "official_product_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+          "official_international_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+          "official_support_url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-1A/"
+        },
+        "uncertainty": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "17e59dc2c25439092522cf1be895157dd9c0adce8fb9913a16fe97144e5d3b9f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230207111131/https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "fa91e5e351c5ac63d4d6cfb773c959fc1618ac1d2671dfb1f1da548a37f80581",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "archive_timestamp": "20230207111131"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "6917aa8a26deb4ba1d7e17a2fe23941fea5542dae12c068755579ec4f03a0c5f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20250121115133/https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "f5eac32c6562a74a3cb93c23ab3f0728a30d7d48f9eff559b73aa10712c06ee0",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "archive_timestamp": "20250121115133"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "96b31982e3ada21be71cd425c72162328ebb7bf4dd8f7b79901071bdd6733d2d"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "8f955f234fa91d10df824b0c3f6a4055172fe943196e447248e47fd324c61aa3"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "AW-500MNT-1AJR",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "AW-500MNT-1AJR",
+          "canonical_model": "AW-500MNT-1A",
+          "model_base": "AW-500MNT-1A",
+          "japan_reference": "AW-500MNT-1AJR",
+          "separate_physical_watch": false,
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "5416",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "AW-500MNT-1A_japan_product_archive",
+              "AW-500MNT-1A_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [],
+            "guide_modules": [
+              "5416"
+            ],
+            "support_source_id": "AW-500MNT-1A_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 5416; its individual Casio support page separately links Operation Guide 5416. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "scope": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+        },
+        "uncertainty": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "17e59dc2c25439092522cf1be895157dd9c0adce8fb9913a16fe97144e5d3b9f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230207111131/https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "fa91e5e351c5ac63d4d6cfb773c959fc1618ac1d2671dfb1f1da548a37f80581",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-1A/",
+            "archive_timestamp": "20230207111131"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "6917aa8a26deb4ba1d7e17a2fe23941fea5542dae12c068755579ec4f03a0c5f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20250121115133/https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "f5eac32c6562a74a3cb93c23ab3f0728a30d7d48f9eff559b73aa10712c06ee0",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-1A/",
+            "archive_timestamp": "20250121115133"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-1A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "96b31982e3ada21be71cd425c72162328ebb7bf4dd8f7b79901071bdd6733d2d"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "8f955f234fa91d10df824b0c3f6a4055172fe943196e447248e47fd324c61aa3"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-1AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "AW-500MNT-8A",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "AW-500MNT-8A",
+          "model_base": "AW-500MNT-8A",
+          "japan_reference": "AW-500MNT-8AJR",
+          "aliases": [
+            "AW-500MNT-8AJR"
+          ],
+          "family": "AW-500",
+          "brand_line": "G-SHOCK",
+          "collection": "MUSIC NIGHT TOKYO",
+          "collaborator": "YOSHIROTTEN",
+          "description": "Light-gray analog face with green laser-dot design.",
+          "display": "analog-digital",
+          "model_color": "Light gray",
+          "model_code_breakdown": [
+            {
+              "component": "AW",
+              "type": "prefix",
+              "meaning": "Analog-digital + Water Resistant (200 m / 20 bar)",
+              "confidence": "SEPULKRUM interpretive decoding; product display and 200 m WR are manufacturer confirmed"
+            },
+            {
+              "component": "500",
+              "type": "series",
+              "meaning": "G-SHOCK original analog-digital AW-500 series",
+              "confidence": "manufacturer-confirmed family"
+            },
+            {
+              "component": "MNT",
+              "type": "edition",
+              "meaning": "Music Night Tokyo (M = Music, N = Night, T = Tokyo)",
+              "confidence": "strong interpretation directly matching manufacturer-confirmed collection name; not a published letter-by-letter official decoder"
+            },
+            {
+              "component": "8A",
+              "type": "color",
+              "meaning": "Light gray dial configuration; preserve complete 8A.",
+              "confidence": "manufacturer model-specific design"
+            },
+            {
+              "component": "JR",
+              "type": "region",
+              "meaning": "Japan-market reference ending",
+              "confidence": "official Japanese product reference"
+            }
+          ],
+          "release_classification": "historical_japan_2021",
+          "japan_market_release_month": "2021-06",
+          "first_japan_release_month": "2021-06",
+          "release_date_scope": "June 2021 Japan historical release; no exact Japan day or first worldwide launch day inferred; never a 2026 new release.",
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "5416",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "AW-500MNT-8A_japan_product_archive",
+              "AW-500MNT-8A_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [],
+            "guide_modules": [
+              "5416"
+            ],
+            "support_source_id": "AW-500MNT-8A_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 5416; its individual Casio support page separately links Operation Guide 5416. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "uploaded_module_number": "5416",
+          "uploaded_module_note": "Casio model-specific Singapore support links Operation Guide 5416.",
+          "supplied_functions": [
+            "Analog hour/minute hands plus digital readout",
+            "Dual time",
+            "Stopwatch 1/100 s during first hour, 1 s after; 24 h capacity",
+            "Daily alarm",
+            "Blue-green EL backlight with afterglow",
+            "Neobrite luminous marking",
+            "Full auto-calendar; 12/24 h; ±15 s/month"
+          ],
+          "module_functions_reference": "5416",
+          "checked_fields": {
+            "weight_g": 58,
+            "case_material": "Resin",
+            "band_material": "Resin",
+            "glass": "Mineral glass",
+            "color": "Light gray",
+            "display": "analog-digital",
+            "construction": "Shock resistant",
+            "msrp_jpy_tax_included": 15950,
+            "band_fit_mm": [
+              145,
+              215
+            ],
+            "neobrite": {
+              "present": true,
+              "scope": "Watch exterior/luminous dial markings; not a generic module function."
+            },
+            "dimensions_mm": {
+              "length": 55.2,
+              "width": 47.7,
+              "thickness": 14.7
+            },
+            "water_resistance_rating": "200 m / 20 bar",
+            "water_resistance_m": 200,
+            "water_resistance_bar": 20,
+            "display_polarity": null,
+            "first_japan_release_month": "2021-06"
+          },
+          "field_evidence": {
+            "weight_g": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "case_material": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_material": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "glass": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "color": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "construction": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "msrp_jpy_tax_included": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "band_fit_mm": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "neobrite": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "dimensions_mm": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_rating": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_m": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "water_resistance_bar": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Exact-model manufacturer field checked separately from supplied interpretation."
+            },
+            "display_polarity": {
+              "status": "unverified",
+              "source_ids": [],
+              "scope": "No independent textual manufacturer statement of LCD polarity was established."
+            },
+            "first_japan_release_month": {
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_japan_product_archive"
+              ],
+              "status": "manufacturer_confirmed",
+              "scope": "Individual Japan product release specification establishes June 2021 only; no exact day or worldwide first release is inferred."
+            }
+          },
+          "identity_source_ids": [
+            "AW-500MNT-8A_japan_product",
+            "AW-500MNT-8A_japan_product_archive"
+          ],
+          "source_ids": [
+            "AW-500MNT-8A_japan_product",
+            "AW-500MNT-8A_japan_product_archive",
+            "AW-500MNT-8A_international_product",
+            "AW-500MNT-8A_international_product_archive",
+            "AW-500MNT-8A_regional_support",
+            "manual_5416",
+            "collection",
+            "collection_archive"
+          ],
+          "pending_verification_fields": [
+            "display_polarity",
+            "first_worldwide_release_date"
+          ],
+          "interpretation_status": "MNT = MUSIC NIGHT TOKYO is a strong collection-name expansion grounded in Casio text, but a Casio-issued letter-by-letter dictionary is not documented.",
+          "source_scope_notes": [
+            "Metadata releaseDate contains a day, but the visible Japanese release specification establishes only June 2021 for publication.",
+            "Manufacturer color tags and design face colors are different fields: preserve face design wording instead of substituting metadata category tags."
+          ],
+          "source_history": [
+            {
+              "date": "2026-12-24",
+              "kind": "supplied_observation",
+              "module_number": "5416",
+              "module_note": "Casio model-specific Singapore support links Operation Guide 5416.",
+              "source_document_sha256": "09a0f881985b062c7af5227438b299f45aac5aa739b46e8c167145f022335dcc"
+            },
+            {
+              "date": "2026-12-24",
+              "kind": "independent_official_observation",
+              "module_number": "5416",
+              "proof_source_ids": [
+                "AW-500MNT-8A_japan_product_archive",
+                "AW-500MNT-8A_international_product_archive"
+              ],
+              "reason": "Exact live and archived Casio product HTML embed moduleNumber 5416. Exact Singapore support page links Operation Guide 5416."
+            }
+          ],
+          "exact_watch_module_observations": {
+            "battery": {
+              "value": "CR2016",
+              "source_ids": [
+                "AW-500MNT-8A_international_product",
+                "manual_5416"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            },
+            "battery_life_years_approx": {
+              "value": 7,
+              "source_ids": [
+                "AW-500MNT-8A_japan_product",
+                "AW-500MNT-8A_international_product",
+                "manual_5416"
+              ],
+              "scope": "Product-specific observation corroborating its linked manual; active function facts remain on the module."
+            }
+          },
+          "official_product_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+          "official_international_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+          "official_support_url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-8A/"
+        },
+        "uncertainty": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "eff14097b63189e3e6f944de66613d792fca347477329e8ef167bb4225a98e93"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230203010951/https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "4c4c262d419c4d4fea60a75c07a042ed522f28e94476ae9c965f77967cb3a5a7",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "archive_timestamp": "20230203010951"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "96aafb5c48fa6a59d2976a376b67f38141068be4d590541caee97b23e81f1646"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20250121102856/https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "d238294012305a27368840374ec237c78edc8606ace284284830656c51ba88a0",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "archive_timestamp": "20250121102856"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "b1149d4652ed0825bf0f8c9077870b2a86312210ccb935c2d11a49e7bf5f070f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "8f955f234fa91d10df824b0c3f6a4055172fe943196e447248e47fd324c61aa3"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8A / mnt_evidence",
+            "evidence": "Exact historical MUSIC NIGHT TOKYO watch. Supplied decoder meanings and source observations retain their individual confidence; movement functions and physical watch properties remain separate.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "AW-500MNT-8AJR",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "model": "AW-500MNT-8AJR",
+          "canonical_model": "AW-500MNT-8A",
+          "model_base": "AW-500MNT-8A",
+          "japan_reference": "AW-500MNT-8AJR",
+          "separate_physical_watch": false,
+          "module_association": {
+            "status": "individually_confirmed",
+            "module_number": "5416",
+            "proof_kind": "exact_archived_product_metadata",
+            "proof_source_ids": [
+              "AW-500MNT-8A_japan_product_archive",
+              "AW-500MNT-8A_international_product_archive"
+            ],
+            "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "guide_scope": "Model-to-guide association. Combined-guide scope does not alone establish one fitted module.",
+            "combined_guide_modules": [],
+            "guide_modules": [
+              "5416"
+            ],
+            "support_source_id": "AW-500MNT-8A_regional_support",
+            "support_status": "individually_confirmed_guide_link",
+            "scope": "Exact individually archived manufacturer product HTML identifies this model and moduleNumber 5416; its individual Casio support page separately links Operation Guide 5416. A module number is not physical parts interchangeability or exterior evidence."
+          },
+          "scope": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+        },
+        "uncertainty": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "eff14097b63189e3e6f944de66613d792fca347477329e8ef167bb4225a98e93"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230203010951/https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "4c4c262d419c4d4fea60a75c07a042ed522f28e94476ae9c965f77967cb3a5a7",
+            "original_url": "https://www.casio.com/jp/watches/gshock/product.AW-500MNT-8A/",
+            "archive_timestamp": "20230203010951"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "96aafb5c48fa6a59d2976a376b67f38141068be4d590541caee97b23e81f1646"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20250121102856/https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact product page; physical fields and model identity are model-specific. Metadata labels are observations and do not add identities.",
+            "snapshot_sha256": "d238294012305a27368840374ec237c78edc8606ace284284830656c51ba88a0",
+            "original_url": "https://www.casio.com/intl/watches/gshock/product.AW-500MNT-8A/",
+            "archive_timestamp": "20250121102856"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/sg/watches/gshock/support.AW-500MNT-8A/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Exact model support-to-operating-guide link; a combined guide alone cannot establish a single fitted module.",
+            "snapshot_sha256": "b1149d4652ed0825bf0f8c9077870b2a86312210ccb935c2d11a49e7bf5f070f"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "8f955f234fa91d10df824b0c3f6a4055172fe943196e447248e47fd324c61aa3"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "14d37fe0d011081e30ee0e4c3b1bb628f5b308f9eb676bcefa670dd4d8347c03"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20230402091215/https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "accessed": "2026-12-24",
+            "locator": "AW-500MNT-8AJR / mnt_evidence",
+            "evidence": "Documented reference spelling for this same physical watch; facts remain on its preserved canonical record.",
+            "scope_note": "Official Singapore MUSIC NIGHT TOKYO collection and collaboration description; Japan release month is checked on individual Japan products.",
+            "snapshot_sha256": "9b0be550ca8632dc55022a4129dd2a64c3e453b64273e551600f3b56482c77ec",
+            "original_url": "https://gshock.casio.com/sg/g-news/new-releases/2021/music-night-tokyo-series/",
+            "archive_timestamp": "20230402091215"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "module",
+    "id": "3229",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "module": "3229",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+          "manual_title": "Operation Guide 3229/3421/3489",
+          "manual_revision": "MA2003-EA",
+          "guide_modules": [
+            "3229",
+            "3421",
+            "3489"
+          ],
+          "source_ids": [
+            "manual_3229",
+            "manual_3229_archive"
+          ],
+          "scope": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+          "checked_fields": {
+            "accuracy_seconds_per_month": 15,
+            "accuracy_condition": "At normal temperature",
+            "power_supply": {
+              "battery_type": "CR2016",
+              "count": 1
+            },
+            "battery_cell": "CR2016",
+            "battery_runtime": {
+              "years_approx": 2,
+              "usage_assumption": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+            },
+            "calendar": {
+              "type": "full_auto",
+              "start_year": 2000,
+              "end_year": 2099,
+              "time_formats": [
+                "12-hour",
+                "24-hour"
+              ]
+            },
+            "stopwatch": {
+              "resolution_seconds_first_hour": 0.01,
+              "resolution_seconds_after_first_hour": 1,
+              "measuring_capacity": "23:59:59",
+              "capacity_hours": 24,
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "alarm_count": 1,
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true,
+              "flash_alert": true
+            },
+            "timer": {
+              "measurement_unit_seconds": 1,
+              "min_countdown_seconds": 1,
+              "max_countdown_seconds": 86400,
+              "range_hours": 24,
+              "auto_repeat": true
+            },
+            "supplied_module_specifications": {
+              "timekeeping": {
+                "display": "Digital",
+                "fields": [
+                  "hour",
+                  "minute",
+                  "second",
+                  "pm",
+                  "month",
+                  "date",
+                  "day of week"
+                ],
+                "formats": [
+                  "12-hour",
+                  "24-hour"
+                ],
+                "calendar": "Full auto-calendar, years 2000–2099",
+                "accuracy_seconds_per_month": 15
+              },
+              "alarm": {
+                "type": "Multi-function alarm",
+                "types": [
+                  "daily",
+                  "date",
+                  "1-month",
+                  "monthly"
+                ],
+                "hourly_time_signal": true,
+                "duration_seconds": 20
+              },
+              "flash_alert": {
+                "supported": true,
+                "triggers": [
+                  "alarm",
+                  "countdown timer alarm",
+                  "hourly time signal"
+                ]
+              }
+            }
+          },
+          "functions": {
+            "timekeeping": {
+              "display": "Digital",
+              "fields": [
+                "hour",
+                "minute",
+                "second",
+                "pm",
+                "month",
+                "date",
+                "day of week"
+              ],
+              "formats": [
+                "12-hour",
+                "24-hour"
+              ],
+              "calendar": "Full auto-calendar, years 2000–2099",
+              "accuracy_seconds_per_month": 15
+            },
+            "stopwatch": {
+              "unit_first_60_minutes": "1/100 second",
+              "unit_after_60_minutes": "1 second",
+              "capacity": "23:59:59 (nominal 24 hours)",
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "countdown_timer": {
+              "unit": "1 second",
+              "setting_range": "1 second to 24 hours",
+              "auto_repeat": true
+            },
+            "alarm": {
+              "type": "Multi-function alarm",
+              "types": [
+                "daily",
+                "date",
+                "1-month",
+                "monthly"
+              ],
+              "hourly_time_signal": true,
+              "duration_seconds": 20
+            },
+            "flash_alert": {
+              "supported": true,
+              "triggers": [
+                "alarm",
+                "countdown timer alarm",
+                "hourly time signal"
+              ]
+            },
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true
+            }
+          },
+          "field_notes": {
+            "battery_cell": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "battery_runtime": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+          },
+          "watch_physical_fields_excluded": [
+            "case size",
+            "weight",
+            "materials",
+            "crystal",
+            "water resistance",
+            "face color",
+            "graphic styling",
+            "Neobrite"
+          ],
+          "source_notes": [
+            "Manual battery exception: module 3489 uses CR1616, not CR2016.",
+            "EL Blue Green color is verified per exact watch product page, not generalized from the shared manual."
+          ]
+        },
+        "uncertainty": "Operating-guide functions for Module 3229 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "3229 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3229 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3229 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3229 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20241125061005/https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3229 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3229 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "ce8f5681a1475047624b09baba75fc539a0f26a5a9a3003ab8e2978c6572ecc2",
+            "original_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "archive_timestamp": "20241125061005"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "module",
+    "id": "3421",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "module": "3421",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+          "manual_title": "Operation Guide 3229/3421/3489",
+          "manual_revision": "MA2003-EA",
+          "guide_modules": [
+            "3229",
+            "3421",
+            "3489"
+          ],
+          "source_ids": [
+            "manual_3229",
+            "manual_3229_archive"
+          ],
+          "scope": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+          "checked_fields": {
+            "accuracy_seconds_per_month": 15,
+            "accuracy_condition": "At normal temperature",
+            "power_supply": {
+              "battery_type": "CR2016",
+              "count": 1
+            },
+            "battery_cell": "CR2016",
+            "battery_runtime": {
+              "years_approx": 2,
+              "usage_assumption": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+            },
+            "calendar": {
+              "type": "full_auto",
+              "start_year": 2000,
+              "end_year": 2099,
+              "time_formats": [
+                "12-hour",
+                "24-hour"
+              ]
+            },
+            "stopwatch": {
+              "resolution_seconds_first_hour": 0.01,
+              "resolution_seconds_after_first_hour": 1,
+              "measuring_capacity": "23:59:59",
+              "capacity_hours": 24,
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "alarm_count": 1,
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true,
+              "flash_alert": true
+            },
+            "timer": {
+              "measurement_unit_seconds": 1,
+              "min_countdown_seconds": 1,
+              "max_countdown_seconds": 86400,
+              "range_hours": 24,
+              "auto_repeat": true
+            },
+            "supplied_module_specifications": {
+              "timekeeping": {
+                "display": "Digital",
+                "fields": [
+                  "hour",
+                  "minute",
+                  "second",
+                  "pm",
+                  "month",
+                  "date",
+                  "day of week"
+                ],
+                "formats": [
+                  "12-hour",
+                  "24-hour"
+                ],
+                "calendar": "Full auto-calendar, years 2000–2099",
+                "accuracy_seconds_per_month": 15
+              },
+              "alarm": {
+                "type": "Multi-function alarm",
+                "types": [
+                  "daily",
+                  "date",
+                  "1-month",
+                  "monthly"
+                ],
+                "hourly_time_signal": true,
+                "duration_seconds": 20
+              },
+              "flash_alert": {
+                "supported": true,
+                "triggers": [
+                  "alarm",
+                  "countdown timer alarm",
+                  "hourly time signal"
+                ]
+              }
+            }
+          },
+          "functions": {
+            "timekeeping": {
+              "display": "Digital",
+              "fields": [
+                "hour",
+                "minute",
+                "second",
+                "pm",
+                "month",
+                "date",
+                "day of week"
+              ],
+              "formats": [
+                "12-hour",
+                "24-hour"
+              ],
+              "calendar": "Full auto-calendar, years 2000–2099",
+              "accuracy_seconds_per_month": 15
+            },
+            "stopwatch": {
+              "unit_first_60_minutes": "1/100 second",
+              "unit_after_60_minutes": "1 second",
+              "capacity": "23:59:59 (nominal 24 hours)",
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "countdown_timer": {
+              "unit": "1 second",
+              "setting_range": "1 second to 24 hours",
+              "auto_repeat": true
+            },
+            "alarm": {
+              "type": "Multi-function alarm",
+              "types": [
+                "daily",
+                "date",
+                "1-month",
+                "monthly"
+              ],
+              "hourly_time_signal": true,
+              "duration_seconds": 20
+            },
+            "flash_alert": {
+              "supported": true,
+              "triggers": [
+                "alarm",
+                "countdown timer alarm",
+                "hourly time signal"
+              ]
+            },
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true
+            }
+          },
+          "field_notes": {
+            "battery_cell": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "battery_runtime": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+          },
+          "watch_physical_fields_excluded": [
+            "case size",
+            "weight",
+            "materials",
+            "crystal",
+            "water resistance",
+            "face color",
+            "graphic styling",
+            "Neobrite"
+          ],
+          "source_notes": [
+            "Manual battery exception: module 3489 uses CR1616, not CR2016.",
+            "EL Blue Green color is verified per exact watch product page, not generalized from the shared manual."
+          ]
+        },
+        "uncertainty": "Operating-guide functions for Module 3421 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "3421 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3421 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3421 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3421 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20241125061005/https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3421 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3421 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "ce8f5681a1475047624b09baba75fc539a0f26a5a9a3003ab8e2978c6572ecc2",
+            "original_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "archive_timestamp": "20241125061005"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "module",
+    "id": "3489",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "module": "3489",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+          "manual_title": "Operation Guide 3229/3421/3489",
+          "manual_revision": "MA2003-EA",
+          "guide_modules": [
+            "3229",
+            "3421",
+            "3489"
+          ],
+          "source_ids": [
+            "manual_3229",
+            "manual_3229_archive"
+          ],
+          "scope": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+          "checked_fields": {
+            "accuracy_seconds_per_month": 15,
+            "accuracy_condition": "At normal temperature",
+            "power_supply": {
+              "battery_type": "CR1616",
+              "count": 1
+            },
+            "battery_cell": "CR1616",
+            "battery_runtime": {
+              "years_approx": 2,
+              "usage_assumption": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+            },
+            "calendar": {
+              "type": "full_auto",
+              "start_year": 2000,
+              "end_year": 2099,
+              "time_formats": [
+                "12-hour",
+                "24-hour"
+              ]
+            },
+            "stopwatch": {
+              "resolution_seconds_first_hour": 0.01,
+              "resolution_seconds_after_first_hour": 1,
+              "measuring_capacity": "23:59:59",
+              "capacity_hours": 24,
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "alarm_count": 1,
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true,
+              "flash_alert": true
+            },
+            "timer": {
+              "measurement_unit_seconds": 1,
+              "min_countdown_seconds": 1,
+              "max_countdown_seconds": 86400,
+              "range_hours": 24,
+              "auto_repeat": true
+            },
+            "supplied_module_specifications": {
+              "timekeeping": {
+                "display": "Digital",
+                "fields": [
+                  "hour",
+                  "minute",
+                  "second",
+                  "pm",
+                  "month",
+                  "date",
+                  "day of week"
+                ],
+                "formats": [
+                  "12-hour",
+                  "24-hour"
+                ],
+                "calendar": "Full auto-calendar, years 2000–2099",
+                "accuracy_seconds_per_month": 15
+              },
+              "alarm": {
+                "type": "Multi-function alarm",
+                "types": [
+                  "daily",
+                  "date",
+                  "1-month",
+                  "monthly"
+                ],
+                "hourly_time_signal": true,
+                "duration_seconds": 20
+              },
+              "flash_alert": {
+                "supported": true,
+                "triggers": [
+                  "alarm",
+                  "countdown timer alarm",
+                  "hourly time signal"
+                ]
+              }
+            }
+          },
+          "functions": {
+            "timekeeping": {
+              "display": "Digital",
+              "fields": [
+                "hour",
+                "minute",
+                "second",
+                "pm",
+                "month",
+                "date",
+                "day of week"
+              ],
+              "formats": [
+                "12-hour",
+                "24-hour"
+              ],
+              "calendar": "Full auto-calendar, years 2000–2099",
+              "accuracy_seconds_per_month": 15
+            },
+            "stopwatch": {
+              "unit_first_60_minutes": "1/100 second",
+              "unit_after_60_minutes": "1 second",
+              "capacity": "23:59:59 (nominal 24 hours)",
+              "modes": [
+                "elapsed time",
+                "split time",
+                "two finishes"
+              ]
+            },
+            "countdown_timer": {
+              "unit": "1 second",
+              "setting_range": "1 second to 24 hours",
+              "auto_repeat": true
+            },
+            "alarm": {
+              "type": "Multi-function alarm",
+              "types": [
+                "daily",
+                "date",
+                "1-month",
+                "monthly"
+              ],
+              "hourly_time_signal": true,
+              "duration_seconds": 20
+            },
+            "flash_alert": {
+              "supported": true,
+              "triggers": [
+                "alarm",
+                "countdown timer alarm",
+                "hourly time signal"
+              ]
+            },
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true
+            }
+          },
+          "field_notes": {
+            "battery_cell": "Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "battery_runtime": "3.5 seconds illumination and 20 seconds alarm daily; Flash Alert enabled"
+          },
+          "watch_physical_fields_excluded": [
+            "case size",
+            "weight",
+            "materials",
+            "crystal",
+            "water resistance",
+            "face color",
+            "graphic styling",
+            "Neobrite"
+          ],
+          "source_notes": [
+            "Manual battery exception: module 3489 uses CR1616, not CR2016.",
+            "EL Blue Green color is verified per exact watch product page, not generalized from the shared manual."
+          ]
+        },
+        "uncertainty": "Operating-guide functions for Module 3489 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "3489 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3489 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3489 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3489 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "fede92aa55f1957b3243af610c43ec32ba0a7bc3ac28d45083e1a315db09f9fc"
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://web.archive.org/web/20241125061005/https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "3489 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 3489 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Combined Operation Guide 3229/3421/3489 names this module; common operating functions are module scoped. CR2016 applies only to 3229/3421; module 3489 uses CR1616.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "ce8f5681a1475047624b09baba75fc539a0f26a5a9a3003ab8e2978c6572ecc2",
+            "original_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/32/3229/qw3229_EN.pdf",
+            "archive_timestamp": "20241125061005"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "module",
+    "id": "5416",
+    "specs": {
+      "mnt_evidence": {
+        "value": {
+          "module": "5416",
+          "manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+          "manual_title": "Operation Guide 5416",
+          "manual_revision": "MA2009-EA",
+          "guide_modules": [
+            "5416"
+          ],
+          "source_ids": [
+            "manual_5416"
+          ],
+          "scope": "Operation Guide 5416 functions; Neobrite is a checked exterior feature of the individual AW watches.",
+          "checked_fields": {
+            "accuracy_seconds_per_month": 15,
+            "accuracy_condition": "At normal temperature",
+            "power_supply": {
+              "battery_type": "CR2016",
+              "count": 1
+            },
+            "battery_cell": "CR2016",
+            "battery_runtime": {
+              "years_approx": 7,
+              "usage_assumption": "20 seconds alarm and one 2-second illumination operation daily"
+            },
+            "calendar": {
+              "type": "full_auto",
+              "start_year": 2000,
+              "end_year": 2099,
+              "time_formats": [
+                "12-hour",
+                "24-hour"
+              ]
+            },
+            "stopwatch": {
+              "resolution_seconds_first_hour": 0.01,
+              "resolution_seconds_after_first_hour": 1,
+              "measuring_capacity": "23:59:59",
+              "capacity_hours": 24,
+              "modes": [
+                "elapsed time"
+              ]
+            },
+            "alarm_count": 1,
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true
+            },
+            "supplied_module_specifications": {
+              "timekeeping": {
+                "display": "Analog-digital",
+                "analog": "Hour and minute hands; minute hand moves every 20 seconds",
+                "digital_fields": [
+                  "hour",
+                  "minute",
+                  "second",
+                  "pm"
+                ],
+                "calendar_fields": [
+                  "month",
+                  "date",
+                  "day of week"
+                ],
+                "formats": [
+                  "12-hour",
+                  "24-hour"
+                ],
+                "calendar": "Full auto-calendar, years 2000–2099",
+                "accuracy_seconds_per_month": 15
+              },
+              "dual_time": {
+                "supported": true,
+                "fields": [
+                  "hour",
+                  "minute",
+                  "second"
+                ],
+                "seconds_synchronized_with_timekeeping": true
+              },
+              "alarm": {
+                "type": "Daily alarm",
+                "duration_seconds": 20
+              }
+            }
+          },
+          "functions": {
+            "timekeeping": {
+              "display": "Analog-digital",
+              "analog": "Hour and minute hands; minute hand moves every 20 seconds",
+              "digital_fields": [
+                "hour",
+                "minute",
+                "second",
+                "pm"
+              ],
+              "calendar_fields": [
+                "month",
+                "date",
+                "day of week"
+              ],
+              "formats": [
+                "12-hour",
+                "24-hour"
+              ],
+              "calendar": "Full auto-calendar, years 2000–2099",
+              "accuracy_seconds_per_month": 15
+            },
+            "dual_time": {
+              "supported": true,
+              "fields": [
+                "hour",
+                "minute",
+                "second"
+              ],
+              "seconds_synchronized_with_timekeeping": true
+            },
+            "stopwatch": {
+              "unit_first_60_minutes": "1/100 second",
+              "unit_after_60_minutes": "1 second",
+              "capacity": "23:59:59 (nominal 24 hours)",
+              "modes": [
+                "elapsed time"
+              ]
+            },
+            "alarm": {
+              "type": "Daily alarm",
+              "duration_seconds": 20
+            },
+            "illumination": {
+              "type": "EL backlight",
+              "afterglow": true
+            }
+          },
+          "field_notes": {
+            "battery_cell": "Operation Guide 5416 functions; Neobrite is a checked exterior feature of the individual AW watches.",
+            "battery_runtime": "20 seconds alarm and one 2-second illumination operation daily"
+          },
+          "watch_physical_fields_excluded": [
+            "case size",
+            "weight",
+            "materials",
+            "crystal",
+            "water resistance",
+            "face color",
+            "graphic styling",
+            "Neobrite"
+          ],
+          "source_notes": [
+            "Neobrite belongs to the specific AW watch exterior and is not a module function.",
+            "Exact manual URL is live official; no exact-URL Wayback capture was found."
+          ]
+        },
+        "uncertainty": "Operating-guide functions for Module 5416 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Operation Guide 5416 functions; Neobrite is a checked exterior feature of the individual AW watches.",
+        "sources": [
+          {
+            "kind": "user_provided",
+            "provided_by": "SEPULKRUM",
+            "permission": "user_provided",
+            "reference": "research/supplied-mnt-2026-12-24.json",
+            "source_sha256": "0e59c968e3d9381fe6d42730c95142e2aa8bb90f4fd67854f2a62af0a1eded9b",
+            "accessed": "2026-12-24",
+            "locator": "5416 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 5416 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Operation Guide 5416 functions; Neobrite is a checked exterior feature of the individual AW watches."
+          },
+          {
+            "kind": "web",
+            "permission": "official_public_reference",
+            "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/54/5416/qw5416_EN.pdf",
+            "accessed": "2026-12-24",
+            "locator": "5416 / mnt_evidence",
+            "evidence": "Operating-guide functions for Module 5416 only. Neobrite, case, band, glass, dimensions, weight, water resistance and display polarity are watch properties. Operation Guide 5416 functions; Neobrite is a checked exterior feature of the individual AW watches.",
+            "scope_note": "Operating-guide functions only; no physical watch compatibility or exterior inference.",
+            "snapshot_sha256": "8f955f234fa91d10df824b0c3f6a4055172fe943196e447248e47fd324c61aa3"
+          }
+        ]
+      }
+    }
+  }
+]
