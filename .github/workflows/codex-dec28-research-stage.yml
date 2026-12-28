@@ -1,0 +1,30 @@
+name: Expand and test archived square research
+on:
+  push:
+    branches: [codex-dec28-research-stage]
+permissions:
+  contents: write
+jobs:
+  expand-test:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand reviewed payload
+        run: |
+          cat .codex/payload.part-* > /tmp/payload.tar.gz
+          gzip -t /tmp/payload.tar.gz
+          tar -xzf /tmp/payload.tar.gz
+      - name: Verify deterministic rebuild
+        run: python catalog.py build --check >/tmp/catalog-build-check.log
+      - name: Run Python tests
+        run: python -m unittest discover -s tests
+      - name: Run JavaScript tests
+        run: node --test tests/*.test.mjs
+      - name: Commit tested research tree
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Stage tested archived module verification"
+          git push origin HEAD:codex-dec28-research-stage
