@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "title": "Exact archived Casio Japan GW-M5610 support-page module cross-check",
+  "accessed": "2026-12-28",
+  "review_scope": "Automated exact-page comparison only. Each archived support heading is tied to its own Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date inference is asserted.",
+  "products": [
+    {
+      "id": "GW-M5610MD-2",
+      "displayed_model": "GW-M5610MD-2JF",
+      "source": {
+        "url": "https://web.archive.org/web/20230131230501/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+        "archive_timestamp": "20230131230501",
+        "snapshot_sha256": "ed6df7b0fbf64aa0b6a108d46fa5399a69662762f197f2243c0ea0bcc383e843"
+      },
+      "original_page": {
+        "heading": "GW-M5610MD-2JFサポートページ",
+        "operation_guide_label": "操作ガイド（PDF版）",
+        "operation_guide_path": "/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+        "quick_guide_label": "簡易操作ガイド（PDF版）",
+        "quick_guide_path": "/content/dam/casio/global/support/manuals/watches/pdf/31/3159/pm3159_JA.pdf"
+      },
+      "specifications": {"module_id": "3159"}
+    },
+    {
+      "id": "GW-M5610MD-9",
+      "displayed_model": "GW-M5610MD-9JF",
+      "source": {
+        "url": "https://web.archive.org/web/20230128164606/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+        "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+        "archive_timestamp": "20230128164606",
+        "snapshot_sha256": "013d7d7ed4279d2000f86c48c0a8d149613bc935fa7240ab39a18152e4948f99"
+      },
+      "original_page": {
+        "heading": "GW-M5610MD-9JFサポートページ",
+        "operation_guide_label": "操作ガイド（PDF版）",
+        "operation_guide_path": "/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+        "quick_guide_label": "簡易操作ガイド（PDF版）",
+        "quick_guide_path": "/content/dam/casio/global/support/manuals/watches/pdf/31/3159/pm3159_JA.pdf"
+      },
+      "specifications": {"module_id": "3159"}
+    }
+  ],
+  "unresolved": [
+    {
+      "scope": "GW-M5610MD-2 and GW-M5610MD-9 physical specifications",
+      "note": "The recovered archived support pages identify the exact models and Module 3159 guides but do not publish dimensions, weight, case, band, glass, water resistance, Color or release date. Those fields remain pending."
+    },
+    {
+      "scope": "Other pending original-module GW-M5610 variants",
+      "note": "No exact archived Casio product or support snapshot was recovered in this pass. Current support pages and third-party listings were used only for discovery and were not promoted as archive-verified evidence."
+    }
+  ]
+}

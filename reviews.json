@@ -216,5 +216,25 @@
     "fields": ["dimensions_mm", "weight_g", "case_material", "band_material", "glass", "water_resistance_rating", "water_resistance_bar", "module_id"],
     "note": "Automated comparison with the exact archived Casio Japan GW-M5610RB-4JF heading and technical table. Japanese labels were normalized to English. No human audit, sibling inheritance, module-function claim, Color inference or release-date inference is asserted.",
     "evidence_sha256": "8562b7bc0a34c36323de778d74c28e8ec02203721eacc2f53f33193ff33fb69b"
+  },
+  {
+    "candidate_sha256": "458884f59dba3fa90d02e14f0a002d30d2f2aa8c5fac9f4fbbab05889ffa45db",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-28",
+    "evidence_reference": "research/legacy-square-support-archive-source-checks-2026-12-28.json",
+    "fields": ["module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610MD-2JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+    "evidence_sha256": "6890aa468aa3647e00ef3d04d7e1df0e7e6c9103bb92adda3d75314753035489"
+  },
+  {
+    "candidate_sha256": "85118df83fd46174d66ac9b9a792a23d942e524f63bfb18457eb72ed7b19a26e",
+    "reviewed_by": "Codex automated archived-source cross-check",
+    "method": "automated_source_cross_check",
+    "checked_on": "2026-12-28",
+    "evidence_reference": "research/legacy-square-support-archive-source-checks-2026-12-28.json",
+    "fields": ["module_id"],
+    "note": "Automated comparison with the exact archived Casio Japan GW-M5610MD-9JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+    "evidence_sha256": "6890aa468aa3647e00ef3d04d7e1df0e7e6c9103bb92adda3d75314753035489"
   }
 ]

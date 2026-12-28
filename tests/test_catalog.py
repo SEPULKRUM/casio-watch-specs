@@ -68,7 +68,7 @@ class CatalogTests(unittest.TestCase):
          csv.field_size_limit(previous_limit)
         self.assertEqual(len(rows), len(self.catalog['models']))
         self.assertTrue(all(row['source_urls'].startswith('https://') or row['source_references'].startswith('research/') for row in rows))
-        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 17)
+        self.assertEqual(len(catalog.search(self.catalog, verified_only=True)), 19)
 
     def test_archived_legacy_square_review_preserves_exact_variant_differences(self):
         resin = self.catalog['models']['GW-M5610-1B']['specs']

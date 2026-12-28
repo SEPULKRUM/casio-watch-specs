@@ -27,18 +27,19 @@ class SourceReviewTests(unittest.TestCase):
         changed=copy.deepcopy(reviews);changed[0]['fields'].append('release_date')
         with self.assertRaises(ValueError):catalog.validate_source_reviews(root,records,changed)
 
-    def test_scoped_reviews_have_137_checked_fields_but_not_module_functions_or_days(self):
+    def test_scoped_reviews_have_139_checked_fields_but_not_module_functions_or_days(self):
         data=specs.load('data/catalog.json');checked=[]
         for bucket in ['models','modules']:
             for key,row in data[bucket].items():
                 checked.extend((bucket,key,field) for field,fact in row['specs'].items() if fact['status']=='verified')
-        self.assertEqual(len(checked),137)
+        self.assertEqual(len(checked),139)
         self.assertEqual({key for _,key,_ in checked},{
             'GW-M5610-1','GW-M5610U-1','GW-5000-1','GW-5000U-1',
             'GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1',
             'GW-5000HS-1','GW-5000HS-7',
             'GW-M5610-1B','GW-M5610BA-1','GW-M5610BC-1','GW-M5610MD-7',
-            'GW-M5610NV-2','GW-M5610R-1','GW-M5610RB-4'
+            'GW-M5610NV-2','GW-M5610R-1','GW-M5610RB-4',
+            'GW-M5610MD-2','GW-M5610MD-9'
         })
         self.assertFalse(any(bucket=='modules' or field in ['release_date','color'] for bucket,_,field in checked))
         self.assertEqual(
@@ -47,7 +48,7 @@ class SourceReviewTests(unittest.TestCase):
                 'GW-M5610U-1B','GW-M5610U-1C','GW-M5610U-2','GW-M5610UBC-1',
                 'GW-5000HS-1','GW-5000HS-7','GW-M5610-1B','GW-M5610BA-1',
                 'GW-M5610BC-1','GW-M5610MD-7','GW-M5610NV-2','GW-M5610R-1',
-                'GW-M5610RB-4'
+                'GW-M5610RB-4','GW-M5610MD-2','GW-M5610MD-9'
             }
         )
 

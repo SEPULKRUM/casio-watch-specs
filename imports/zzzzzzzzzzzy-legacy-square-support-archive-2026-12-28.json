@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "model",
+    "id": "GW-M5610MD-2",
+    "specs": {
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact archived-support-page cross-check; no physical specifications or human audit are claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20230131230501/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+            "archive_timestamp": "20230131230501",
+            "snapshot_sha256": "ed6df7b0fbf64aa0b6a108d46fa5399a69662762f197f2243c0ea0bcc383e843",
+            "kind": "web",
+            "accessed": "2026-12-28",
+            "permission": "official_public_reference",
+            "locator": "Archived support heading GW-M5610MD-2JF and operation-guide path /content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+            "evidence": "Exact archived support page for GW-M5610MD-2JF links the Module 3159 operation and quick guides",
+            "displayed_model": "GW-M5610MD-2JF",
+            "scope_note": "Exact Japanese JF support page. The module association is not used to infer dimensions, weight, case, band, glass, water resistance, Color or release date."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "kind": "model",
+    "id": "GW-M5610MD-9",
+    "specs": {
+      "module_id": {
+        "value": "3159",
+        "uncertainty": "Automated exact archived-support-page cross-check; no physical specifications or human audit are claimed.",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20230128164606/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+            "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+            "archive_timestamp": "20230128164606",
+            "snapshot_sha256": "013d7d7ed4279d2000f86c48c0a8d149613bc935fa7240ab39a18152e4948f99",
+            "kind": "web",
+            "accessed": "2026-12-28",
+            "permission": "official_public_reference",
+            "locator": "Archived support heading GW-M5610MD-9JF and operation-guide path /content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+            "evidence": "Exact archived support page for GW-M5610MD-9JF links the Module 3159 operation and quick guides",
+            "displayed_model": "GW-M5610MD-9JF",
+            "scope_note": "Exact Japanese JF support page. The module association is not used to infer dimensions, weight, case, band, glass, water resistance, Color or release date."
+          }
+        ]
+      }
+    }
+  }
+]

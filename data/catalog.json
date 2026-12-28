@@ -39868,6 +39868,354 @@
         }
       }
     },
+    "GW-M5610MD-2": {
+      "id": "GW-M5610MD-2",
+      "specs": {
+        "module_id": {
+          "value": "3159",
+          "uncertainty": "Automated comparison with the exact archived Casio Japan GW-M5610MD-2JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20230131230501/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+              "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+              "archive_timestamp": "20230131230501",
+              "snapshot_sha256": "ed6df7b0fbf64aa0b6a108d46fa5399a69662762f197f2243c0ea0bcc383e843",
+              "kind": "web",
+              "accessed": "2026-12-28",
+              "permission": "official_public_reference",
+              "locator": "Archived support heading GW-M5610MD-2JF and operation-guide path /content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+              "evidence": "Exact archived support page for GW-M5610MD-2JF links the Module 3159 operation and quick guides",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Exact Japanese JF support page. The module association is not used to infer dimensions, weight, case, band, glass, water resistance, Color or release date."
+            }
+          ],
+          "status": "verified",
+          "candidate_sha256": "458884f59dba3fa90d02e14f0a002d30d2f2aa8c5fac9f4fbbab05889ffa45db",
+          "review": {
+            "candidate_sha256": "458884f59dba3fa90d02e14f0a002d30d2f2aa8c5fac9f4fbbab05889ffa45db",
+            "reviewed_by": "Codex automated archived-source cross-check",
+            "method": "automated_source_cross_check",
+            "checked_on": "2026-12-28",
+            "evidence_reference": "research/legacy-square-support-archive-source-checks-2026-12-28.json",
+            "fields": [
+              "module_id"
+            ],
+            "note": "Automated comparison with the exact archived Casio Japan GW-M5610MD-2JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+            "evidence_sha256": "6890aa468aa3647e00ef3d04d7e1df0e7e6c9103bb92adda3d75314753035489"
+          }
+        },
+        "series": {
+          "value": "G-SHOCK",
+          "uncertainty": "Official support brand classification; physical specifications not yet researched",
+          "sources": [
+            {
+              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
+              "accessed": "2026-11-15",
+              "locator": "Exact-model support heading and primary operation-guide link",
+              "displayed_model": "GW-M5610MD-2JF",
+              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+              "evidence": "GW-M5610MD-2JF: primary operation guide qw3159",
+              "snapshot_sha256": "3473b5e5abe433943424dc7536b933bb3582415faffc57dbd07e38e331367764",
+              "permission": "official_public_reference"
+            }
+          ],
+          "status": "pending_review",
+          "candidate_sha256": "825f65aa723474c241cf19a6f9367e3808dc53b2f945e54d01cf548a780a8bf3"
+        },
+        "dimensions_mm": {
+          "value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          },
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / height, width, depth (mm)",
+              "evidence": "GW-M5610MD-2JF: dimensions_mm = {'length': 46.7, 'width': 43.2, 'thickness': 12.7}",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        },
+        "weight_g": {
+          "value": 52.0,
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / weight (g)",
+              "evidence": "GW-M5610MD-2JF: weight_g = 52.0",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        },
+        "color": {
+          "value": "Blue",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / colorName (manufacturer colour categories; translated)",
+              "evidence": "GW-M5610MD-2JF: color = Blue",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        },
+        "band_material": {
+          "value": "Resin",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 樹脂バンド (resin band)",
+              "evidence": "GW-M5610MD-2JF: band_material = Resin",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        },
+        "water_resistance_bar": {
+          "value": 20,
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
+              "evidence": "GW-M5610MD-2JF: water_resistance_bar = 20",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        },
+        "water_resistance_rating": {
+          "value": "20 bar",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
+              "evidence": "GW-M5610MD-2JF: water_resistance_rating = 20 bar",
+              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-2JF",
+              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
+        }
+      }
+    },
+    "GW-M5610MD-9": {
+      "id": "GW-M5610MD-9",
+      "specs": {
+        "module_id": {
+          "value": "3159",
+          "uncertainty": "Automated comparison with the exact archived Casio Japan GW-M5610MD-9JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20230128164606/https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+              "original_url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+              "archive_timestamp": "20230128164606",
+              "snapshot_sha256": "013d7d7ed4279d2000f86c48c0a8d149613bc935fa7240ab39a18152e4948f99",
+              "kind": "web",
+              "accessed": "2026-12-28",
+              "permission": "official_public_reference",
+              "locator": "Archived support heading GW-M5610MD-9JF and operation-guide path /content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+              "evidence": "Exact archived support page for GW-M5610MD-9JF links the Module 3159 operation and quick guides",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Exact Japanese JF support page. The module association is not used to infer dimensions, weight, case, band, glass, water resistance, Color or release date."
+            }
+          ],
+          "status": "verified",
+          "candidate_sha256": "85118df83fd46174d66ac9b9a792a23d942e524f63bfb18457eb72ed7b19a26e",
+          "review": {
+            "candidate_sha256": "85118df83fd46174d66ac9b9a792a23d942e524f63bfb18457eb72ed7b19a26e",
+            "reviewed_by": "Codex automated archived-source cross-check",
+            "method": "automated_source_cross_check",
+            "checked_on": "2026-12-28",
+            "evidence_reference": "research/legacy-square-support-archive-source-checks-2026-12-28.json",
+            "fields": [
+              "module_id"
+            ],
+            "note": "Automated comparison with the exact archived Casio Japan GW-M5610MD-9JF support heading and its Module 3159 operation-guide path. No human audit, sibling inheritance, physical specification, Color or release-date claim is asserted.",
+            "evidence_sha256": "6890aa468aa3647e00ef3d04d7e1df0e7e6c9103bb92adda3d75314753035489"
+          }
+        },
+        "series": {
+          "value": "G-SHOCK",
+          "uncertainty": "Official support brand classification; physical specifications not yet researched",
+          "sources": [
+            {
+              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
+              "accessed": "2026-11-15",
+              "locator": "Exact-model support heading and primary operation-guide link",
+              "displayed_model": "GW-M5610MD-9JF",
+              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
+              "evidence": "GW-M5610MD-9JF: primary operation guide qw3159",
+              "snapshot_sha256": "82e81cbebf8e76615235ee9285283d6039f70a9ff1f9abd8752b0b0cac805bb4",
+              "permission": "official_public_reference"
+            }
+          ],
+          "status": "pending_review",
+          "candidate_sha256": "78081c841305986e1b7f788df26fd858fab9a77b56cce6f80632bd2106db9517"
+        },
+        "dimensions_mm": {
+          "value": {
+            "length": 46.7,
+            "width": 43.2,
+            "thickness": 12.7
+          },
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / height, width, depth (mm)",
+              "evidence": "GW-M5610MD-9JF: dimensions_mm = {'length': 46.7, 'width': 43.2, 'thickness': 12.7}",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        },
+        "weight_g": {
+          "value": 52.0,
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / weight (g)",
+              "evidence": "GW-M5610MD-9JF: weight_g = 52.0",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        },
+        "color": {
+          "value": "Yellow",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / colorName (manufacturer colour categories; translated)",
+              "evidence": "GW-M5610MD-9JF: color = Yellow",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        },
+        "band_material": {
+          "value": "Resin",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 樹脂バンド (resin band)",
+              "evidence": "GW-M5610MD-9JF: band_material = Resin",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        },
+        "water_resistance_bar": {
+          "value": 20,
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
+              "evidence": "GW-M5610MD-9JF: water_resistance_bar = 20",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        },
+        "water_resistance_rating": {
+          "value": "20 bar",
+          "sources": [
+            {
+              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
+              "accessed": "2026-11-15",
+              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
+              "evidence": "GW-M5610MD-9JF: water_resistance_rating = 20 bar",
+              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
+              "permission": "official_public_reference",
+              "evidence_type": "normalized_technical_fact",
+              "displayed_model": "GW-M5610MD-9JF",
+              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
+            }
+          ],
+          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
+          "status": "pending_review",
+          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
+        }
+      }
+    },
     "GW-5000B-1": {
       "id": "GW-5000B-1",
       "specs": {
@@ -42195,324 +42543,6 @@
           "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
           "status": "pending_review",
           "candidate_sha256": "fb5657778b9d43b858c211dfadc1bbae990a0fed259d427997633d6c0fb16ae9"
-        }
-      }
-    },
-    "GW-M5610MD-2": {
-      "id": "GW-M5610MD-2",
-      "specs": {
-        "series": {
-          "value": "G-SHOCK",
-          "uncertainty": "Official support brand classification; physical specifications not yet researched",
-          "sources": [
-            {
-              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
-              "accessed": "2026-11-15",
-              "locator": "Exact-model support heading and primary operation-guide link",
-              "displayed_model": "GW-M5610MD-2JF",
-              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
-              "evidence": "GW-M5610MD-2JF: primary operation guide qw3159",
-              "snapshot_sha256": "3473b5e5abe433943424dc7536b933bb3582415faffc57dbd07e38e331367764",
-              "permission": "official_public_reference"
-            }
-          ],
-          "status": "pending_review",
-          "candidate_sha256": "825f65aa723474c241cf19a6f9367e3808dc53b2f945e54d01cf548a780a8bf3"
-        },
-        "module_id": {
-          "value": "3159",
-          "uncertainty": "Current exact-model official primary manual reference; historical revisions remain unverified. This establishes no case, color, mass or display-polarity specification.",
-          "sources": [
-            {
-              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-2/",
-              "accessed": "2026-11-15",
-              "locator": "Exact-model support heading and primary operation-guide link",
-              "displayed_model": "GW-M5610MD-2JF",
-              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
-              "evidence": "GW-M5610MD-2JF: primary operation guide qw3159",
-              "snapshot_sha256": "3473b5e5abe433943424dc7536b933bb3582415faffc57dbd07e38e331367764",
-              "permission": "official_public_reference"
-            }
-          ],
-          "status": "pending_review",
-          "candidate_sha256": "825f65aa723474c241cf19a6f9367e3808dc53b2f945e54d01cf548a780a8bf3"
-        },
-        "dimensions_mm": {
-          "value": {
-            "length": 46.7,
-            "width": 43.2,
-            "thickness": 12.7
-          },
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / height, width, depth (mm)",
-              "evidence": "GW-M5610MD-2JF: dimensions_mm = {'length': 46.7, 'width': 43.2, 'thickness': 12.7}",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        },
-        "weight_g": {
-          "value": 52.0,
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / weight (g)",
-              "evidence": "GW-M5610MD-2JF: weight_g = 52.0",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        },
-        "color": {
-          "value": "Blue",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / colorName (manufacturer colour categories; translated)",
-              "evidence": "GW-M5610MD-2JF: color = Blue",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        },
-        "band_material": {
-          "value": "Resin",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 樹脂バンド (resin band)",
-              "evidence": "GW-M5610MD-2JF: band_material = Resin",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        },
-        "water_resistance_bar": {
-          "value": 20,
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
-              "evidence": "GW-M5610MD-2JF: water_resistance_bar = 20",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        },
-        "water_resistance_rating": {
-          "value": "20 bar",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-2.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
-              "evidence": "GW-M5610MD-2JF: water_resistance_rating = 20 bar",
-              "snapshot_sha256": "737ee78cd4680abeed4e051c2762392036641a8782be3044e83018c0c83503fd",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-2JF",
-              "scope_note": "Japanese-market GW-M5610MD-2JF feed under existing base variant GW-M5610MD-2; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "ae8f1bfa85bf5e0f42c160bd0891f341676060320cf4a651e84d5c5f1a92bb0a"
-        }
-      }
-    },
-    "GW-M5610MD-9": {
-      "id": "GW-M5610MD-9",
-      "specs": {
-        "series": {
-          "value": "G-SHOCK",
-          "uncertainty": "Official support brand classification; physical specifications not yet researched",
-          "sources": [
-            {
-              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
-              "accessed": "2026-11-15",
-              "locator": "Exact-model support heading and primary operation-guide link",
-              "displayed_model": "GW-M5610MD-9JF",
-              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
-              "evidence": "GW-M5610MD-9JF: primary operation guide qw3159",
-              "snapshot_sha256": "82e81cbebf8e76615235ee9285283d6039f70a9ff1f9abd8752b0b0cac805bb4",
-              "permission": "official_public_reference"
-            }
-          ],
-          "status": "pending_review",
-          "candidate_sha256": "78081c841305986e1b7f788df26fd858fab9a77b56cce6f80632bd2106db9517"
-        },
-        "module_id": {
-          "value": "3159",
-          "uncertainty": "Current exact-model official primary manual reference; historical revisions remain unverified. This establishes no case, color, mass or display-polarity specification.",
-          "sources": [
-            {
-              "url": "https://www.casio.com/jp/watches/gshock/support.GW-M5610MD-9/",
-              "accessed": "2026-11-15",
-              "locator": "Exact-model support heading and primary operation-guide link",
-              "displayed_model": "GW-M5610MD-9JF",
-              "linked_manual_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/31/3159/qw3159_JA.pdf",
-              "evidence": "GW-M5610MD-9JF: primary operation guide qw3159",
-              "snapshot_sha256": "82e81cbebf8e76615235ee9285283d6039f70a9ff1f9abd8752b0b0cac805bb4",
-              "permission": "official_public_reference"
-            }
-          ],
-          "status": "pending_review",
-          "candidate_sha256": "78081c841305986e1b7f788df26fd858fab9a77b56cce6f80632bd2106db9517"
-        },
-        "dimensions_mm": {
-          "value": {
-            "length": 46.7,
-            "width": 43.2,
-            "thickness": 12.7
-          },
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / height, width, depth (mm)",
-              "evidence": "GW-M5610MD-9JF: dimensions_mm = {'length': 46.7, 'width': 43.2, 'thickness': 12.7}",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
-        },
-        "weight_g": {
-          "value": 52.0,
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / weight (g)",
-              "evidence": "GW-M5610MD-9JF: weight_g = 52.0",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
-        },
-        "color": {
-          "value": "Yellow",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / colorName (manufacturer colour categories; translated)",
-              "evidence": "GW-M5610MD-9JF: color = Yellow",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
-        },
-        "band_material": {
-          "value": "Resin",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 樹脂バンド (resin band)",
-              "evidence": "GW-M5610MD-9JF: band_material = Resin",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
-        },
-        "water_resistance_bar": {
-          "value": 20,
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
-              "evidence": "GW-M5610MD-9JF: water_resistance_bar = 20",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
-        },
-        "water_resistance_rating": {
-          "value": "20 bar",
-          "sources": [
-            {
-              "url": "https://www.casio.com/content/casio/locales/jp/ja/products/product.data.GW-M5610MD-9.json",
-              "accessed": "2026-11-15",
-              "locator": "Public support product-data feed / hashTag / 20気圧防水 (20 bar)",
-              "evidence": "GW-M5610MD-9JF: water_resistance_rating = 20 bar",
-              "snapshot_sha256": "3e0b9a541f70b40132925b2f42e4eb366bef053f076a23c42ddf2c51af578460",
-              "permission": "official_public_reference",
-              "evidence_type": "normalized_technical_fact",
-              "displayed_model": "GW-M5610MD-9JF",
-              "scope_note": "Japanese-market GW-M5610MD-9JF feed under existing base variant GW-M5610MD-9; no cross-region or production-revision equivalence asserted."
-            }
-          ],
-          "uncertainty": "Official Japanese-market support-feed candidate; independent review pending. Colour is a broad manufacturer category, not a complete description of every component.",
-          "status": "pending_review",
-          "candidate_sha256": "cb731b986b72a7072b9c0944b4d144a637b372b5a4ff8786fc7f00b0237a6f14"
         }
       }
     },
@@ -512899,6 +512929,14 @@
       },
       {
         "id": "GW-M5610U-2",
+        "field": "module_id"
+      },
+      {
+        "id": "GW-M5610MD-2",
+        "field": "module_id"
+      },
+      {
+        "id": "GW-M5610MD-9",
         "field": "module_id"
       },
       {
