@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Application audit of supplied model segmentations, whole-prefix community readings, guide examples and heritage mappings. It verifies coverage and source scope, not unpublished official acronym expansions.",
-  "source_cases": 1419,
+  "source_cases": 1422,
   "counts": {
-    "applied": 474,
+    "applied": 477,
     "syntax_corrected": 105,
     "superseded_by_current_master": 203,
     "partial_or_unverified_source_grouping": 483,
@@ -4823,6 +4823,69 @@
         "109",
         "L",
         "7A"
+      ]
+    },
+    {
+      "identifier": "WS-1900H-1AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "1",
+        "A",
+        "V"
+      ],
+      "supplied_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "1AV"
+      ]
+    },
+    {
+      "identifier": "WS-1900H-2AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "2",
+        "A",
+        "V"
+      ],
+      "supplied_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "2AV"
+      ]
+    },
+    {
+      "identifier": "WS-1900H-3AV",
+      "source": "research/supplied-2026-master-corrections-2026-11-17.json",
+      "kind": "current_master",
+      "status": "applied",
+      "recognized": true,
+      "visible_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "3",
+        "A",
+        "V"
+      ],
+      "supplied_tokens": [
+        "WS",
+        "1900",
+        "H",
+        "3AV"
       ]
     },
     {

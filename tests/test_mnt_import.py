@@ -1,5 +1,6 @@
 import copy
 import hashlib
+import json
 import unittest
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -132,13 +133,24 @@ class MntImportTests(unittest.TestCase):
                 self.assertEqual(association['combined_guide_modules'], ['3229', '3421', '3489'])
                 self.assertRegex(association['guide_scope'], r'(?i)(?:alone.*(?:not|cannot)|(?:not|cannot).*alone)')
 
-    def test_historical_import_keeps_the_complete_2026_master_byte_for_byte(self):
-        master_path = ROOT / importer.MASTER
-        self.assertEqual(hashlib.sha256(master_path.read_bytes()).hexdigest(), MASTER_SHA256)
-        master = specs.load(master_path)
-        self.assertEqual(len(master['models']), 234)
+    def test_historical_import_keeps_the_pre_ws_2026_master_byte_for_byte(self):
+        master = specs.load(ROOT / importer.MASTER)
+        ws_models = {'WS-1900H-1AV', 'WS-1900H-2AV', 'WS-1900H-3AV'}
+        self.assertEqual(len(master['models']), 237)
+        self.assertEqual({row['model'] for row in master['models'][234:]}, ws_models)
         self.assertFalse(set(self.data['watch_identifiers']) & {row['model'] for row in master['models']})
         self.assertEqual(self.data['reconciliation']['new_2026_physical_models'], 0)
+        # Only the three separately tested WS additions may be removed to
+        # reconstruct the complete historical baseline, including its old facts.
+        baseline = copy.deepcopy(master)
+        baseline['models'] = baseline['models'][:234]
+        baseline['dated_field_changes'] = [event for event in baseline['dated_field_changes'] if event.get('field') != 'ws1900_exact_model_addition']
+        baseline['update_history'] = [event for event in baseline['update_history'] if event.get('type') != 'WS-1900H three-watch exact-source addition2026-12-25']
+        baseline['supplemental_sources'] = [source for source in baseline['supplemental_sources'] if source.get('reference') != 'research/supplied-ws1900-2026-12-25.json']
+        baseline['received'] = '2026-12-10'
+        baseline['status'] = 'Cumulative2026 database; 234 canonical records after exact-key and documented regional-reference reconciliation. Historical source snapshots and partial verification limits remain explicit.'
+        original_bytes = (json.dumps(baseline, ensure_ascii=False, indent=2) + '\n').encode()
+        self.assertEqual(hashlib.sha256(original_bytes).hexdigest(), MASTER_SHA256)
 
     def test_guarded_overlay_retains_reviewed_facts_rich_detail_alias_union_and_module_ambiguity(self):
         base = 'AW-500MNT-1A'

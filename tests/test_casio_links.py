@@ -9,7 +9,12 @@ class OfficialCasioLinksTests(unittest.TestCase):
   aliases=json.loads((ROOT/'research/model-identity-rules-2026-11-17.json').read_text())['aliases']
   accepted_products={casio_links.reference_key(r['page_model'],aliases) for r in n['checks'] if r.get('accepted') and r['kind']=='product'}
   for key,row in n['selected'].items():
-   self.assertEqual(casio_links.reference_key(row['page_model'],aliases),key)
+   canonical_key=casio_links.reference_key(row['page_model'],aliases)
+   if canonical_key!=key:
+    self.assertIn(key,{'AE1200WH1A','AE1200WHD1A'})
+    self.assertEqual(casio_links.reference_key(row['page_model'],{}),key)
+    self.assertIn(canonical_key,n['selected'])
+   else:self.assertEqual(canonical_key,key)
    if row['kind']=='support':self.assertNotIn(key,accepted_products)
    self.assertTrue(row['accepted']);self.assertEqual(row['status'],200);self.assertTrue(row['model_identity_confirmed']);self.assertTrue(casio_links.official_url(row['final_url']));self.assertEqual(len(row['sha256']),64)
    if row['kind']=='product':self.assertTrue(row['has_specifications'])

@@ -92,6 +92,9 @@ def build(root=Path('.')):
     if mnt_path.exists():
         for row in load(mnt_path)['variants']:
             for identifier in [row['model'],*row.get('aliases',[])]:category_resolutions[identifier]='watch'
+    ws1900_path=root/'research/supplied-ws1900-2026-12-25.json'
+    if ws1900_path.exists():
+        category_resolutions.update(dict.fromkeys(load(ws1900_path)['watch_identifiers'],'watch'))
     if any(v not in {'watch','family','package','uncertain'} for v in category_resolutions.values()):raise ValueError('Invalid special-reference category resolution')
     def source(path):
         name=path.as_posix() if isinstance(path,Path) else path

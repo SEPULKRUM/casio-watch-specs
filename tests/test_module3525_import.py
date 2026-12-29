@@ -124,6 +124,18 @@ class Module3525ImportTests(unittest.TestCase):
         # Reconstruct the pre-import master from its retained snapshots, then
         # exercise the real writer in a temporary directory.
         before = copy.deepcopy(master)
+        # The December25 addition is later than this historical writer. Restore
+        # its complete234-record baseline, including an exact original byte hash,
+        # before exercising the December10 update again.
+        self.assertEqual(len(before['models']), 237)
+        self.assertEqual({row['model'] for row in before['models'][234:]}, {'WS-1900H-1AV', 'WS-1900H-2AV', 'WS-1900H-3AV'})
+        before['models'] = before['models'][:234]
+        before['dated_field_changes'] = [event for event in before['dated_field_changes'] if event.get('field') != 'ws1900_exact_model_addition']
+        before['update_history'] = [event for event in before['update_history'] if event.get('type') != 'WS-1900H three-watch exact-source addition2026-12-25']
+        before['supplemental_sources'] = [source for source in before['supplemental_sources'] if source.get('reference') != 'research/supplied-ws1900-2026-12-25.json']
+        before['received'] = '2026-12-10'
+        before['status'] = 'Cumulative2026 database; 234 canonical records after exact-key and documented regional-reference reconciliation. Historical source snapshots and partial verification limits remain explicit.'
+        self.assertEqual(hashlib.sha256((json.dumps(before, ensure_ascii=False, indent=2) + '\n').encode()).hexdigest(), '6de75406f798c189a778ccb6d0ef396ebd21ad70bae12facd1e4b9c0d5948fac')
         new_fields = {'module_3525_exact_model_observation', 'module_3525_operating_guide_observation'}
         for event in master['dated_field_changes']:
             if event['field'] == 'module_3525_exact_model_observation':

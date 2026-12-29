@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "watch_identifiers": 30188,
-  "checked_destination_groups": 5168,
+  "watch_identifiers": 30203,
+  "checked_destination_groups": 5175,
   "counts": {
-    "product": 3430,
+    "product": 3444,
     "support": 2420,
-    "homepage": 24338
+    "homepage": 24339
   },
   "missing_official_links": [],
   "missing_count": 0,

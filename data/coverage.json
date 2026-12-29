@@ -1,8 +1,8 @@
 {
-  "models": 2823,
-  "modules": 296,
+  "models": 2840,
+  "modules": 297,
   "facts_by_status": {
-    "pending_review": 13100,
+    "pending_review": 13200,
     "verified": 137
   },
   "models_by_series": {
@@ -18,6 +18,7 @@
     "Casio Historical Clocks": 4,
     "Casio Sports": 18,
     "Casio Standard": 16,
+    "Casio Standard WS-1900H": 3,
     "Casio Vintage": 3,
     "Clocks": 5,
     "DW-5600": 2,
@@ -32,7 +33,7 @@
     "Sea-Pathfinder": 4,
     "Sheen": 15,
     "Standard / Vintage": 15,
-    "Unclassified": 1155,
+    "Unclassified": 1169,
     "Wave Ceptor": 34
   },
   "models_missing_fields": {
@@ -330,6 +331,28 @@
       "glass",
       "water_resistance_rating"
     ],
+    "AE-1200WH-1A": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AE-1200WHD-1A": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AE-1200WHD-1AV": [
+      "dimensions_mm",
+      "weight_g",
+      "glass",
+      "water_resistance_rating"
+    ],
     "AE-20-1": [
       "dimensions_mm",
       "weight_g",
@@ -379,6 +402,22 @@
       "water_resistance_rating"
     ],
     "AE-8BW": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AE1200WH-1A": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "AE1200WHD-1A": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19205,6 +19244,18 @@
       "glass",
       "water_resistance_rating"
     ],
+    "W-89HB-5AV": [
+      "dimensions_mm",
+      "weight_g",
+      "glass"
+    ],
+    "W-89HL-2AV": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "glass",
+      "water_resistance_rating"
+    ],
     "W-96H": [
       "dimensions_mm",
       "weight_g",
@@ -19310,6 +19361,58 @@
       "water_resistance_rating"
     ],
     "WS-1200H-3AV": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1300H-1AV": [
+      "dimensions_mm",
+      "weight_g",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1400H-1AV": [
+      "dimensions_mm",
+      "weight_g",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1900H-1AVDF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1900H-1AVEF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1900H-2AVEF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1900H-3AVDF": [
+      "dimensions_mm",
+      "weight_g",
+      "case_material",
+      "band_material",
+      "glass",
+      "water_resistance_rating"
+    ],
+    "WS-1900H-3AVEF": [
       "dimensions_mm",
       "weight_g",
       "case_material",
@@ -19592,10 +19695,15 @@
     "A168WA",
     "A178WA",
     "A700W-1A",
+    "AE-1200WH-1A",
     "AE-1200WH-1AV",
+    "AE-1200WHD-1A",
+    "AE-1200WHD-1AV",
     "AE-2000W",
     "AE-2000W-1AJF",
     "AE-2000WD",
+    "AE1200WH-1A",
+    "AE1200WHD-1A",
     "AL-180AMVV",
     "AMW-700B",
     "AMW-870-1AV",
@@ -21383,6 +21491,8 @@
     "W-755",
     "W-78",
     "W-800H-1AV",
+    "W-89HB-5AV",
+    "W-89HL-2AV",
     "W-96H",
     "W-S200H",
     "W-S200HD",
@@ -21396,6 +21506,13 @@
     "WS-1200H-1AV",
     "WS-1200H-2AV",
     "WS-1200H-3AV",
+    "WS-1300H-1AV",
+    "WS-1400H-1AV",
+    "WS-1900H-1AVDF",
+    "WS-1900H-1AVEF",
+    "WS-1900H-2AVEF",
+    "WS-1900H-3AVDF",
+    "WS-1900H-3AVEF",
     "WS-300",
     "WSC-1250H-1AV",
     "WSC-1250H-2AV",
@@ -21424,7 +21541,7 @@
     "WVA-M650D-2AJF",
     "WVQ-M410DE-1A2JF"
   ],
-  "models_with_single_module_reference": 973,
+  "models_with_single_module_reference": 976,
   "user_provided_module_references": {
     "29CS-49B-1": "29",
     "56CS-528-2": "56",
@@ -22278,9 +22395,14 @@
     "A164WA",
     "A168WA",
     "A178WA",
+    "AE-1200WH-1A",
+    "AE-1200WHD-1A",
+    "AE-1200WHD-1AV",
     "AE-2000W",
     "AE-2000W-1AJF",
     "AE-2000WD",
+    "AE1200WH-1A",
+    "AE1200WHD-1A",
     "AL-180AMVV",
     "AMW-700B",
     "AMW-870-1AV",
@@ -24044,6 +24166,8 @@
     "W-738H-3AV",
     "W-755",
     "W-78",
+    "W-89HB-5AV",
+    "W-89HL-2AV",
     "W-96H",
     "W-S200H",
     "W-S200HD",
@@ -24057,6 +24181,13 @@
     "WS-1200H-1AV",
     "WS-1200H-2AV",
     "WS-1200H-3AV",
+    "WS-1300H-1AV",
+    "WS-1400H-1AV",
+    "WS-1900H-1AVDF",
+    "WS-1900H-1AVEF",
+    "WS-1900H-2AVEF",
+    "WS-1900H-3AVDF",
+    "WS-1900H-3AVEF",
     "WS-300",
     "WSC-1250H-1AV",
     "WSC-1250H-2AV",
@@ -24088,12 +24219,12 @@
   "referenced_module_ids_without_specs": [],
   "candidate_module_ids_without_specs": [],
   "module_field_coverage": {
-    "accuracy_condition": 107,
-    "accuracy_seconds_per_month": 156,
-    "alarm_count": 119,
-    "battery_cell": 41,
-    "battery_runtime": 43,
-    "calendar": 152,
+    "accuracy_condition": 108,
+    "accuracy_seconds_per_month": 157,
+    "alarm_count": 120,
+    "battery_cell": 42,
+    "battery_runtime": 44,
+    "calendar": 153,
     "catalog_1983_evidence": 29,
     "catalog_2011_associations": 48,
     "catalog_features": 15,
@@ -24103,29 +24234,30 @@
     "digital_compass": 2,
     "display_polarity": 2,
     "dive_log": 1,
-    "illumination": 66,
-    "master_2026_evidence": 15,
+    "illumination": 67,
+    "master_2026_evidence": 16,
     "master_module_reference": 18,
     "metal_square_evidence": 4,
     "mnt_evidence": 4,
     "module_3525_evidence": 1,
     "module_comparison_evidence": 2,
     "novdec2026_evidence": 15,
-    "power_supply": 110,
+    "power_supply": 111,
     "radio_reception": 32,
     "rangeman_3410_evidence": 1,
     "research_pdf_evidence": 3,
     "series2500_evidence": 1,
     "series_pdf_evidence": 15,
-    "snooze_alarm": 42,
-    "stopwatch": 89,
-    "supplied_module_specifications": 19,
+    "snooze_alarm": 43,
+    "stopwatch": 90,
+    "supplied_module_specifications": 20,
     "thermometer": 3,
-    "tide_moon": 1,
-    "timer": 62,
+    "tide_moon": 2,
+    "timer": 63,
     "world_time_cities": 75,
     "world_time_zones": 74,
-    "worldwide_evidence": 3
+    "worldwide_evidence": 3,
+    "ws1900_evidence": 1
   },
   "module_profiles_by_fact_count": {
     "1": 109,
@@ -24142,7 +24274,7 @@
     "12": 14,
     "13": 3,
     "14": 3,
-    "15": 3,
+    "15": 4,
     "16": 2,
     "19": 1,
     "21": 1

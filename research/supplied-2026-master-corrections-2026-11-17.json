@@ -1,12 +1,12 @@
 {
   "type": "supplied_2026_master_corrections",
   "provided_by": "SEPULKRUM",
-  "received": "2026-12-10",
+  "received": "2026-12-28",
   "source_document": {
     "filename": "Casio_2026_Worldwide_Master_2026-11-17.json",
     "sha256": "88ab2f917ac181d0bda0c0bd88eae400381a3b9d5464fb4797b00cb202b83216"
   },
-  "status": "Cumulative2026 database; 234 canonical records after exact-key and documented regional-reference reconciliation. Historical source snapshots and partial verification limits remain explicit.",
+  "status": "Cumulative2026 database; 237 canonical records after exact-key and documented regional-reference reconciliation. Historical source snapshots and partial verification limits remain explicit.",
   "scope": "Distinct model variants where manufacturer or official distributor evidence exists; country-specific sales suffixes are not counted as different watch configurations; no ShockBase data.",
   "source_quality_notes": [
     "Some entries are product-page-confirmed for 2026 but exact release day or sale status not corroborated.",
@@ -42181,6 +42181,999 @@
           "source_id": "official-55"
         }
       }
+    },
+    {
+      "model": "WS-1900H-1AV",
+      "brand_line": "Casio Standard",
+      "release_year": 2026,
+      "release_month": "December",
+      "market": "UK",
+      "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+      "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+      "description": "Casio Standard sports digital with black rotating aluminum timer bezel and blue/cyan printed accents",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "model_specific_measurements": {
+        "length_mm": 54.9,
+        "width_mm": 47.3,
+        "thickness_mm": 14.3,
+        "weight_g": 60
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / Aluminum",
+        "band_material": "Resin",
+        "crystal": "Resin Glass",
+        "water_resistance": "100-metre water resistance",
+        "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+        "checked_on": "2026-12-28",
+        "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+      },
+      "module_number": "3598",
+      "module_association": {
+        "module_number": "3598",
+        "number": "3598",
+        "status": "pending_review",
+        "primary_association_confirmed": true,
+        "observation_status": "official_current_exact_model_metadata",
+        "proof_kind": "exact_live_product_metadata",
+        "proof_source_ids": [
+          "ws1900_1_uk"
+        ],
+        "checked_on": "2026-12-28",
+        "archive_status": "archive_pending",
+        "archive_pending": true,
+        "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+        "manual_url": null,
+        "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+        "original_claim": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+      },
+      "original_module_claim_2026_12_25": {
+        "module_number": "3598",
+        "status": "secondary_reported_pending_casio_confirmation",
+        "observed_on": "2026-12-25",
+        "source_ids": [
+          "ws1900_3_df_retailer"
+        ],
+        "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+      },
+      "regional_aliases": [
+        "WS-1900H-1AVEF",
+        "WS-1900H-1AVDF"
+      ],
+      "regional_references_verified": [
+        {
+          "model_reference": "WS-1900H-1AVEF",
+          "region": "UK retail reference",
+          "status": "official_exact_product_sku",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+          "checked_on": "2026-12-28",
+          "separate_physical_watch": false,
+          "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+        },
+        {
+          "model_reference": "WS-1900H-1AVDF",
+          "region": "DF retail reference",
+          "status": "secondary_exact_reference",
+          "source_ids": [
+            "ws1900_1_df_retailer"
+          ],
+          "source_url": "https://gshockhaiphong.com.vn/casio-ws-1900h-1avdf-p10795.html",
+          "checked_on": "2026-12-28",
+          "separate_physical_watch": false,
+          "evidence": "Exact retailer heading identifies the DF reference; secondary evidence, not a manufacturer regional-equivalence statement.",
+          "conflicting_title_observation": {
+            "observed_source_title_reference": "WS-1900H-1ADF",
+            "status": "unresolved_stale_title_not_an_alias"
+          }
+        }
+      ],
+      "regional_evidence": [
+        {
+          "market": "UK",
+          "observed_on": "2026-12-25",
+          "listed_launch_window": "2026-12",
+          "availability": "coming_soon",
+          "evidence_status": "supplied_dated_observation",
+          "source_ids": [
+            "ws1900_1_uk",
+            "notebookcheck"
+          ],
+          "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+        },
+        {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        }
+      ],
+      "latest_availability_observation": {
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "listed_launch_window": "2026-12",
+        "availability": "out_of_stock",
+        "schema_availability": "https://schema.org/OutOfStock",
+        "evidence_status": "individually_checked_primary",
+        "source_ids": [
+          "ws1900_1_uk"
+        ],
+        "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+      },
+      "official_regional_price": {
+        "amount": 45,
+        "currency": "GBP",
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "source_ids": [
+          "ws1900_1_uk"
+        ],
+        "scope": "Official UK regional listing price; not US MSRP."
+      },
+      "indicative_currency_conversion": {
+        "source_amount": 45,
+        "source_currency": "GBP",
+        "target_currency": "USD",
+        "rate": 1.2804,
+        "converted_amount": 57.62,
+        "date": "2026-12-25",
+        "status": "owner_supplied_indicative_conversion",
+        "source_ids": [
+          "currency_converter"
+        ],
+        "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+      },
+      "us_release_date": null,
+      "us_msrp": null,
+      "model_code_breakdown": [
+        {
+          "component": "WS",
+          "kind": "prefix",
+          "interpretation": "Water Resistant Sports",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "1900",
+          "kind": "series",
+          "interpretation": "Model series; not module, year or depth",
+          "confidence": "model_designation"
+        },
+        {
+          "component": "H",
+          "kind": "post_series_modifier",
+          "interpretation": "Resin case",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "1",
+          "kind": "color_config",
+          "interpretation": "Black",
+          "confidence": "official_color_guide_and_exact_image"
+        },
+        {
+          "component": "A",
+          "kind": "variant",
+          "interpretation": "First sub-variant / trim identifier",
+          "confidence": "owner_approved_working_interpretation"
+        },
+        {
+          "component": "V",
+          "kind": "dial_code",
+          "interpretation": "Digital display; export association is an interpretation",
+          "confidence": "official_digital_code_contextual_export_interpretation"
+        }
+      ],
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "WS",
+          "meaning": "Water Resistant Sports",
+          "evidence": "owner_approved_interpretation"
+        },
+        "series_number": {
+          "code": "1900",
+          "meaning": "Model series"
+        },
+        "post_series_modifier": {
+          "code": "H",
+          "meaning": "Resin case",
+          "evidence": "owner_approved_provisional"
+        },
+        "color_design_code": {
+          "code": "1AV",
+          "meaning": "Black bezel; A working trim identifier; V digital display code with contextual export interpretation"
+        }
+      },
+      "prefer_supplied_interpretations": true,
+      "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+      "ws1900_field_verification_2026_12_28": {
+        "dimensions_mm": {
+          "value": {
+            "length": 54.9,
+            "width": 47.3,
+            "thickness": 14.3
+          },
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "weight_g": {
+          "value": 60,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "case_material": {
+          "value": "Resin / Aluminum",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+        },
+        "band_material": {
+          "value": "Resin",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "glass": {
+          "value": "Resin Glass",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_rating": {
+          "value": "100-metre water resistance",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_m": {
+          "value": 100,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_bar": {
+          "value": 10,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "display_polarity": {
+          "value": "positive",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_1_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "color": {
+          "value": "Black resin case and band; black aluminum bezel; blue/cyan printed dial accent",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_1_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        }
+      },
+      "outstanding_model_specific_verification_fields": [
+        "Lug width",
+        "TN/STN LCD technology",
+        "Bezel rotation direction",
+        "Bezel click count",
+        "Exact manufacturing plant",
+        "First worldwide sales day",
+        "US release date",
+        "US MSRP",
+        "Module operating-guide contents"
+      ]
+    },
+    {
+      "model": "WS-1900H-2AV",
+      "brand_line": "Casio Standard",
+      "release_year": 2026,
+      "release_month": "December",
+      "market": "UK",
+      "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+      "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+      "description": "Casio Standard sports digital with blue rotating aluminum timer bezel and yellow printed accents",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "model_specific_measurements": {
+        "length_mm": 54.9,
+        "width_mm": 47.3,
+        "thickness_mm": 14.3,
+        "weight_g": 60
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / Aluminum",
+        "band_material": "Resin",
+        "crystal": "Resin Glass",
+        "water_resistance": "100-metre water resistance",
+        "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+        "checked_on": "2026-12-28",
+        "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+      },
+      "module_number": "3598",
+      "module_association": {
+        "module_number": "3598",
+        "number": "3598",
+        "status": "pending_review",
+        "primary_association_confirmed": true,
+        "observation_status": "official_current_exact_model_metadata",
+        "proof_kind": "exact_live_product_metadata",
+        "proof_source_ids": [
+          "ws1900_2_uk"
+        ],
+        "checked_on": "2026-12-28",
+        "archive_status": "archive_pending",
+        "archive_pending": true,
+        "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+        "manual_url": null,
+        "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+        "original_claim": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+      },
+      "original_module_claim_2026_12_25": {
+        "module_number": "3598",
+        "status": "secondary_reported_pending_casio_confirmation",
+        "observed_on": "2026-12-25",
+        "source_ids": [
+          "ws1900_3_df_retailer"
+        ],
+        "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+      },
+      "regional_aliases": [
+        "WS-1900H-2AVEF"
+      ],
+      "regional_references_verified": [
+        {
+          "model_reference": "WS-1900H-2AVEF",
+          "region": "UK retail reference",
+          "status": "official_exact_product_sku",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+          "checked_on": "2026-12-28",
+          "separate_physical_watch": false,
+          "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+        }
+      ],
+      "regional_evidence": [
+        {
+          "market": "UK",
+          "observed_on": "2026-12-25",
+          "listed_launch_window": "2026-12",
+          "availability": "coming_soon",
+          "evidence_status": "supplied_dated_observation",
+          "source_ids": [
+            "ws1900_2_uk",
+            "notebookcheck"
+          ],
+          "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+        },
+        {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        }
+      ],
+      "latest_availability_observation": {
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "listed_launch_window": "2026-12",
+        "availability": "out_of_stock",
+        "schema_availability": "https://schema.org/OutOfStock",
+        "evidence_status": "individually_checked_primary",
+        "source_ids": [
+          "ws1900_2_uk"
+        ],
+        "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+      },
+      "official_regional_price": {
+        "amount": 45,
+        "currency": "GBP",
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "source_ids": [
+          "ws1900_2_uk"
+        ],
+        "scope": "Official UK regional listing price; not US MSRP."
+      },
+      "indicative_currency_conversion": {
+        "source_amount": 45,
+        "source_currency": "GBP",
+        "target_currency": "USD",
+        "rate": 1.2804,
+        "converted_amount": 57.62,
+        "date": "2026-12-25",
+        "status": "owner_supplied_indicative_conversion",
+        "source_ids": [
+          "currency_converter"
+        ],
+        "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+      },
+      "us_release_date": null,
+      "us_msrp": null,
+      "model_code_breakdown": [
+        {
+          "component": "WS",
+          "kind": "prefix",
+          "interpretation": "Water Resistant Sports",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "1900",
+          "kind": "series",
+          "interpretation": "Model series; not module, year or depth",
+          "confidence": "model_designation"
+        },
+        {
+          "component": "H",
+          "kind": "post_series_modifier",
+          "interpretation": "Resin case",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "2",
+          "kind": "color_config",
+          "interpretation": "Blue",
+          "confidence": "official_color_guide_and_exact_image"
+        },
+        {
+          "component": "A",
+          "kind": "variant",
+          "interpretation": "First sub-variant / trim identifier",
+          "confidence": "owner_approved_working_interpretation"
+        },
+        {
+          "component": "V",
+          "kind": "dial_code",
+          "interpretation": "Digital display; export association is an interpretation",
+          "confidence": "official_digital_code_contextual_export_interpretation"
+        }
+      ],
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "WS",
+          "meaning": "Water Resistant Sports",
+          "evidence": "owner_approved_interpretation"
+        },
+        "series_number": {
+          "code": "1900",
+          "meaning": "Model series"
+        },
+        "post_series_modifier": {
+          "code": "H",
+          "meaning": "Resin case",
+          "evidence": "owner_approved_provisional"
+        },
+        "color_design_code": {
+          "code": "2AV",
+          "meaning": "Blue bezel; A working trim identifier; V digital display code with contextual export interpretation"
+        }
+      },
+      "prefer_supplied_interpretations": true,
+      "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+      "ws1900_field_verification_2026_12_28": {
+        "dimensions_mm": {
+          "value": {
+            "length": 54.9,
+            "width": 47.3,
+            "thickness": 14.3
+          },
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "weight_g": {
+          "value": 60,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "case_material": {
+          "value": "Resin / Aluminum",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+        },
+        "band_material": {
+          "value": "Resin",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "glass": {
+          "value": "Resin Glass",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_rating": {
+          "value": "100-metre water resistance",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_m": {
+          "value": 100,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_bar": {
+          "value": 10,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "display_polarity": {
+          "value": "positive",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_2_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "color": {
+          "value": "Black resin case and band; blue aluminum bezel; yellow printed dial accent",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_2_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        }
+      },
+      "outstanding_model_specific_verification_fields": [
+        "Lug width",
+        "TN/STN LCD technology",
+        "Bezel rotation direction",
+        "Bezel click count",
+        "Exact manufacturing plant",
+        "First worldwide sales day",
+        "US release date",
+        "US MSRP",
+        "Module operating-guide contents"
+      ]
+    },
+    {
+      "model": "WS-1900H-3AV",
+      "brand_line": "Casio Standard",
+      "release_year": 2026,
+      "release_month": "December",
+      "market": "UK",
+      "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+      "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+      "description": "Casio Standard sports digital with green rotating aluminum timer bezel and orange printed accents",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "model_specific_measurements": {
+        "length_mm": 54.9,
+        "width_mm": 47.3,
+        "thickness_mm": 14.3,
+        "weight_g": 60
+      },
+      "official_model_specifications": {
+        "case_bezel_material": "Resin / Aluminum",
+        "band_material": "Resin",
+        "crystal": "Resin Glass",
+        "water_resistance": "100-metre water resistance",
+        "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+        "checked_on": "2026-12-28",
+        "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+      },
+      "module_number": "3598",
+      "module_association": {
+        "module_number": "3598",
+        "number": "3598",
+        "status": "pending_review",
+        "primary_association_confirmed": true,
+        "observation_status": "official_current_exact_model_metadata",
+        "proof_kind": "exact_live_product_metadata",
+        "proof_source_ids": [
+          "ws1900_3_uk"
+        ],
+        "checked_on": "2026-12-28",
+        "archive_status": "archive_pending",
+        "archive_pending": true,
+        "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+        "manual_url": null,
+        "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+        "original_claim": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+      },
+      "original_module_claim_2026_12_25": {
+        "module_number": "3598",
+        "status": "secondary_reported_pending_casio_confirmation",
+        "observed_on": "2026-12-25",
+        "source_ids": [
+          "ws1900_3_df_retailer"
+        ],
+        "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+      },
+      "regional_aliases": [
+        "WS-1900H-3AVEF",
+        "WS-1900H-3AVDF"
+      ],
+      "regional_references_verified": [
+        {
+          "model_reference": "WS-1900H-3AVEF",
+          "region": "UK retail reference",
+          "status": "official_exact_product_sku",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+          "checked_on": "2026-12-28",
+          "separate_physical_watch": false,
+          "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+        },
+        {
+          "model_reference": "WS-1900H-3AVDF",
+          "region": "DF retail reference",
+          "status": "secondary_exact_reference",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "source_url": "https://gshockhaiphong.com.vn/casio-ws-1900h-3avdf-p10797.html",
+          "checked_on": "2026-12-28",
+          "separate_physical_watch": false,
+          "evidence": "Exact retailer heading identifies the DF reference; secondary evidence, not a manufacturer regional-equivalence statement."
+        }
+      ],
+      "regional_evidence": [
+        {
+          "market": "UK",
+          "observed_on": "2026-12-25",
+          "listed_launch_window": "2026-12",
+          "availability": "coming_soon",
+          "evidence_status": "supplied_dated_observation",
+          "source_ids": [
+            "ws1900_3_uk",
+            "notebookcheck"
+          ],
+          "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+        },
+        {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        }
+      ],
+      "latest_availability_observation": {
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "listed_launch_window": "2026-12",
+        "availability": "out_of_stock",
+        "schema_availability": "https://schema.org/OutOfStock",
+        "evidence_status": "individually_checked_primary",
+        "source_ids": [
+          "ws1900_3_uk"
+        ],
+        "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+      },
+      "official_regional_price": {
+        "amount": 45,
+        "currency": "GBP",
+        "market": "UK",
+        "observed_on": "2026-12-28",
+        "source_ids": [
+          "ws1900_3_uk"
+        ],
+        "scope": "Official UK regional listing price; not US MSRP."
+      },
+      "indicative_currency_conversion": {
+        "source_amount": 45,
+        "source_currency": "GBP",
+        "target_currency": "USD",
+        "rate": 1.2804,
+        "converted_amount": 57.62,
+        "date": "2026-12-25",
+        "status": "owner_supplied_indicative_conversion",
+        "source_ids": [
+          "currency_converter"
+        ],
+        "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+      },
+      "us_release_date": null,
+      "us_msrp": null,
+      "model_code_breakdown": [
+        {
+          "component": "WS",
+          "kind": "prefix",
+          "interpretation": "Water Resistant Sports",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "1900",
+          "kind": "series",
+          "interpretation": "Model series; not module, year or depth",
+          "confidence": "model_designation"
+        },
+        {
+          "component": "H",
+          "kind": "post_series_modifier",
+          "interpretation": "Resin case",
+          "confidence": "owner_approved_provisional"
+        },
+        {
+          "component": "3",
+          "kind": "color_config",
+          "interpretation": "Green",
+          "confidence": "official_color_guide_and_exact_image"
+        },
+        {
+          "component": "A",
+          "kind": "variant",
+          "interpretation": "First sub-variant / trim identifier",
+          "confidence": "owner_approved_working_interpretation"
+        },
+        {
+          "component": "V",
+          "kind": "dial_code",
+          "interpretation": "Digital display; export association is an interpretation",
+          "confidence": "official_digital_code_contextual_export_interpretation"
+        }
+      ],
+      "decoded_model_code": {
+        "family_prefix": {
+          "code": "WS",
+          "meaning": "Water Resistant Sports",
+          "evidence": "owner_approved_interpretation"
+        },
+        "series_number": {
+          "code": "1900",
+          "meaning": "Model series"
+        },
+        "post_series_modifier": {
+          "code": "H",
+          "meaning": "Resin case",
+          "evidence": "owner_approved_provisional"
+        },
+        "color_design_code": {
+          "code": "3AV",
+          "meaning": "Green bezel; A working trim identifier; V digital display code with contextual export interpretation"
+        }
+      },
+      "prefer_supplied_interpretations": true,
+      "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+      "ws1900_field_verification_2026_12_28": {
+        "dimensions_mm": {
+          "value": {
+            "length": 54.9,
+            "width": 47.3,
+            "thickness": 14.3
+          },
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "weight_g": {
+          "value": 60,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "case_material": {
+          "value": "Resin / Aluminum",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+        },
+        "band_material": {
+          "value": "Resin",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "glass": {
+          "value": "Resin Glass",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_rating": {
+          "value": "100-metre water resistance",
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_m": {
+          "value": 100,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "water_resistance_bar": {
+          "value": 10,
+          "status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact product field",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "display_polarity": {
+          "value": "positive",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_3_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        },
+        "color": {
+          "value": "Black resin case and band; green aluminum bezel; orange printed dial accent",
+          "status": "official_image_visual_observation",
+          "source_ids": [
+            "ws1900_3_image"
+          ],
+          "checked_on": "2026-12-28",
+          "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+          "scope": "Exact model evidence only; independent review pending."
+        }
+      },
+      "outstanding_model_specific_verification_fields": [
+        "Lug width",
+        "TN/STN LCD technology",
+        "Bezel rotation direction",
+        "Bezel click count",
+        "Exact manufacturing plant",
+        "First worldwide sales day",
+        "US release date",
+        "US MSRP",
+        "Module operating-guide contents"
+      ]
     }
   ],
   "merged_record_archive": [
@@ -73860,6 +74853,1029 @@
       "source_document_sha256": "505ee0473cbe964d3920b342269fb5c410785fc6263ca8a063f1f6fab376d51a",
       "source_url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/35/3525/qw3525_EN.pdf",
       "reason": "Module operating functions only. Water resistance, case, construction, glass, band, dimensions, weight, display polarity and physical compatibility remain exact-watch properties."
+    },
+    {
+      "model": "WS-1900H-1AV",
+      "field": "ws1900_exact_model_addition",
+      "previous_value": null,
+      "new_value": {
+        "model": "WS-1900H-1AV",
+        "brand_line": "Casio Standard",
+        "release_year": 2026,
+        "release_month": "December",
+        "market": "UK",
+        "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+        "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+        "description": "Casio Standard sports digital with black rotating aluminum timer bezel and blue/cyan printed accents",
+        "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+        "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+        "model_specific_measurements": {
+          "length_mm": 54.9,
+          "width_mm": 47.3,
+          "thickness_mm": 14.3,
+          "weight_g": 60
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / Aluminum",
+          "band_material": "Resin",
+          "crystal": "Resin Glass",
+          "water_resistance": "100-metre water resistance",
+          "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+          "checked_on": "2026-12-28",
+          "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+        },
+        "module_number": "3598",
+        "module_association": {
+          "module_number": "3598",
+          "number": "3598",
+          "status": "pending_review",
+          "primary_association_confirmed": true,
+          "observation_status": "official_current_exact_model_metadata",
+          "proof_kind": "exact_live_product_metadata",
+          "proof_source_ids": [
+            "ws1900_1_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "archive_status": "archive_pending",
+          "archive_pending": true,
+          "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+          "manual_url": null,
+          "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+          "original_claim": {
+            "module_number": "3598",
+            "status": "secondary_reported_pending_casio_confirmation",
+            "observed_on": "2026-12-25",
+            "source_ids": [
+              "ws1900_3_df_retailer"
+            ],
+            "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+          },
+          "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+        },
+        "original_module_claim_2026_12_25": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "regional_aliases": [
+          "WS-1900H-1AVEF",
+          "WS-1900H-1AVDF"
+        ],
+        "regional_references_verified": [
+          {
+            "model_reference": "WS-1900H-1AVEF",
+            "region": "UK retail reference",
+            "status": "official_exact_product_sku",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+            "checked_on": "2026-12-28",
+            "separate_physical_watch": false,
+            "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+          },
+          {
+            "model_reference": "WS-1900H-1AVDF",
+            "region": "DF retail reference",
+            "status": "secondary_exact_reference",
+            "source_ids": [
+              "ws1900_1_df_retailer"
+            ],
+            "source_url": "https://gshockhaiphong.com.vn/casio-ws-1900h-1avdf-p10795.html",
+            "checked_on": "2026-12-28",
+            "separate_physical_watch": false,
+            "evidence": "Exact retailer heading identifies the DF reference; secondary evidence, not a manufacturer regional-equivalence statement.",
+            "conflicting_title_observation": {
+              "observed_source_title_reference": "WS-1900H-1ADF",
+              "status": "unresolved_stale_title_not_an_alias"
+            }
+          }
+        ],
+        "regional_evidence": [
+          {
+            "market": "UK",
+            "observed_on": "2026-12-25",
+            "listed_launch_window": "2026-12",
+            "availability": "coming_soon",
+            "evidence_status": "supplied_dated_observation",
+            "source_ids": [
+              "ws1900_1_uk",
+              "notebookcheck"
+            ],
+            "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+          },
+          {
+            "market": "UK",
+            "observed_on": "2026-12-28",
+            "listed_launch_window": "2026-12",
+            "availability": "out_of_stock",
+            "schema_availability": "https://schema.org/OutOfStock",
+            "evidence_status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+          }
+        ],
+        "latest_availability_observation": {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        },
+        "official_regional_price": {
+          "amount": 45,
+          "currency": "GBP",
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "source_ids": [
+            "ws1900_1_uk"
+          ],
+          "scope": "Official UK regional listing price; not US MSRP."
+        },
+        "indicative_currency_conversion": {
+          "source_amount": 45,
+          "source_currency": "GBP",
+          "target_currency": "USD",
+          "rate": 1.2804,
+          "converted_amount": 57.62,
+          "date": "2026-12-25",
+          "status": "owner_supplied_indicative_conversion",
+          "source_ids": [
+            "currency_converter"
+          ],
+          "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+        },
+        "us_release_date": null,
+        "us_msrp": null,
+        "model_code_breakdown": [
+          {
+            "component": "WS",
+            "kind": "prefix",
+            "interpretation": "Water Resistant Sports",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "1900",
+            "kind": "series",
+            "interpretation": "Model series; not module, year or depth",
+            "confidence": "model_designation"
+          },
+          {
+            "component": "H",
+            "kind": "post_series_modifier",
+            "interpretation": "Resin case",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "1",
+            "kind": "color_config",
+            "interpretation": "Black",
+            "confidence": "official_color_guide_and_exact_image"
+          },
+          {
+            "component": "A",
+            "kind": "variant",
+            "interpretation": "First sub-variant / trim identifier",
+            "confidence": "owner_approved_working_interpretation"
+          },
+          {
+            "component": "V",
+            "kind": "dial_code",
+            "interpretation": "Digital display; export association is an interpretation",
+            "confidence": "official_digital_code_contextual_export_interpretation"
+          }
+        ],
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "WS",
+            "meaning": "Water Resistant Sports",
+            "evidence": "owner_approved_interpretation"
+          },
+          "series_number": {
+            "code": "1900",
+            "meaning": "Model series"
+          },
+          "post_series_modifier": {
+            "code": "H",
+            "meaning": "Resin case",
+            "evidence": "owner_approved_provisional"
+          },
+          "color_design_code": {
+            "code": "1AV",
+            "meaning": "Black bezel; A working trim identifier; V digital display code with contextual export interpretation"
+          }
+        },
+        "prefer_supplied_interpretations": true,
+        "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+        "ws1900_field_verification_2026_12_28": {
+          "dimensions_mm": {
+            "value": {
+              "length": 54.9,
+              "width": 47.3,
+              "thickness": 14.3
+            },
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "weight_g": {
+            "value": 60,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "case_material": {
+            "value": "Resin / Aluminum",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+          },
+          "band_material": {
+            "value": "Resin",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "glass": {
+            "value": "Resin Glass",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_rating": {
+            "value": "100-metre water resistance",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_m": {
+            "value": 100,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_bar": {
+            "value": 10,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_1_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "display_polarity": {
+            "value": "positive",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_1_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "color": {
+            "value": "Black resin case and band; black aluminum bezel; blue/cyan printed dial accent",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_1_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          }
+        },
+        "outstanding_model_specific_verification_fields": [
+          "Lug width",
+          "TN/STN LCD technology",
+          "Bezel rotation direction",
+          "Bezel click count",
+          "Exact manufacturing plant",
+          "First worldwide sales day",
+          "US release date",
+          "US MSRP",
+          "Module operating-guide contents"
+        ]
+      },
+      "date": "2026-12-25",
+      "checked_on": "2026-12-28",
+      "source_document_sha256": "11a21c96b42e798645a3d63c88910637e53ab1d7409b1e9b7033993b4535ffa9",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "reason": "Add exact Casio Standard physical variant; December UK listing is not a confirmed first sales day."
+    },
+    {
+      "model": "WS-1900H-2AV",
+      "field": "ws1900_exact_model_addition",
+      "previous_value": null,
+      "new_value": {
+        "model": "WS-1900H-2AV",
+        "brand_line": "Casio Standard",
+        "release_year": 2026,
+        "release_month": "December",
+        "market": "UK",
+        "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+        "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+        "description": "Casio Standard sports digital with blue rotating aluminum timer bezel and yellow printed accents",
+        "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+        "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+        "model_specific_measurements": {
+          "length_mm": 54.9,
+          "width_mm": 47.3,
+          "thickness_mm": 14.3,
+          "weight_g": 60
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / Aluminum",
+          "band_material": "Resin",
+          "crystal": "Resin Glass",
+          "water_resistance": "100-metre water resistance",
+          "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+          "checked_on": "2026-12-28",
+          "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+        },
+        "module_number": "3598",
+        "module_association": {
+          "module_number": "3598",
+          "number": "3598",
+          "status": "pending_review",
+          "primary_association_confirmed": true,
+          "observation_status": "official_current_exact_model_metadata",
+          "proof_kind": "exact_live_product_metadata",
+          "proof_source_ids": [
+            "ws1900_2_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "archive_status": "archive_pending",
+          "archive_pending": true,
+          "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+          "manual_url": null,
+          "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+          "original_claim": {
+            "module_number": "3598",
+            "status": "secondary_reported_pending_casio_confirmation",
+            "observed_on": "2026-12-25",
+            "source_ids": [
+              "ws1900_3_df_retailer"
+            ],
+            "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+          },
+          "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+        },
+        "original_module_claim_2026_12_25": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "regional_aliases": [
+          "WS-1900H-2AVEF"
+        ],
+        "regional_references_verified": [
+          {
+            "model_reference": "WS-1900H-2AVEF",
+            "region": "UK retail reference",
+            "status": "official_exact_product_sku",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+            "checked_on": "2026-12-28",
+            "separate_physical_watch": false,
+            "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+          }
+        ],
+        "regional_evidence": [
+          {
+            "market": "UK",
+            "observed_on": "2026-12-25",
+            "listed_launch_window": "2026-12",
+            "availability": "coming_soon",
+            "evidence_status": "supplied_dated_observation",
+            "source_ids": [
+              "ws1900_2_uk",
+              "notebookcheck"
+            ],
+            "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+          },
+          {
+            "market": "UK",
+            "observed_on": "2026-12-28",
+            "listed_launch_window": "2026-12",
+            "availability": "out_of_stock",
+            "schema_availability": "https://schema.org/OutOfStock",
+            "evidence_status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+          }
+        ],
+        "latest_availability_observation": {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        },
+        "official_regional_price": {
+          "amount": 45,
+          "currency": "GBP",
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "source_ids": [
+            "ws1900_2_uk"
+          ],
+          "scope": "Official UK regional listing price; not US MSRP."
+        },
+        "indicative_currency_conversion": {
+          "source_amount": 45,
+          "source_currency": "GBP",
+          "target_currency": "USD",
+          "rate": 1.2804,
+          "converted_amount": 57.62,
+          "date": "2026-12-25",
+          "status": "owner_supplied_indicative_conversion",
+          "source_ids": [
+            "currency_converter"
+          ],
+          "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+        },
+        "us_release_date": null,
+        "us_msrp": null,
+        "model_code_breakdown": [
+          {
+            "component": "WS",
+            "kind": "prefix",
+            "interpretation": "Water Resistant Sports",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "1900",
+            "kind": "series",
+            "interpretation": "Model series; not module, year or depth",
+            "confidence": "model_designation"
+          },
+          {
+            "component": "H",
+            "kind": "post_series_modifier",
+            "interpretation": "Resin case",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "2",
+            "kind": "color_config",
+            "interpretation": "Blue",
+            "confidence": "official_color_guide_and_exact_image"
+          },
+          {
+            "component": "A",
+            "kind": "variant",
+            "interpretation": "First sub-variant / trim identifier",
+            "confidence": "owner_approved_working_interpretation"
+          },
+          {
+            "component": "V",
+            "kind": "dial_code",
+            "interpretation": "Digital display; export association is an interpretation",
+            "confidence": "official_digital_code_contextual_export_interpretation"
+          }
+        ],
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "WS",
+            "meaning": "Water Resistant Sports",
+            "evidence": "owner_approved_interpretation"
+          },
+          "series_number": {
+            "code": "1900",
+            "meaning": "Model series"
+          },
+          "post_series_modifier": {
+            "code": "H",
+            "meaning": "Resin case",
+            "evidence": "owner_approved_provisional"
+          },
+          "color_design_code": {
+            "code": "2AV",
+            "meaning": "Blue bezel; A working trim identifier; V digital display code with contextual export interpretation"
+          }
+        },
+        "prefer_supplied_interpretations": true,
+        "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+        "ws1900_field_verification_2026_12_28": {
+          "dimensions_mm": {
+            "value": {
+              "length": 54.9,
+              "width": 47.3,
+              "thickness": 14.3
+            },
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "weight_g": {
+            "value": 60,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "case_material": {
+            "value": "Resin / Aluminum",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+          },
+          "band_material": {
+            "value": "Resin",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "glass": {
+            "value": "Resin Glass",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_rating": {
+            "value": "100-metre water resistance",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_m": {
+            "value": 100,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_bar": {
+            "value": 10,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_2_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "display_polarity": {
+            "value": "positive",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_2_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "color": {
+            "value": "Black resin case and band; blue aluminum bezel; yellow printed dial accent",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_2_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          }
+        },
+        "outstanding_model_specific_verification_fields": [
+          "Lug width",
+          "TN/STN LCD technology",
+          "Bezel rotation direction",
+          "Bezel click count",
+          "Exact manufacturing plant",
+          "First worldwide sales day",
+          "US release date",
+          "US MSRP",
+          "Module operating-guide contents"
+        ]
+      },
+      "date": "2026-12-25",
+      "checked_on": "2026-12-28",
+      "source_document_sha256": "11a21c96b42e798645a3d63c88910637e53ab1d7409b1e9b7033993b4535ffa9",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "reason": "Add exact Casio Standard physical variant; December UK listing is not a confirmed first sales day."
+    },
+    {
+      "model": "WS-1900H-3AV",
+      "field": "ws1900_exact_model_addition",
+      "previous_value": null,
+      "new_value": {
+        "model": "WS-1900H-3AV",
+        "brand_line": "Casio Standard",
+        "release_year": 2026,
+        "release_month": "December",
+        "market": "UK",
+        "release_date_scope": "UK NEW12/2026 listed launch window and supplied December25 coming-soon observation; no exact first-sales day or worldwide launch inferred.",
+        "release_status_as_of_2026_12_25": "UK listed December 2026; coming soon (supplied dated observation)",
+        "description": "Casio Standard sports digital with green rotating aluminum timer bezel and orange printed accents",
+        "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+        "official_product_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+        "model_specific_measurements": {
+          "length_mm": 54.9,
+          "width_mm": 47.3,
+          "thickness_mm": 14.3,
+          "weight_g": 60
+        },
+        "official_model_specifications": {
+          "case_bezel_material": "Resin / Aluminum",
+          "band_material": "Resin",
+          "crystal": "Resin Glass",
+          "water_resistance": "100-metre water resistance",
+          "verified_from": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+          "checked_on": "2026-12-28",
+          "scope": "Exact combined Casio case/bezel listing. Component attribution is qualified separately as primary combined construction plus a secondary component description."
+        },
+        "module_number": "3598",
+        "module_association": {
+          "module_number": "3598",
+          "number": "3598",
+          "status": "pending_review",
+          "primary_association_confirmed": true,
+          "observation_status": "official_current_exact_model_metadata",
+          "proof_kind": "exact_live_product_metadata",
+          "proof_source_ids": [
+            "ws1900_3_uk"
+          ],
+          "checked_on": "2026-12-28",
+          "archive_status": "archive_pending",
+          "archive_pending": true,
+          "operation_guide_url": "https://www.casio.com/intl/support/watches/manual/?module=3598",
+          "manual_url": null,
+          "manual_status": "Official module-specific support landing page retrieved; manual content not established",
+          "original_claim": {
+            "module_number": "3598",
+            "status": "secondary_reported_pending_casio_confirmation",
+            "observed_on": "2026-12-25",
+            "source_ids": [
+              "ws1900_3_df_retailer"
+            ],
+            "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+          },
+          "scope": "Exact Casio UK productJSON.moduleNumber=3598 and module-specific Operation Guide href independently checked for this exact model on December28. This confirms a live metadata association, not archived/manual/human case-back confirmation. Catalog fact remains pending_review."
+        },
+        "original_module_claim_2026_12_25": {
+          "module_number": "3598",
+          "status": "secondary_reported_pending_casio_confirmation",
+          "observed_on": "2026-12-25",
+          "source_ids": [
+            "ws1900_3_df_retailer"
+          ],
+          "scope": "Original supplied December25 module claim retained; subsequent exact Casio metadata observation is a separate dated resolution."
+        },
+        "regional_aliases": [
+          "WS-1900H-3AVEF",
+          "WS-1900H-3AVDF"
+        ],
+        "regional_references_verified": [
+          {
+            "model_reference": "WS-1900H-3AVEF",
+            "region": "UK retail reference",
+            "status": "official_exact_product_sku",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+            "checked_on": "2026-12-28",
+            "separate_physical_watch": false,
+            "evidence": "Exact productName and sku on the same official product body identify this same configuration."
+          },
+          {
+            "model_reference": "WS-1900H-3AVDF",
+            "region": "DF retail reference",
+            "status": "secondary_exact_reference",
+            "source_ids": [
+              "ws1900_3_df_retailer"
+            ],
+            "source_url": "https://gshockhaiphong.com.vn/casio-ws-1900h-3avdf-p10797.html",
+            "checked_on": "2026-12-28",
+            "separate_physical_watch": false,
+            "evidence": "Exact retailer heading identifies the DF reference; secondary evidence, not a manufacturer regional-equivalence statement."
+          }
+        ],
+        "regional_evidence": [
+          {
+            "market": "UK",
+            "observed_on": "2026-12-25",
+            "listed_launch_window": "2026-12",
+            "availability": "coming_soon",
+            "evidence_status": "supplied_dated_observation",
+            "source_ids": [
+              "ws1900_3_uk",
+              "notebookcheck"
+            ],
+            "scope": "December2026 UK NEW listing/coming-soon observation, not a confirmed first-sales day. Historical page state was supplied; exact Dec25 archive not located."
+          },
+          {
+            "market": "UK",
+            "observed_on": "2026-12-28",
+            "listed_launch_window": "2026-12",
+            "availability": "out_of_stock",
+            "schema_availability": "https://schema.org/OutOfStock",
+            "evidence_status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+          }
+        ],
+        "latest_availability_observation": {
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "listed_launch_window": "2026-12",
+          "availability": "out_of_stock",
+          "schema_availability": "https://schema.org/OutOfStock",
+          "evidence_status": "individually_checked_primary",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "scope": "Current JSON-LD Offer is OutOfStock. Hidden Add to Bag interface text does not establish stock or a first-sales day."
+        },
+        "official_regional_price": {
+          "amount": 45,
+          "currency": "GBP",
+          "market": "UK",
+          "observed_on": "2026-12-28",
+          "source_ids": [
+            "ws1900_3_uk"
+          ],
+          "scope": "Official UK regional listing price; not US MSRP."
+        },
+        "indicative_currency_conversion": {
+          "source_amount": 45,
+          "source_currency": "GBP",
+          "target_currency": "USD",
+          "rate": 1.2804,
+          "converted_amount": 57.62,
+          "date": "2026-12-25",
+          "status": "owner_supplied_indicative_conversion",
+          "source_ids": [
+            "currency_converter"
+          ],
+          "scope": "45 × 1.2804 = 57.618 rounded to USD57.62. Supplied historical rate, not independently verified historical FX and not a US MSRP."
+        },
+        "us_release_date": null,
+        "us_msrp": null,
+        "model_code_breakdown": [
+          {
+            "component": "WS",
+            "kind": "prefix",
+            "interpretation": "Water Resistant Sports",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "1900",
+            "kind": "series",
+            "interpretation": "Model series; not module, year or depth",
+            "confidence": "model_designation"
+          },
+          {
+            "component": "H",
+            "kind": "post_series_modifier",
+            "interpretation": "Resin case",
+            "confidence": "owner_approved_provisional"
+          },
+          {
+            "component": "3",
+            "kind": "color_config",
+            "interpretation": "Green",
+            "confidence": "official_color_guide_and_exact_image"
+          },
+          {
+            "component": "A",
+            "kind": "variant",
+            "interpretation": "First sub-variant / trim identifier",
+            "confidence": "owner_approved_working_interpretation"
+          },
+          {
+            "component": "V",
+            "kind": "dial_code",
+            "interpretation": "Digital display; export association is an interpretation",
+            "confidence": "official_digital_code_contextual_export_interpretation"
+          }
+        ],
+        "decoded_model_code": {
+          "family_prefix": {
+            "code": "WS",
+            "meaning": "Water Resistant Sports",
+            "evidence": "owner_approved_interpretation"
+          },
+          "series_number": {
+            "code": "1900",
+            "meaning": "Model series"
+          },
+          "post_series_modifier": {
+            "code": "H",
+            "meaning": "Resin case",
+            "evidence": "owner_approved_provisional"
+          },
+          "color_design_code": {
+            "code": "3AV",
+            "meaning": "Green bezel; A working trim identifier; V digital display code with contextual export interpretation"
+          }
+        },
+        "prefer_supplied_interpretations": true,
+        "source_confidence": "Exact Casio product facts; owner code interpretations and dated supplied observations separately labeled",
+        "ws1900_field_verification_2026_12_28": {
+          "dimensions_mm": {
+            "value": {
+              "length": 54.9,
+              "width": 47.3,
+              "thickness": 14.3
+            },
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "weight_g": {
+            "value": 60,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "case_material": {
+            "value": "Resin / Aluminum",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Verbatim combined manufacturer case/bezel field Resin / Aluminum; does not separately identify which component uses each material. Qualified component allocation is stored in details using secondary Notebookcheck reporting."
+          },
+          "band_material": {
+            "value": "Resin",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "glass": {
+            "value": "Resin Glass",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_rating": {
+            "value": "100-metre water resistance",
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_m": {
+            "value": 100,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "water_resistance_bar": {
+            "value": 10,
+            "status": "individually_checked_primary",
+            "source_ids": [
+              "ws1900_3_uk"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact product field",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "display_polarity": {
+            "value": "positive",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_3_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          },
+          "color": {
+            "value": "Black resin case and band; green aluminum bezel; orange printed dial accent",
+            "status": "official_image_visual_observation",
+            "source_ids": [
+              "ws1900_3_image"
+            ],
+            "checked_on": "2026-12-28",
+            "locator": "Exact official product PNG inspected; no LCD technology or material inferred",
+            "scope": "Exact model evidence only; independent review pending."
+          }
+        },
+        "outstanding_model_specific_verification_fields": [
+          "Lug width",
+          "TN/STN LCD technology",
+          "Bezel rotation direction",
+          "Bezel click count",
+          "Exact manufacturing plant",
+          "First worldwide sales day",
+          "US release date",
+          "US MSRP",
+          "Module operating-guide contents"
+        ]
+      },
+      "date": "2026-12-25",
+      "checked_on": "2026-12-28",
+      "source_document_sha256": "11a21c96b42e798645a3d63c88910637e53ab1d7409b1e9b7033993b4535ffa9",
+      "source_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "reason": "Add exact Casio Standard physical variant; December UK listing is not a confirmed first sales day."
     }
   ],
   "audit_methodology": {
@@ -74083,6 +76099,27 @@
         "DWE-5657RE-1"
       ],
       "scope": "Individual model/support observations and module-only manual functions; no release-date or fitment inference."
+    },
+    {
+      "type": "WS-1900H three-watch exact-source addition2026-12-25",
+      "date": "2026-12-25",
+      "checked_on": "2026-12-28",
+      "source_document_sha256": "11a21c96b42e798645a3d63c88910637e53ab1d7409b1e9b7033993b4535ffa9",
+      "starting_records": 234,
+      "resulting_records": 237,
+      "newly_added_models": 3,
+      "added_models": [
+        "WS-1900H-1AV",
+        "WS-1900H-2AV",
+        "WS-1900H-3AV"
+      ],
+      "historical_context_models_added": 0,
+      "preserved_model_records_sha256": "c00eb1031a028507e350651331d9c14016940a1c87f2fb36aed2c2261de50293",
+      "preserved_dated_field_changes_sha256": "b79acc5a60b05c3decb6abaf3eeb8a91d14ad1d6586b4549cdb4a79f6bbd29ed",
+      "preserved_model_records": 234,
+      "preserved_dated_field_events": 135,
+      "regional_alias_policy": "Only exact documented regional references; V is not automatically a regional suffix.",
+      "release_scope": "UK December 2026 listing and dated coming-soon observation; current availability separately recorded; first worldwide/US sales day unknown."
     }
   ],
   "original_baseline": {
@@ -74363,6 +76400,15 @@
       "reference": "research/supplied-module3525-2026-12-10.json",
       "new_physical_models": 0,
       "existing_physical_observations": 3
+    },
+    {
+      "filename": "ws-1900h.md",
+      "sha256": "11a21c96b42e798645a3d63c88910637e53ab1d7409b1e9b7033993b4535ffa9",
+      "received": "2026-12-25",
+      "checked_on": "2026-12-28",
+      "reference": "research/supplied-ws1900-2026-12-25.json",
+      "new_physical_models": 3,
+      "historical_context_models_added_to_2026": 0
     }
   ],
   "module_updates": [

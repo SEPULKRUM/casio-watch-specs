@@ -107,8 +107,10 @@ test('single-module associations require exact archived product proof and never 
  }
 });
 
-test('the 2021 collection adds no identity to the 234-watch 2026 release master',()=>{
- assert.equal(master2026.current_identifiers.length,234);
+test('the 2021 collection adds no identity to the cumulative 2026 release master',()=>{
+ const wsModels=['WS-1900H-1AV','WS-1900H-2AV','WS-1900H-3AV'];
+ assert.equal(master2026.current_identifiers.length,237);
+ assert.equal(master2026.current_identifiers.filter(id=>!wsModels.includes(id)).length,234);
  assert.ok(mnt.watch_identifiers.every(id=>!master2026.current_identifiers.includes(id)));
  for(const row of mnt.variants){assert.equal(row.japan_market_release_month,'2021-06');assert.match(row.release_classification,/historical|2021/i)}
 });

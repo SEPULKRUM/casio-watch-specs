@@ -83262,6 +83262,132 @@
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
+    },
+    "WS1900H1AV": {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "sha256": "313d1f1f4bac7a97b4204990cf0670f0ba02da6c8e1cb8513d2b995d1fe07638",
+      "title": "WS-1900H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "WS1900H2AV": {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-2AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "sha256": "f66693685df1e1197a7fd537eae76b2b12f8ba8375aa0d1e3436698fead77901",
+      "title": "WS-1900H-2AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "WS1900H3AV": {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-3AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "sha256": "36448b27829a8b3f820bfa20bc6c788258e8d57c56aa43aefa6fbbef62156364",
+      "title": "WS-1900H-3AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "WS1300H1AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.WS-1300H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1300H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.WS-1300H-1AV/",
+      "sha256": "a1ac521f8de4d0599ef36fa21266a38ce3bfc01f6875497c46054c8cca03dffa",
+      "title": "WS-1300H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "WS1400H1AV": {
+      "url": "https://www.casio.com/intl/watches/casio/product.WS-1400H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1400H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.WS-1400H-1AV/",
+      "sha256": "c03e49b81a47125ab50828a911b7f41e405d0fa1aaade9147f27a589bf0f495f",
+      "title": "WS-1400H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "AE1200WHD1AV": {
+      "url": "https://www.casio.com/us/watches/casio/product.AE-1200WHD-1AV/",
+      "kind": "product",
+      "page_model": "AE-1200WHD-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AE-1200WHD-1AV/",
+      "sha256": "5e5b48e74b0401f4bc5c6aaae40789b02da0077ede112c24db48e80e8c3ab506",
+      "title": "AE-1200WHD-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    "W89HB5AV": {
+      "url": "https://www.casio.com/us/watches/casio/product.W-89HB-5AV/",
+      "kind": "product",
+      "page_model": "W-89HB-5AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.W-89HB-5AV/",
+      "sha256": "293e02f84b06b7856148fbd78f07dc70d222fc8072175e91ccab24af4216a17b",
+      "title": "W-89HB-5AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
     }
   },
   "checks": [
@@ -179329,6 +179455,150 @@
       "model_identity_confirmed": true,
       "has_specifications": true,
       "accepted": true
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-1AV/",
+      "sha256": "313d1f1f4bac7a97b4204990cf0670f0ba02da6c8e1cb8513d2b995d1fe07638",
+      "title": "WS-1900H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-2AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-2AV/",
+      "sha256": "f66693685df1e1197a7fd537eae76b2b12f8ba8375aa0d1e3436698fead77901",
+      "title": "WS-1900H-2AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "kind": "product",
+      "page_model": "WS-1900H-3AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/uk/watches/casio/product.WS-1900H-3AV/",
+      "sha256": "36448b27829a8b3f820bfa20bc6c788258e8d57c56aa43aefa6fbbef62156364",
+      "title": "WS-1900H-3AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.WS-1300H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1300H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.WS-1300H-1AV/",
+      "sha256": "a1ac521f8de4d0599ef36fa21266a38ce3bfc01f6875497c46054c8cca03dffa",
+      "title": "WS-1300H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.WS-1400H-1AV/",
+      "kind": "product",
+      "page_model": "WS-1400H-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.WS-1400H-1AV/",
+      "sha256": "c03e49b81a47125ab50828a911b7f41e405d0fa1aaade9147f27a589bf0f495f",
+      "title": "WS-1400H-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/intl/watches/casio/product.AE-1200WH-1AV/",
+      "kind": "product",
+      "page_model": "AE-1200WH-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/intl/watches/casio/product.AE-1200WH-1AV/",
+      "sha256": "32f08da3f17cc794881cbb51263f5595500608d0474a89a7d5ee4a9b9aaa18f2",
+      "title": "AE-1200WH-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.AE-1200WHD-1AV/",
+      "kind": "product",
+      "page_model": "AE-1200WHD-1AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.AE-1200WHD-1AV/",
+      "sha256": "5e5b48e74b0401f4bc5c6aaae40789b02da0077ede112c24db48e80e8c3ab506",
+      "title": "AE-1200WHD-1AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
+    },
+    {
+      "url": "https://www.casio.com/us/watches/casio/product.W-89HB-5AV/",
+      "kind": "product",
+      "page_model": "W-89HB-5AV",
+      "source_references": [
+        "research/supplied-ws1900-2026-12-25.json"
+      ],
+      "checked_at": "2026-12-28",
+      "status": 200,
+      "final_url": "https://www.casio.com/us/watches/casio/product.W-89HB-5AV/",
+      "sha256": "293e02f84b06b7856148fbd78f07dc70d222fc8072175e91ccab24af4216a17b",
+      "title": "W-89HB-5AV | CASIO",
+      "model_identity_confirmed": true,
+      "has_specifications": true,
+      "accepted": true,
+      "proof_kind": "exact_live_product_metadata",
+      "scope": "Exact manufacturer product identity and its own specification fields checked; no sibling or suffix inference."
     }
   ],
   "schema_version": 1,
@@ -179538,8 +179808,8 @@
     "sitemaps_retrieved": 32,
     "official_product_support_urls_discovered": 117745,
     "existing_watch_reference_groups_matched": 5165,
-    "selected_groups": 5168,
-    "checked_requests": 5996,
+    "selected_groups": 5175,
+    "checked_requests": 6004,
     "candidate_policy": "Only actual supplied URLs and links published in official Casio sitemaps; no fabricated model URLs. All known alternatives for unresolved matched roots checked.",
     "novdec_2026_update": {
       "checked_on": "2026-12-09",
@@ -179560,6 +179830,18 @@
       "regional_aliases": 4,
       "new_live_checks": 8,
       "source_reference": "research/supplied-mnt-2026-12-24.json"
+    },
+    "ws1900_update": {
+      "checked_on": "2026-12-28",
+      "physical_configurations": 3,
+      "contextual_exact_product_checks": 5,
+      "new_live_checks": 8,
+      "new_selected_destinations": 7,
+      "existing_same_destination_rechecks": 1,
+      "unverified_exact_context_homepage_fallbacks": [
+        "W-89HL-2AV"
+      ],
+      "source_reference": "research/supplied-ws1900-2026-12-25.json"
     }
   },
   "selection_history": [
@@ -181913,6 +182195,30 @@
         "has_specifications": true,
         "accepted": true
       }
+    },
+    {
+      "checked_on": "2026-12-28",
+      "source_reference": "research/supplied-ws1900-2026-12-25.json",
+      "reason": "Append exact WS-1900H and contextual AV destinations while preserving all previous registry entries unchanged.",
+      "new_reference_keys": [
+        "WS1900H1AV",
+        "WS1900H2AV",
+        "WS1900H3AV",
+        "WS1300H1AV",
+        "WS1400H1AV",
+        "AE1200WHD1AV",
+        "W89HB5AV"
+      ],
+      "same_destination_rechecked_without_replacement": [
+        "AE1200WH1AV"
+      ],
+      "homepage_fallbacks": [
+        {
+          "model": "W-89HL-2AV",
+          "reason": "No exact manufacturer destination established; secondary parts source does not authorize a guessed Casio URL."
+        }
+      ],
+      "identity_scope": "Only explicit documented aliases are canonicalized; older raw-key registry rows remain retained audit records."
     }
   ]
 }

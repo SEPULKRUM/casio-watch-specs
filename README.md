@@ -1277,3 +1277,13 @@ variants. The archived article contained no exact-product link for
 GMWB5000SS-2D; its later dynamic 5000/5600 lineup widget was excluded. Exact
 dimensions, weight, glass, water resistance and module therefore remain pending
 archived primary evidence.
+
+## WS-1900H and contextual Standard code readings · 29 December 2026
+
+Imported the supplied 25 December research for **WS-1900H-1AV, WS-1900H-2AV and WS-1900H-3AV**. Each colorway has its own searchable watch record, exact exterior specifications, official product link and separately evidenced regional aliases. Six construction comparisons retain their individual sources; only the two documented AE-1200 A/AV pairs are grouped as equivalent references. Other unresolved A/AV pairs remain separate.
+
+The decoder keeps WS as one family key and explains W and S within it. WS, post-series H and A are explicitly labeled owner interpretations. H is a provisional case reading for comparable modern Standard models with construction evidence; it does not supply a band material or override historical and unrelated H usages. Casio’s archived model-number guide supplies the contextual D/B/L band readings and V digital-dial meaning. V is not stripped as a universal regional suffix.
+
+Casio UK product metadata retrieved on 28 December associates Module 3598 with all three exact models. This live observation is separate from the upload’s earlier retailer claim; an inspected manual, caseback and exact archived product capture remain unconfirmed. UK GBP 45 listings, the dated coming-soon observation, current out-of-stock metadata and the owner’s indicative USD conversion remain separate from an unestablished US MSRP or first-sales date. Combined Resin / Aluminum construction is preserved without presenting the secondary component allocation as an explicit Casio statement.
+
+Regression checks cover every supplied identifier, compact spellings, regional aliases, closed source notes, immutable imports and preservation of all prior records and reviewed facts. The existing 234 master records and 135 dated snapshots remain intact, with three new current master records appended. No site photographs or schedule changes are part of this update.

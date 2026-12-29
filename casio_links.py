@@ -19,7 +19,10 @@ def artifacts(root):
  source=(root/REFERENCE).read_bytes();n=json.loads(source);entries={};aliases=json.loads((root/'research/model-identity-rules-2026-11-17.json').read_text())['aliases']
  for key,row in n['selected'].items():
   if not row.get('accepted') or row.get('status')!=200 or not row.get('model_identity_confirmed') or row.get('kind') not in ('product','support') or not official_url(row.get('final_url','')):raise ValueError('Unverified or non-official selected destination')
-  if reference_key(row['page_model'],aliases)!=key:raise ValueError('Destination variant mismatch')
+  # Keep these two older exact AE reference rows after their bounded A/AV
+  # identity proofs; canonical consumers use the separately checked AV entries.
+  retained_ae_key=key in {'AE1200WH1A','AE1200WHD1A'} and reference_key(row['page_model'])==key
+  if reference_key(row['page_model'],aliases)!=key and not retained_ae_key:raise ValueError('Destination variant mismatch')
   if row['kind']=='product' and not row.get('has_specifications'):raise ValueError('Product destination lacks specification content')
   entries[key]={'url':row['final_url'],'kind':row['kind'],'page_model':row['page_model'],'checked_at':row['checked_at']}
  data={'schema_version':1,'source_reference':REFERENCE,'source_file_sha256':hashlib.sha256(source).hexdigest(),'homepage':'https://www.casio.com/','entries':entries}
